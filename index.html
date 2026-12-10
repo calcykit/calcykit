@@ -3,968 +3,524 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CalcyKit – Free Finance & Crypto Calculators</title>
-  <meta name="description" content="Free professional finance and crypto calculators. Calculate EMI, ROI, compound interest, crypto profit/loss, position size, and more.">
-  <link rel="canonical" href="https://www.calcykit.com/">
-  <meta property="og:title" content="CalcyKit – Free Finance & Crypto Calculators">
-  <meta property="og:description" content="Free professional finance and crypto calculators for smarter money decisions.">
-  <meta property="og:url" content="https://www.calcykit.com/">
+  <title>CalcyKit – Free Loan, EMI, Mortgage, Investment & Crypto Calculators</title>
+  <meta name="description" content="CalcyKit offers 39 free calculators for loans, EMI, mortgages, APR, prepayment, investing and crypto. Every formula explained, instant results, no signup required.">
+  <meta name="keywords" content="free calculators, loan calculator, EMI calculator, mortgage calculator, APR calculator, loan prepayment calculator, ROI calculator, compound interest calculator, crypto calculator">
+  <link rel="canonical" href="https://calcykit.com/">
+
+  <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+  <meta name="theme-color" content="#050D1F">
+
+  <meta property="og:title" content="CalcyKit – Free Loan, Finance & Crypto Calculators">
+  <meta property="og:description" content="Free calculators for loans, EMI, mortgages, investing and crypto. Formulas explained, results instant, no signup.">
+  <meta property="og:url" content="https://calcykit.com/">
   <meta property="og:type" content="website">
+  <meta property="og:image" content="https://calcykit.com/assets/img/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="CalcyKit – Free Loan, Finance & Crypto Calculators">
+  <meta name="twitter:description" content="Free calculators for loans, EMI, mortgages, investing and crypto. No signup.">
+  <meta name="twitter:image" content="https://calcykit.com/assets/img/og-image.png">
+
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    "name": "CalcyKit",
-    "url": "https://www.calcykit.com",
-    "description": "Free finance and crypto calculator tools"
-  }
+  {"@context":"https://schema.org","@type":"WebSite","name":"CalcyKit","url":"https://calcykit.com","description":"Free finance and crypto calculators with the formula explained on every page."}
   </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Organization","name":"CalcyKit","url":"https://calcykit.com","logo":"https://calcykit.com/assets/img/logo-mark@2x.png","description":"CalcyKit builds free, transparent finance and crypto calculators so anyone can make informed money decisions without a login, a fee, or a finance degree."}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+      {"@type":"Question","name":"What is CalcyKit?","acceptedAnswer":{"@type":"Answer","text":"CalcyKit is a free collection of finance and crypto calculators. You enter your own numbers and get instant results, along with the formula, a worked example and plain-language notes so you understand the answer, not just the number."}},
+      {"@type":"Question","name":"Is CalcyKit really free, with no signup?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every calculator is free, with no account, no email and no credit card. Calculations run in your browser, so the numbers you type stay on your device."}},
+      {"@type":"Question","name":"How accurate are the calculators?","acceptedAnswer":{"@type":"Answer","text":"They use standard formulas, such as the reducing-balance EMI formula and standard compound interest. Loan calculators are checked against independent calculations before they are published, and each page shows its formula and a worked example so you can verify the result yourself."}},
+      {"@type":"Question","name":"Which calculator should I use to compare loan offers?","acceptedAnswer":{"@type":"Answer","text":"Start with the EMI calculator for the monthly payment, then the Total Cost of Loan and APR calculators to include fees, and the Loan Comparison calculator to put two offers side by side. For a mortgage, add the Mortgage Prepayment calculator to see the effect of paying extra."}},
+      {"@type":"Question","name":"Can CalcyKit replace my lender or financial adviser?","acceptedAnswer":{"@type":"Answer","text":"No. Results are estimates for planning and comparison. Lenders have their own rules, fees and rounding, and eligibility depends on factors a calculator cannot see. Check with local lenders and, for big decisions, a qualified adviser."}},
+      {"@type":"Question","name":"Do the crypto calculators work with any exchange?","acceptedAnswer":{"@type":"Answer","text":"Yes. You enter your own prices, fees and position sizes, so the results are not tied to any exchange or wallet."}},
+      {"@type":"Question","name":"Which currencies can I use?","acceptedAnswer":{"@type":"Answer","text":"Any. The calculators work with plain numbers and are not tied to a currency, so enter amounts without a symbol."}},
+      {"@type":"Question","name":"When will the percentage calculators launch?","acceptedAnswer":{"@type":"Answer","text":"Percentage calculators (percentage change, discounts, markups, tips and more) are the planned third category. Watch this page and the blog for the launch."}}
+  ]}
+  </script>
+
   <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/theme.css">
+  <link rel="stylesheet" href="/assets/css/home.css">
   <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-
-    :root {
-      --navy: #050D1F;
-      --navy2: #0B1630;
-      --navy3: #111F42;
-      --blue: #2563EB;
-      --blue-light: #3B82F6;
-      --gold: #F59E0B;
-      --gold-light: #FCD34D;
-      --green: #10B981;
-      --white: #FFFFFF;
-      --gray: #94A3B8;
-      --gray-light: #CBD5E1;
-      --surface: #0D1829;
-      --card: #111F3A;
-      --border: rgba(255,255,255,0.07);
-      --font-head: 'Syne', sans-serif;
-      --font-body: 'DM Sans', sans-serif;
-      --font-mono: 'JetBrains Mono', monospace;
-    }
-
-    html { scroll-behavior: smooth; }
-
-    body {
-      background: var(--navy);
-      color: var(--white);
-      font-family: var(--font-body);
-      font-weight: 400;
-      line-height: 1.6;
-      overflow-x: hidden;
-    }
-
-    /* NAV */
-    nav {
-      position: fixed;
-      top: 0; left: 0; right: 0;
-      z-index: 100;
-      padding: 0 5%;
-      height: 64px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      background: rgba(5,13,31,0.85);
-      backdrop-filter: blur(12px);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .logo {
-      font-family: var(--font-head);
-      font-weight: 800;
-      font-size: 1.4rem;
-      color: var(--white);
-      text-decoration: none;
-      letter-spacing: -0.5px;
-    }
-
-    .logo span { color: var(--gold); }
-
-    .nav-links {
-      display: flex;
-      gap: 2rem;
-      list-style: none;
-    }
-
-    .nav-links a {
-      color: var(--gray);
-      text-decoration: none;
-      font-size: 0.9rem;
-      font-weight: 500;
-      transition: color 0.2s;
-    }
-
-    .nav-links a:hover { color: var(--white); }
-
-    .nav-cta {
-      background: var(--blue);
-      color: var(--white) !important;
-      padding: 0.45rem 1.1rem;
-      border-radius: 6px;
-      font-weight: 500 !important;
-      transition: background 0.2s !important;
-    }
-
-    .nav-cta:hover { background: var(--blue-light) !important; color: var(--white) !important; }
-
-    /* HERO */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      padding: 100px 5% 60px;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .hero-bg {
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(ellipse 60% 50% at 70% 40%, rgba(37,99,235,0.12) 0%, transparent 70%),
-        radial-gradient(ellipse 40% 40% at 20% 70%, rgba(245,158,11,0.07) 0%, transparent 70%);
-      pointer-events: none;
-    }
-
-    .hero-grid {
-      position: absolute;
-      inset: 0;
-      background-image:
-        linear-gradient(rgba(255,255,255,0.02) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.02) 1px, transparent 1px);
-      background-size: 60px 60px;
-      pointer-events: none;
-    }
-
-    .hero-content {
-      position: relative;
-      max-width: 700px;
-    }
-
-    .hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      background: rgba(245,158,11,0.1);
-      border: 1px solid rgba(245,158,11,0.25);
-      color: var(--gold-light);
-      font-size: 0.78rem;
-      font-weight: 500;
-      padding: 0.35rem 0.9rem;
-      border-radius: 100px;
-      margin-bottom: 1.5rem;
-      font-family: var(--font-mono);
-      letter-spacing: 0.05em;
-    }
-
-    .hero-badge::before {
-      content: '';
-      width: 6px;
-      height: 6px;
-      background: var(--gold);
-      border-radius: 50%;
-      animation: pulse 2s infinite;
-    }
-
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.5; transform: scale(0.8); }
-    }
-
-    h1 {
-      font-family: var(--font-head);
-      font-size: clamp(2.8rem, 6vw, 4.5rem);
-      font-weight: 800;
-      line-height: 1.05;
-      letter-spacing: -2px;
-      margin-bottom: 1.5rem;
-    }
-
-    h1 .accent-blue { color: var(--blue-light); }
-    h1 .accent-gold { color: var(--gold); }
-
-    .hero-sub {
-      font-size: 1.1rem;
-      color: var(--gray);
-      font-weight: 300;
-      max-width: 520px;
-      margin-bottom: 2.5rem;
-      line-height: 1.7;
-    }
-
-    .hero-btns {
-      display: flex;
-      gap: 1rem;
-      flex-wrap: wrap;
-    }
-
-    .btn-primary {
-      background: var(--blue);
-      color: var(--white);
-      padding: 0.85rem 2rem;
-      border-radius: 8px;
-      font-weight: 500;
-      font-size: 0.95rem;
-      text-decoration: none;
-      transition: background 0.2s, transform 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .btn-primary:hover { background: var(--blue-light); transform: translateY(-1px); }
-
-    .btn-secondary {
-      background: transparent;
-      color: var(--gray-light);
-      padding: 0.85rem 2rem;
-      border-radius: 8px;
-      font-weight: 500;
-      font-size: 0.95rem;
-      text-decoration: none;
-      border: 1px solid var(--border);
-      transition: border-color 0.2s, color 0.2s;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-
-    .btn-secondary:hover { border-color: rgba(255,255,255,0.2); color: var(--white); }
-
-    /* STATS */
-    .stats-bar {
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-      padding: 1.5rem 5%;
-      display: flex;
-      justify-content: center;
-      gap: 4rem;
-      flex-wrap: wrap;
-    }
-
-    .stat-item {
-      text-align: center;
-    }
-
-    .stat-num {
-      font-family: var(--font-mono);
-      font-size: 1.6rem;
-      font-weight: 600;
-      color: var(--white);
-    }
-
-    .stat-num .unit { color: var(--gold); }
-
-    .stat-label {
-      font-size: 0.78rem;
-      color: var(--gray);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-top: 0.15rem;
-    }
-
-    /* SECTIONS */
-    section {
-      padding: 80px 5%;
-    }
-
-    .section-label {
-      font-family: var(--font-mono);
-      font-size: 0.72rem;
-      color: var(--blue-light);
-      text-transform: uppercase;
-      letter-spacing: 0.12em;
-      margin-bottom: 0.75rem;
-    }
-
-    h2 {
-      font-family: var(--font-head);
-      font-size: clamp(1.8rem, 3.5vw, 2.6rem);
-      font-weight: 700;
-      letter-spacing: -1px;
-      line-height: 1.15;
-      margin-bottom: 1rem;
-    }
-
-    .section-sub {
-      color: var(--gray);
-      font-size: 1rem;
-      font-weight: 300;
-      max-width: 480px;
-      margin-bottom: 3rem;
-    }
-
-    /* CATEGORY TABS */
-    .cat-tabs {
-      display: flex;
-      gap: 0.5rem;
-      margin-bottom: 2rem;
-    }
-
-    .cat-tab {
-      padding: 0.5rem 1.25rem;
-      border-radius: 100px;
-      font-size: 0.85rem;
-      font-weight: 500;
-      cursor: pointer;
-      border: 1px solid var(--border);
-      background: transparent;
-      color: var(--gray);
-      transition: all 0.2s;
-    }
-
-    .cat-tab.active-fin {
-      background: rgba(37,99,235,0.15);
-      border-color: rgba(37,99,235,0.4);
-      color: var(--blue-light);
-    }
-
-    .cat-tab.active-crypto {
-      background: rgba(245,158,11,0.12);
-      border-color: rgba(245,158,11,0.35);
-      color: var(--gold-light);
-    }
-
-    /* CALC CARDS */
-    .calc-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
-      gap: 1.25rem;
-    }
-
-    .calc-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-      text-decoration: none;
-      color: inherit;
-      transition: border-color 0.2s, transform 0.2s;
-      display: flex;
-      flex-direction: column;
-      gap: 0.75rem;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .calc-card::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 2px;
-      background: var(--card-accent, var(--blue));
-      opacity: 0;
-      transition: opacity 0.2s;
-    }
-
-    .calc-card:hover {
-      border-color: rgba(255,255,255,0.15);
-      transform: translateY(-2px);
-    }
-
-    .calc-card:hover::before { opacity: 1; }
-
-    .calc-card.finance { --card-accent: var(--blue-light); }
-    .calc-card.crypto { --card-accent: var(--gold); }
-
-    .card-icon {
-      width: 40px;
-      height: 40px;
-      border-radius: 8px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 1.1rem;
-    }
-
-    .icon-fin { background: rgba(37,99,235,0.15); }
-    .icon-crypto { background: rgba(245,158,11,0.12); }
-
-    .card-title {
-      font-family: var(--font-head);
-      font-size: 1rem;
-      font-weight: 600;
-      color: var(--white);
-    }
-
-    .card-desc {
-      font-size: 0.83rem;
-      color: var(--gray);
-      line-height: 1.5;
-    }
-
-    .card-tag {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-family: var(--font-mono);
-      padding: 0.2rem 0.6rem;
-      border-radius: 4px;
-      font-weight: 600;
-      letter-spacing: 0.05em;
-      margin-top: auto;
-    }
-
-    .tag-fin { background: rgba(37,99,235,0.12); color: var(--blue-light); }
-    .tag-crypto { background: rgba(245,158,11,0.1); color: var(--gold-light); }
-
-    /* FEATURED CALC DEMO */
-    .demo-section {
-      background: var(--surface);
-      border-top: 1px solid var(--border);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .demo-inner {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 4rem;
-      align-items: center;
-      max-width: 1100px;
-      margin: 0 auto;
-    }
-
-    .demo-calc {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 2rem;
-    }
-
-    .demo-calc h3 {
-      font-family: var(--font-head);
-      font-size: 1.1rem;
-      font-weight: 700;
-      margin-bottom: 1.5rem;
-      color: var(--white);
-    }
-
-    .calc-field {
-      margin-bottom: 1.2rem;
-    }
-
-    .calc-field label {
-      display: block;
-      font-size: 0.78rem;
-      color: var(--gray);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 0.4rem;
-    }
-
-    .calc-field input {
-      width: 100%;
-      background: var(--navy2);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 0.7rem 1rem;
-      color: var(--white);
-      font-family: var(--font-mono);
-      font-size: 0.95rem;
-      outline: none;
-      transition: border-color 0.2s;
-    }
-
-    .calc-field input:focus { border-color: var(--blue); }
-
-    .calc-btn {
-      width: 100%;
-      background: var(--blue);
-      color: var(--white);
-      border: none;
-      border-radius: 8px;
-      padding: 0.85rem;
-      font-family: var(--font-body);
-      font-size: 0.95rem;
-      font-weight: 500;
-      cursor: pointer;
-      transition: background 0.2s;
-      margin-top: 0.5rem;
-    }
-
-    .calc-btn:hover { background: var(--blue-light); }
-
-    .calc-result {
-      margin-top: 1.5rem;
-      padding: 1.25rem;
-      background: var(--navy2);
-      border-radius: 10px;
-      border: 1px solid var(--border);
-      display: none;
-    }
-
-    .calc-result.show { display: block; }
-
-    .result-label {
-      font-size: 0.75rem;
-      color: var(--gray);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 0.25rem;
-    }
-
-    .result-value {
-      font-family: var(--font-mono);
-      font-size: 1.8rem;
-      font-weight: 600;
-      color: var(--green);
-    }
-
-    .result-breakdown {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 0.75rem;
-      margin-top: 1rem;
-    }
-
-    .breakdown-item { }
-    .breakdown-label { font-size: 0.72rem; color: var(--gray); }
-    .breakdown-val {
-      font-family: var(--font-mono);
-      font-size: 0.95rem;
-      color: var(--white);
-      font-weight: 600;
-    }
-
-    /* WHY SECTION */
-    .why-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-      gap: 1.5rem;
-    }
-
-    .why-card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 1.5rem;
-    }
-
-    .why-icon {
-      font-size: 1.5rem;
-      margin-bottom: 1rem;
-    }
-
-    .why-title {
-      font-family: var(--font-head);
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 0.5rem;
-      color: var(--white);
-    }
-
-    .why-desc {
-      font-size: 0.83rem;
-      color: var(--gray);
-      line-height: 1.6;
-    }
-
-    /* FOOTER */
-    footer {
-      background: var(--navy2);
-      border-top: 1px solid var(--border);
-      padding: 3rem 5% 2rem;
-    }
-
-    .footer-inner {
-      display: grid;
-      grid-template-columns: 2fr 1fr 1fr;
-      gap: 3rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .footer-brand .logo { font-size: 1.2rem; }
-
-    .footer-tagline {
-      font-size: 0.83rem;
-      color: var(--gray);
-      margin-top: 0.75rem;
-      line-height: 1.6;
-      max-width: 260px;
-    }
-
-    .footer-col h4 {
-      font-family: var(--font-head);
-      font-size: 0.85rem;
-      font-weight: 700;
-      color: var(--white);
-      margin-bottom: 1rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-    }
-
-    .footer-col ul { list-style: none; }
-
-    .footer-col ul li {
-      margin-bottom: 0.6rem;
-    }
-
-    .footer-col ul li a {
-      color: var(--gray);
-      text-decoration: none;
-      font-size: 0.85rem;
-      transition: color 0.2s;
-    }
-
-    .footer-col ul li a:hover { color: var(--white); }
-
-    .footer-bottom {
-      border-top: 1px solid var(--border);
-      padding-top: 1.5rem;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.78rem;
-      color: var(--gray);
-    }
-
-    /* RESPONSIVE */
-    @media (max-width: 768px) {
-      .nav-links { display: none; }
-      .demo-inner { grid-template-columns: 1fr; gap: 2rem; }
-      .footer-inner { grid-template-columns: 1fr; gap: 2rem; }
-      .stats-bar { gap: 2rem; }
-      .hero-btns { flex-direction: column; }
-      .btn-primary, .btn-secondary { text-align: center; justify-content: center; }
-    }
+    .about-text { color: var(--gray); font-size: 0.95rem; line-height: 1.85; max-width: 820px; margin-bottom: 1.1rem; }
+    .about-text a, .cat-list a { color: var(--blue-light); }
+    .cat-list { margin-top: 0.75rem; padding-left: 1.1rem; color: var(--gray); font-size: 0.84rem; line-height: 1.8; }
+    .promise { background: var(--card); border: 1px solid var(--border); border-left: 3px solid var(--gold); border-radius: 12px; padding: 1.5rem 1.75rem; max-width: 820px; margin-top: 2rem; }
+    .promise h3 { font-family: var(--font-h); font-size: 1.05rem; margin-bottom: 0.5rem; }
+    .promise p { color: var(--gray); font-size: 0.9rem; line-height: 1.75; }
+    .step-num { font-family: var(--font-m); font-size: 0.75rem; color: var(--gold2); letter-spacing: 0.08em; margin-bottom: 0.6rem; }
+    .cat-count { font-family: var(--font-m); font-size: 0.72rem; color: var(--gold2); margin-bottom: 0.5rem; }
   </style>
 </head>
+<body data-accent="finance">
 
+  <div data-include="/partials/header.html"></div>
 
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-6D0QY08N9G"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+  <main>
 
-  gtag('config', 'G-6D0QY08N9G');
-</script>
-
-<body>
-
-  <!-- NAV -->
-  <nav>
-    <a href="/" class="logo">Calcy<span>Kit</span></a>
-    <ul class="nav-links">
-      <li><a href="#finance">Finance</a></li>
-      <li><a href="#crypto">Crypto</a></li>
-      <li><a href="/blog/">Blog</a></li>
-      <li><a href="#calculators" class="nav-cta">All Calculators</a></li>
-    </ul>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero-bg"></div>
-    <div class="hero-grid"></div>
-    <div class="hero-content">
-      <div class="hero-badge">100% Free · No Signup Required</div>
-      <h1>
-        Smart <span class="accent-blue">Finance</span> &<br>
-        <span class="accent-gold">Crypto</span> Calculators
-      </h1>
-      <p class="hero-sub">
-        Professional-grade calculators for loans, investments, crypto profits, trading risk, and more. Make smarter money decisions in seconds.
-      </p>
-      <div class="hero-btns">
-        <a href="#calculators" class="btn-primary">Explore Calculators →</a>
-        <a href="#demo" class="btn-secondary">Try EMI Calculator</a>
+    <section class="hero" style="max-width:none; padding-top:110px;">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="hero-grid-bg" aria-hidden="true"></div>
+      <div class="hero-content">
+        <div class="hero-badge">100% Free · No Signup Required</div>
+        <h1>Smart <span class="accent-blue">Finance</span> &amp;<br><span class="accent-gold">Crypto</span> Calculators</h1>
+        <p class="hero-sub">CalcyKit gives you professional-grade calculators for loans, mortgages, investments and crypto trading. Every formula is explained, every result is instant, and every tool is free to use.</p>
+        <div class="hero-btns">
+          <a href="#calculators" class="btn-primary">Explore Calculators →</a>
+          <a href="#demo" class="btn-secondary">Try the EMI Calculator</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- STATS -->
-  <div class="stats-bar">
-    <div class="stat-item">
-      <div class="stat-num">14<span class="unit">+</span></div>
-      <div class="stat-label">Free Calculators</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-num">100<span class="unit">%</span></div>
-      <div class="stat-label">Free Forever</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-num">2</div>
-      <div class="stat-label">Niches Covered</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-num">0</div>
-      <div class="stat-label">Signup Required</div>
-    </div>
-  </div>
-
-  <!-- CALCULATORS -->
-  <section id="calculators">
-    <div class="section-label">Tools</div>
-    <h2>All Calculators</h2>
-    <p class="section-sub">Pick a calculator, get instant results. No fluff, no login, no ads blocking your way.</p>
-
-    <div class="cat-tabs">
-      <button class="cat-tab active-fin" onclick="filterCards('all', this)">All</button>
-      <button class="cat-tab" onclick="filterCards('finance', this)">Finance</button>
-      <button class="cat-tab" onclick="filterCards('crypto', this)">Crypto</button>
+    <div class="stats-bar">
+      <div class="stat-item"><div class="stat-num">39<span class="unit">+</span></div><div class="stat-label">Free Calculators</div></div>
+      <div class="stat-item"><div class="stat-num">2</div><div class="stat-label">Live Categories</div></div>
+      <div class="stat-item"><div class="stat-num">100<span class="unit">%</span></div><div class="stat-label">Free to Use</div></div>
+      <div class="stat-item"><div class="stat-num">0</div><div class="stat-label">Signup Required</div></div>
     </div>
 
-    <div class="calc-grid" id="calcGrid">
+    <section id="about" aria-labelledby="about-heading">
+      <div class="section-label">About CalcyKit</div>
+      <h2 id="about-heading">Calculators you can trust, explained in plain language</h2>
+      <p class="about-text">CalcyKit is an independent project that builds free online calculators for the money decisions people make again and again: taking a loan, buying a home, paying a loan off early, saving toward a goal, or sizing a crypto trade. Each calculator sits on its own page with the formula it uses, a worked example with real numbers, notes on what the result does and does not mean, and answers to the questions people actually ask.</p>
+      <p class="about-text">Most calculator sites hide the math behind a single answer, or ask you to sign up before you see a result. CalcyKit does the opposite. You type your numbers, you see the result immediately, and you can read exactly how it was calculated. Our loan calculators cover the whole journey, from <a href="/finance/emi-calculator.html">estimating a monthly payment</a> and <a href="/finance/apr-calculator.html">finding the real APR</a>, to <a href="/finance/loan-affordability-calculator.html">checking how much you can borrow</a> and <a href="/finance/loan-prepayment-calculator.html">working out how much extra payments save</a>.</p>
+    </section>
 
-      <!-- Finance Cards -->
-      <a href="/finance/emi-calculator.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">💳</div>
-        <div class="card-title">EMI / Loan Calculator</div>
-        <div class="card-desc">Calculate monthly installment for home, car, or personal loans instantly.</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
-      <a href="/finance/home-loan-emi-calculator.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">🏠</div>
-        <div class="card-title">Home Loan EMI Calculator</div>
-        <div class="card-desc">Calculate your exact home loan monthly payment including down payment impact and prepayment scenarios. See your full amortization breakdown and total interest cost instantly..</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
+    <section id="mission" aria-labelledby="mission-heading">
+      <div class="section-label">Mission &amp; Vision</div>
+      <h2 id="mission-heading">Why we built CalcyKit</h2>
+      <p class="section-sub">Money math should be clear, free and checkable by anyone.</p>
+      <div class="mission-grid">
+        <article class="mission-card">
+          <div class="mission-icon" aria-hidden="true">🎯</div>
+          <h3>Our Mission</h3>
+          <p>To give everyone, including students, freelancers, homeowners, traders and small business owners, free and accurate calculators for the financial decisions that matter, with the formula and the reasoning shown, so nobody needs a finance degree, a subscription or a spreadsheet to understand their numbers.</p>
+        </article>
+        <article class="mission-card">
+          <div class="mission-icon" aria-hidden="true">🔭</div>
+          <h3>Our Vision</h3>
+          <p>To become the first place people think of for quick, trustworthy calculations: a brand known for being accurate, honest about its limits, and genuinely useful. We will grow carefully, from finance and crypto into percentage calculators and other everyday tools, and we would rather publish fewer calculators that are right than many that are not.</p>
+        </article>
+      </div>
+    </section>
 
-      <a href="/finance/compound-interest.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">📈</div>
-        <div class="card-title">Compound Interest</div>
-        <div class="card-desc">See how your money grows over time with the power of compounding.</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
+    <section aria-labelledby="values-heading">
+      <div class="section-label">What We Stand For</div>
+      <h2 id="values-heading">The CalcyKit standard</h2>
+      <p class="section-sub">Six principles that every calculator on the site is held to.</p>
+      <div class="why-grid">
+        <article class="why-card"><div class="why-icon" aria-hidden="true">🔍</div><h3 class="why-title">Transparent</h3><p class="why-desc">Every page shows the formula, the variables and a worked example. You can check the answer yourself.</p></article>
+        <article class="why-card"><div class="why-icon" aria-hidden="true">✅</div><h3 class="why-title">Accurate</h3><p class="why-desc">Calculators are checked against independent calculations and edge cases such as a 0% rate before they go live.</p></article>
+        <article class="why-card"><div class="why-icon" aria-hidden="true">🆓</div><h3 class="why-title">Free to use</h3><p class="why-desc">No account, no email, no paywall. Open a page and calculate.</p></article>
+        <article class="why-card"><div class="why-icon" aria-hidden="true">🔒</div><h3 class="why-title">Private by design</h3><p class="why-desc">Calculations run in your browser, so the numbers you type are not sent to us.</p></article>
+        <article class="why-card"><div class="why-icon" aria-hidden="true">💬</div><h3 class="why-title">Plain language</h3><p class="why-desc">Clear explanations and honest notes, including when to check with a lender or adviser.</p></article>
+        <article class="why-card"><div class="why-icon" aria-hidden="true">📱</div><h3 class="why-title">Mobile first</h3><p class="why-desc">Designed to work on a phone first, on any screen size, without pinching or zooming.</p></article>
+      </div>
+      <div class="promise">
+        <h3>Our promise</h3>
+        <p>We will show our math, say plainly what a calculator cannot know, and keep the tools easy to use. Results are estimates for planning and comparison. They are not financial advice, and they do not replace your lender, bank or a qualified adviser.</p>
+      </div>
+    </section>
 
-      <a href="/finance/roi-calculator.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">🎯</div>
-        <div class="card-title">ROI Calculator</div>
-        <div class="card-desc">Calculate return on investment for any asset or business decision.</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
+    <section aria-labelledby="how-heading">
+      <div class="section-label">How We Build</div>
+      <h2 id="how-heading">How every calculator is made</h2>
+      <p class="section-sub">A simple process that keeps the results dependable.</p>
+      <div class="why-grid">
+        <article class="why-card"><div class="step-num">STEP 1</div><h3 class="why-title">Pick the right formula</h3><p class="why-desc">We start from the standard financial model for the problem, such as reducing-balance amortization or compound growth.</p></article>
+        <article class="why-card"><div class="step-num">STEP 2</div><h3 class="why-title">Verify it independently</h3><p class="why-desc">The numbers are recalculated separately to make sure the calculator matches.</p></article>
+        <article class="why-card"><div class="step-num">STEP 3</div><h3 class="why-title">Test the edges</h3><p class="why-desc">Zero rates, bad inputs, large values, phones and desktops are all tested before publishing.</p></article>
+        <article class="why-card"><div class="step-num">STEP 4</div><h3 class="why-title">Explain the result</h3><p class="why-desc">Each page adds a worked example, notes and FAQs so the answer makes sense.</p></article>
+      </div>
+    </section>
 
-      <a href="/finance/savings-goal.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">🏦</div>
-        <div class="card-title">Savings Goal</div>
-        <div class="card-desc">How much to save monthly to reach your target in the given time.</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
+    <section id="calculators" aria-labelledby="catalog-heading">
+      <div class="section-label">Categories &amp; Tools</div>
+      <h2 id="catalog-heading">All 39 calculators</h2>
+      <p class="section-sub">Pick a calculator and get instant results. No login, no waiting.</p>
 
-      <a href="/finance/break-even.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">⚖️</div>
-        <div class="card-title">Break-even Calculator</div>
-        <div class="card-desc">Find the exact point where your business covers all its costs.</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
-
-      <a href="/finance/investment-growth.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">💹</div>
-        <div class="card-title">Investment Growth</div>
-        <div class="card-desc">Project your investment portfolio value with regular contributions.</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
-      <a href="/finance/home-loan-prepayment-calcultator.html" class="calc-card finance" data-cat="finance">
-        <div class="card-icon icon-fin">💹</div>
-        <div class="card-title">Home Loan Calculator with Prepayment</div>
-        <div class="card-desc">Calculate the home loan with prepaymen Monthly vs Lumpsum.</div>
-        <span class="card-tag tag-fin">FINANCE</span>
-      </a>
-
-      <!-- Crypto Cards -->
-      <a href="/crypto/profit-loss.html" class="calc-card crypto" data-cat="crypto">
-        <div class="card-icon icon-crypto">₿</div>
-        <div class="card-title">Crypto Profit / Loss</div>
-        <div class="card-desc">Calculate exact profit or loss on any crypto trade including fees.</div>
-        <span class="card-tag tag-crypto">CRYPTO</span>
-      </a>
-
-      <a href="/crypto/position-size.html" class="calc-card crypto" data-cat="crypto">
-        <div class="card-icon icon-crypto">📐</div>
-        <div class="card-title">Position Size</div>
-        <div class="card-desc">Calculate safe position size based on your account balance and risk %.</div>
-        <span class="card-tag tag-crypto">CRYPTO</span>
-      </a>
-
-      <a href="/crypto/dca-calculator.html" class="calc-card crypto" data-cat="crypto">
-        <div class="card-icon icon-crypto">🔄</div>
-        <div class="card-title">DCA Calculator</div>
-        <div class="card-desc">Dollar cost averaging — find your average buy price across multiple purchases.</div>
-        <span class="card-tag tag-crypto">CRYPTO</span>
-      </a>
-
-      <a href="/crypto/risk-reward.html" class="calc-card crypto" data-cat="crypto">
-        <div class="card-icon icon-crypto">⚡</div>
-        <div class="card-title">Risk / Reward Ratio</div>
-        <div class="card-desc">Evaluate trade quality with entry, stop loss, and take profit levels.</div>
-        <span class="card-tag tag-crypto">CRYPTO</span>
-      </a>
-
-      <a href="/crypto/portfolio-allocation.html" class="calc-card crypto" data-cat="crypto">
-        <div class="card-icon icon-crypto">🥧</div>
-        <div class="card-title">Portfolio Allocation</div>
-        <div class="card-desc">Split your investment across assets with percentage-based allocation.</div>
-        <span class="card-tag tag-crypto">CRYPTO</span>
-      </a>
-
-      <a href="/crypto/crypto-tax.html" class="calc-card crypto" data-cat="crypto">
-        <div class="card-icon icon-crypto">📋</div>
-        <div class="card-title">Crypto Tax Estimator</div>
-        <div class="card-desc">Estimate capital gains tax on your crypto trades by jurisdiction.</div>
-        <span class="card-tag tag-crypto">CRYPTO</span>
-      </a>
-
-    </div>
-  </section>
-
-  <!-- LIVE DEMO -->
-  <section class="demo-section" id="demo">
-    <div class="demo-inner">
-      <div>
-        <div class="section-label">Live Demo</div>
-        <h2>Try it right now</h2>
-        <p class="section-sub">No signup. No loading screens. Just enter your numbers and get instant results.</p>
-        <p style="color: var(--gray); font-size: 0.85rem; line-height: 1.7;">
-          Every calculator on CalcyKit works this way — fast, accurate, and completely free. We also explain every formula so you understand the math behind your results.
-        </p>
+      <div class="category-intro">
+        <article class="category-intro-card" id="finance">
+          <div class="cat-icon" aria-hidden="true">💳</div>
+          <h3>Finance</h3>
+          <div class="cat-count">33 CALCULATORS</div>
+          <p>Everything for borrowing and saving: loan payments, mortgages, APR and total cost, affordability, prepayment, plus compound interest, ROI, savings goals and break-even analysis.</p>
+          <ul class="cat-list">
+            <li><a href="#loans">Loans &amp; EMI</a> (28)</li>
+            <li><a href="#invest">Investing, Savings &amp; Business</a> (5)</li>
+          </ul>
+        </article>
+        <article class="category-intro-card" id="crypto">
+          <div class="cat-icon" aria-hidden="true">₿</div>
+          <h3>Crypto</h3>
+          <div class="cat-count">6 CALCULATORS</div>
+          <p>Tools for traders and long-term holders: profit and loss, position sizing, dollar-cost averaging, risk-to-reward, portfolio allocation and tax estimation.</p>
+        </article>
+        <article class="category-intro-card soon" id="percentage">
+          <div class="cat-icon" aria-hidden="true">%</div>
+          <h3>Percentage</h3>
+          <p>Percentage change, discounts, markups, tips and everyday percentage math. Arriving soon.</p>
+          <span class="soon-badge">Coming Soon</span>
+        </article>
       </div>
 
-      <div class="demo-calc">
-        <h3>💳 EMI Loan Calculator</h3>
+      <div class="cat-tabs" role="tablist" aria-label="Filter calculators by category">
+        <button class="cat-tab active-fin" onclick="filterCards('all', this)" role="tab" aria-selected="true">All</button>
+        <button class="cat-tab" onclick="filterCards('loans', this)" role="tab" aria-selected="false" id="loans">Loans &amp; EMI</button>
+        <button class="cat-tab" onclick="filterCards('invest', this)" role="tab" aria-selected="false" id="invest">Investing &amp; Business</button>
+        <button class="cat-tab" onclick="filterCards('crypto', this)" role="tab" aria-selected="false">Crypto</button>
+      </div>
 
-        <div class="calc-field">
-          <label>Loan Amount ($)</label>
-          <input type="number" id="loanAmount" placeholder="e.g. 100000" value="100000">
-        </div>
-        <div class="calc-field">
-          <label>Annual Interest Rate (%)</label>
-          <input type="number" id="interestRate" placeholder="e.g. 8.5" value="8.5" step="0.1">
-        </div>
-        <div class="calc-field">
-          <label>Loan Term (Months)</label>
-          <input type="number" id="loanTerm" placeholder="e.g. 60" value="60">
-        </div>
+      <div class="calc-grid" id="calc-grid">
+        <a href="/finance/emi-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">💳</div>
+          <div class="card-title">EMI, Loan Payment & Monthly Payment</div>
+          <div class="card-desc">Monthly installment for any loan, with Loan Payment and Monthly Payment modes in one page.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/home-loan-emi-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🏠</div>
+          <div class="card-title">Home Loan EMI</div>
+          <div class="card-desc">Home loan EMI with total interest and a full breakdown.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/personal-loan-emi-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">👤</div>
+          <div class="card-title">Personal Loan EMI</div>
+          <div class="card-desc">Monthly payment and total cost for personal loans.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/car-loan-emi-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🚗</div>
+          <div class="card-title">Car Loan EMI</div>
+          <div class="card-desc">Car loan payment with down payment and trade-in.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/mortgage-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🏦</div>
+          <div class="card-title">Mortgage Calculator</div>
+          <div class="card-desc">Mortgage payment and total interest over the term.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-interest-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">📊</div>
+          <div class="card-title">Loan Interest</div>
+          <div class="card-desc">Total interest you will pay on a loan.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-amortization-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">📅</div>
+          <div class="card-title">Loan Amortization</div>
+          <div class="card-desc">Month-by-month principal and interest schedule.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-affordability-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">💰</div>
+          <div class="card-title">Loan Affordability & Borrowing Power</div>
+          <div class="card-desc">How much you can borrow from income and existing debts.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-eligibility-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">✅</div>
+          <div class="card-title">Loan Eligibility</div>
+          <div class="card-desc">Estimate eligibility from income and expenses, with recommendations.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-payoff-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🏁</div>
+          <div class="card-title">Loan Payoff</div>
+          <div class="card-desc">Payoff time and interest saved with extra payments.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-prepayment-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">⚡</div>
+          <div class="card-title">Loan Prepayment, Extra Payment & Overpayment</div>
+          <div class="card-desc">Four tabs: prepayment, extra payments, early payoff and overpayment.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/emi-reduction-vs-tenure-reduction-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">⚖️</div>
+          <div class="card-title">EMI Reduction vs Tenure Reduction</div>
+          <div class="card-desc">After a prepayment, compare lowering the EMI with shortening the tenure.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-refinancing-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🔄</div>
+          <div class="card-title">Loan Refinancing</div>
+          <div class="card-desc">Monthly savings, break-even and net saving from refinancing a loan.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/balance-transfer-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">💳</div>
+          <div class="card-title">Balance Transfer</div>
+          <div class="card-desc">Is a 0% credit card balance transfer worth it after the fee?</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-restructuring-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🧩</div>
+          <div class="card-title">Loan Restructuring</div>
+          <div class="card-desc">Model a lower rate, longer term or payment holiday on your loan.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/mortgage-prepayment-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🏡</div>
+          <div class="card-title">Mortgage Prepayment</div>
+          <div class="card-desc">Pay off your mortgage early, with prepayment penalty.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/home-loan-prepayment-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🏠</div>
+          <div class="card-title">Home Loan Prepayment</div>
+          <div class="card-desc">Interest and tenure saved by prepaying a home loan.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-term-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">⏳</div>
+          <div class="card-title">Loan Term</div>
+          <div class="card-desc">How long a loan takes to pay off at your payment.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/total-cost-of-loan-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🧾</div>
+          <div class="card-title">Total Cost of Loan</div>
+          <div class="card-desc">Interest plus your own fees: the full cost of borrowing.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/apr-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">📑</div>
+          <div class="card-title">APR Calculator</div>
+          <div class="card-desc">The real APR of a loan once fees are included.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/effective-interest-rate-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">📐</div>
+          <div class="card-title">Effective Interest Rate</div>
+          <div class="card-desc">Convert a nominal rate to the effective annual rate.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/interest-rate-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🔎</div>
+          <div class="card-title">Interest Rate</div>
+          <div class="card-desc">Find the interest rate from payment, amount and term.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/fixed-vs-variable-rate-loan-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🔀</div>
+          <div class="card-title">Fixed vs Variable Rate</div>
+          <div class="card-desc">Compare a fixed-rate loan with a variable-rate loan.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-comparison-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">⚖️</div>
+          <div class="card-title">Loan Comparison</div>
+          <div class="card-desc">Compare two loan offers side by side.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/down-payment-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🔑</div>
+          <div class="card-title">Down Payment & Loan Deposit</div>
+          <div class="card-desc">Down payment, loan amount and loan-to-value.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/debt-to-income-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">📉</div>
+          <div class="card-title">Debt-to-Income Ratio</div>
+          <div class="card-desc">Your DTI ratio and how lenders may see it.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-to-income-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">📈</div>
+          <div class="card-title">Loan-to-Income</div>
+          <div class="card-desc">Loan size relative to annual income.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/loan-to-value-calculator.html" class="calc-card" data-cat="loans">
+          <div class="card-icon icon-fin" aria-hidden="true">🏘️</div>
+          <div class="card-title">Loan-to-Value (LTV)</div>
+          <div class="card-desc">LTV ratio from loan amount and property value.</div>
+          <span class="card-tag tag-fin">LOANS</span>
+        </a>
+        <a href="/finance/compound-interest.html" class="calc-card" data-cat="invest">
+          <div class="card-icon icon-fin" aria-hidden="true">📈</div>
+          <div class="card-title">Compound Interest</div>
+          <div class="card-desc">See how your money grows with compounding.</div>
+          <span class="card-tag tag-fin">INVESTING</span>
+        </a>
+        <a href="/finance/roi-calculator.html" class="calc-card" data-cat="invest">
+          <div class="card-icon icon-fin" aria-hidden="true">🎯</div>
+          <div class="card-title">ROI Calculator</div>
+          <div class="card-desc">Return on investment for any asset or decision.</div>
+          <span class="card-tag tag-fin">INVESTING</span>
+        </a>
+        <a href="/finance/savings-goal.html" class="calc-card" data-cat="invest">
+          <div class="card-icon icon-fin" aria-hidden="true">🏦</div>
+          <div class="card-title">Savings Goal</div>
+          <div class="card-desc">Monthly saving needed to reach a target.</div>
+          <span class="card-tag tag-fin">INVESTING</span>
+        </a>
+        <a href="/finance/investment-growth.html" class="calc-card" data-cat="invest">
+          <div class="card-icon icon-fin" aria-hidden="true">💹</div>
+          <div class="card-title">Investment Growth</div>
+          <div class="card-desc">Project portfolio value with regular contributions.</div>
+          <span class="card-tag tag-fin">INVESTING</span>
+        </a>
+        <a href="/finance/break-even.html" class="calc-card" data-cat="invest">
+          <div class="card-icon icon-fin" aria-hidden="true">⚖️</div>
+          <div class="card-title">Break-Even</div>
+          <div class="card-desc">The point where a business covers all its costs.</div>
+          <span class="card-tag tag-fin">INVESTING</span>
+        </a>
+        <a href="/crypto/profit-loss.html" class="calc-card" data-cat="crypto">
+          <div class="card-icon icon-crypto" aria-hidden="true">₿</div>
+          <div class="card-title">Crypto Profit / Loss</div>
+          <div class="card-desc">Exact profit or loss on a trade, fees included.</div>
+          <span class="card-tag tag-crypto">CRYPTO</span>
+        </a>
+        <a href="/crypto/position-size.html" class="calc-card" data-cat="crypto">
+          <div class="card-icon icon-crypto" aria-hidden="true">📐</div>
+          <div class="card-title">Position Size</div>
+          <div class="card-desc">Safe position size from balance and risk %.</div>
+          <span class="card-tag tag-crypto">CRYPTO</span>
+        </a>
+        <a href="/crypto/dca-calculator.html" class="calc-card" data-cat="crypto">
+          <div class="card-icon icon-crypto" aria-hidden="true">🔄</div>
+          <div class="card-title">DCA Calculator</div>
+          <div class="card-desc">Average buy price across multiple purchases.</div>
+          <span class="card-tag tag-crypto">CRYPTO</span>
+        </a>
+        <a href="/crypto/risk-reward.html" class="calc-card" data-cat="crypto">
+          <div class="card-icon icon-crypto" aria-hidden="true">⚡</div>
+          <div class="card-title">Risk / Reward Ratio</div>
+          <div class="card-desc">Trade quality from entry, stop loss and target.</div>
+          <span class="card-tag tag-crypto">CRYPTO</span>
+        </a>
+        <a href="/crypto/portfolio-allocation.html" class="calc-card" data-cat="crypto">
+          <div class="card-icon icon-crypto" aria-hidden="true">🥧</div>
+          <div class="card-title">Portfolio Allocation</div>
+          <div class="card-desc">Split an investment across assets by percentage.</div>
+          <span class="card-tag tag-crypto">CRYPTO</span>
+        </a>
+        <a href="/crypto/crypto-tax.html" class="calc-card" data-cat="crypto">
+          <div class="card-icon icon-crypto" aria-hidden="true">📋</div>
+          <div class="card-title">Crypto Tax Estimator</div>
+          <div class="card-desc">Estimate capital gains tax on crypto trades.</div>
+          <span class="card-tag tag-crypto">CRYPTO</span>
+        </a>
+      </div>
+    </section>
 
-        <button class="calc-btn" onclick="calcEMI()">Calculate EMI</button>
-
-        <div class="calc-result" id="emiResult">
-          <div class="result-label">Monthly EMI</div>
-          <div class="result-value" id="emiValue">$0</div>
-          <div class="result-breakdown">
-            <div class="breakdown-item">
-              <div class="breakdown-label">Total Payment</div>
-              <div class="breakdown-val" id="totalPayment">$0</div>
-            </div>
-            <div class="breakdown-item">
-              <div class="breakdown-label">Total Interest</div>
-              <div class="breakdown-val" id="totalInterest">$0</div>
+    <section class="demo-section" id="demo" aria-labelledby="demo-heading">
+      <div class="demo-inner">
+        <div>
+          <div class="section-label">Live Demo</div>
+          <h2 id="demo-heading">Try it right now</h2>
+          <p class="section-sub">Enter your numbers and see the result instantly.</p>
+          <p style="color: var(--gray); font-size: 0.85rem; line-height: 1.7;">Every calculator on CalcyKit works this way. For the full version with Loan Payment and Monthly Payment modes, open the <a href="/finance/emi-calculator.html" style="color: var(--blue-light);">EMI Calculator</a>.</p>
+        </div>
+        <div class="demo-calc">
+          <h3>💳 EMI Loan Calculator</h3>
+          <div class="demo-field"><label for="demoLoanAmount">Loan Amount</label><input type="number" id="demoLoanAmount" value="100000" inputmode="decimal"></div>
+          <div class="demo-field"><label for="demoInterestRate">Annual Interest Rate (%)</label><input type="number" id="demoInterestRate" value="8.5" step="0.1" inputmode="decimal"></div>
+          <div class="demo-field"><label for="demoLoanTerm">Loan Term (Months)</label><input type="number" id="demoLoanTerm" value="60" inputmode="numeric"></div>
+          <button class="calc-btn" onclick="calcDemoEMI()">Calculate EMI</button>
+          <div class="demo-result" id="demoEmiResult">
+            <div class="demo-result-label">Monthly EMI</div>
+            <div class="demo-result-value" id="demoEmiValue">$0</div>
+            <div class="demo-breakdown">
+              <div><div class="demo-breakdown-label">Total Payment</div><div class="demo-breakdown-val" id="demoTotalPayment">$0</div></div>
+              <div><div class="demo-breakdown-label">Total Interest</div><div class="demo-breakdown-val" id="demoTotalInterest">$0</div></div>
             </div>
           </div>
+          <div id="demoError" style="display:none; color:#fca5a5; font-size:0.85rem; margin-top:0.75rem;"></div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- WHY US -->
-  <section>
-    <div class="section-label">Why CalcyKit</div>
-    <h2>Built for serious users</h2>
-    <p class="section-sub">Not another generic calculator site. Built for people who actually care about their money.</p>
+    <section aria-labelledby="use-heading">
+      <div class="section-label">Who It's For</div>
+      <h2 id="use-heading">One toolkit for every stage of your money life</h2>
+      <p class="about-text">If you are taking a loan, start with the <a href="/finance/emi-calculator.html">EMI calculator</a> for the monthly payment, then use the <a href="/finance/total-cost-of-loan-calculator.html">total cost</a> and <a href="/finance/apr-calculator.html">APR</a> calculators to include fees and compare offers with the <a href="/finance/loan-comparison-calculator.html">loan comparison</a> tool. Buying a home? The <a href="/finance/mortgage-calculator.html">mortgage</a>, <a href="/finance/down-payment-calculator.html">down payment</a>, <a href="/finance/loan-to-value-calculator.html">loan-to-value</a> and <a href="/finance/loan-affordability-calculator.html">affordability</a> calculators show what you can borrow and what it costs.</p>
+      <p class="about-text">Already have a loan? The <a href="/finance/loan-prepayment-calculator.html">prepayment, extra payment and overpayment calculator</a> and the <a href="/finance/mortgage-prepayment-calculator.html">mortgage prepayment calculator</a> show how much interest and time you save by paying more, and the <a href="/finance/loan-term-calculator.html">loan term calculator</a> tells you when you will be debt-free.</p>
+      <p class="about-text">For saving and investing, use the <a href="/finance/savings-goal.html">savings goal</a>, <a href="/finance/compound-interest.html">compound interest</a>, <a href="/finance/investment-growth.html">investment growth</a> and <a href="/finance/roi-calculator.html">ROI</a> calculators. Crypto traders can size positions with the <a href="/crypto/position-size.html">position size calculator</a>, check trades with the <a href="/crypto/risk-reward.html">risk/reward calculator</a> and track results with the <a href="/crypto/profit-loss.html">profit/loss calculator</a>. A percentage calculator category is planned next.</p>
+    </section>
 
-    <div class="why-grid">
-      <div class="why-card">
-        <div class="why-icon">⚡</div>
-        <div class="why-title">Instant Results</div>
-        <div class="why-desc">No loading, no waiting. Results update as you type. Built on pure JavaScript — zero server dependency.</div>
+    <section aria-labelledby="faq-heading">
+      <div class="section-label">Common Questions</div>
+      <h2 id="faq-heading">Frequently Asked Questions</h2>
+      <p class="section-sub">Quick answers about CalcyKit and which calculator to use.</p>
+      <div style="max-width: 800px;">
+        <div class="faq-item">
+          <div class="faq-question">What is CalcyKit?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>CalcyKit is a free collection of finance and crypto calculators. You enter your own numbers and get instant results, along with the formula, a worked example and plain-language notes so you understand the answer, not just the number.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Is CalcyKit really free, with no signup?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Yes. Every calculator is free, with no account, no email and no credit card. Calculations run in your browser, so the numbers you type stay on your device.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">How accurate are the calculators?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>They use standard formulas, such as the reducing-balance EMI formula and standard compound interest. Loan calculators are checked against independent calculations before they are published, and each page shows its formula and a worked example so you can verify the result yourself.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Which calculator should I use to compare loan offers?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Start with the EMI calculator for the monthly payment, then the Total Cost of Loan and APR calculators to include fees, and the Loan Comparison calculator to put two offers side by side. For a mortgage, add the Mortgage Prepayment calculator to see the effect of paying extra.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Can CalcyKit replace my lender or financial adviser?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>No. Results are estimates for planning and comparison. Lenders have their own rules, fees and rounding, and eligibility depends on factors a calculator cannot see. Check with local lenders and, for big decisions, a qualified adviser.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Do the crypto calculators work with any exchange?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Yes. You enter your own prices, fees and position sizes, so the results are not tied to any exchange or wallet.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">Which currencies can I use?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Any. The calculators work with plain numbers and are not tied to a currency, so enter amounts without a symbol.</p></div>
+        </div>
+        <div class="faq-item">
+          <div class="faq-question">When will the percentage calculators launch?<span class="faq-icon">+</span></div>
+          <div class="faq-answer"><p>Percentage calculators (percentage change, discounts, markups, tips and more) are the planned third category. Watch this page and the blog for the launch.</p></div>
+        </div>
       </div>
-      <div class="why-card">
-        <div class="why-icon">🎯</div>
-        <div class="why-title">Formula Transparent</div>
-        <div class="why-desc">Every calculator shows the formula used. You understand the math, not just the answer.</div>
-      </div>
-      <div class="why-card">
-        <div class="why-icon">📱</div>
-        <div class="why-title">Mobile First</div>
-        <div class="why-desc">Designed for your phone first. Works perfectly on any screen size without pinching or zooming.</div>
-      </div>
-      <div class="why-card">
-        <div class="why-icon">🔒</div>
-        <div class="why-title">Zero Data Collected</div>
-        <div class="why-desc">All calculations happen in your browser. We never see your numbers. No account, no tracking.</div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FOOTER -->
-  <footer>
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a href="/" class="logo">Calcy<span>Kit</span></a>
-        <p class="footer-tagline">Free finance and crypto calculators for smarter money decisions. No signup. No fluff.</p>
-      </div>
-      <div class="footer-col">
-        <h4>Finance</h4>
-        <ul>
-          <li><a href="/finance/emi-calculator.html">EMI Calculator</a></li>
-          <li><a href="/finance/compound-interest.html">Compound Interest</a></li>
-          <li><a href="/finance/roi-calculator.html">ROI Calculator</a></li>
-          <li><a href="/finance/savings-goal.html">Savings Goal</a></li>
-          <li><a href="/finance/break-even.html">Break-even</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Crypto</h4>
-        <ul>
-          <li><a href="/crypto/profit-loss.html">Profit / Loss</a></li>
-          <li><a href="/crypto/position-size.html">Position Size</a></li>
-          <li><a href="/crypto/dca-calculator.html">DCA Calculator</a></li>
-          <li><a href="/crypto/risk-reward.html">Risk / Reward</a></li>
-          <li><a href="/crypto/crypto-tax.html">Tax Estimator</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2025 CalcyKit. All rights reserved.</span>
-      <span>Free calculators for smarter decisions.</span>
-    </div>
-  </footer>
+  </main>
 
+  <div data-include="/partials/footer.html"></div>
+
+  <script src="/assets/js/include.js"></script>
   <script>
-    function calcEMI() {
-      const P = parseFloat(document.getElementById('loanAmount').value);
-      const annualRate = parseFloat(document.getElementById('interestRate').value);
-      const n = parseInt(document.getElementById('loanTerm').value);
-
-      if (!P || !annualRate || !n) return;
-
-      const r = annualRate / 100 / 12;
-      const emi = r === 0
-        ? P / n
-        : (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
-
+    function calcDemoEMI() {
+      const P = parseFloat(document.getElementById('demoLoanAmount').value);
+      const rate = parseFloat(document.getElementById('demoInterestRate').value);
+      const n = parseInt(document.getElementById('demoLoanTerm').value, 10);
+      const err = document.getElementById('demoError');
+      if (!(P > 0) || !(rate >= 0) || !(n >= 1)) {
+        err.textContent = 'Enter a loan amount above 0, a rate of 0 or more, and a term of at least 1 month.';
+        err.style.display = 'block'; document.getElementById('demoEmiResult').classList.remove('show'); return;
+      }
+      err.style.display = 'none';
+      const r = rate / 1200;
+      const emi = r === 0 ? P / n : (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
       const total = emi * n;
-      const interest = total - P;
-
-      const fmt = v => '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-
-      document.getElementById('emiValue').textContent = fmt(emi);
-      document.getElementById('totalPayment').textContent = fmt(total);
-      document.getElementById('totalInterest').textContent = fmt(interest);
-      document.getElementById('emiResult').classList.add('show');
+      const fmt = (v) => '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      document.getElementById('demoEmiValue').textContent = fmt(emi);
+      document.getElementById('demoTotalPayment').textContent = fmt(total);
+      document.getElementById('demoTotalInterest').textContent = fmt(total - P);
+      document.getElementById('demoEmiResult').classList.add('show');
     }
-
     function filterCards(cat, btn) {
-      document.querySelectorAll('.cat-tab').forEach(t => {
-        t.classList.remove('active-fin', 'active-crypto');
-      });
-
-      if (cat === 'finance') btn.classList.add('active-fin');
-      else if (cat === 'crypto') btn.classList.add('active-crypto');
-      else btn.classList.add('active-fin');
-
-      document.querySelectorAll('.calc-card').forEach(card => {
-        if (cat === 'all' || card.dataset.cat === cat) {
-          card.style.display = 'flex';
-        } else {
-          card.style.display = 'none';
-        }
-      });
+      document.querySelectorAll('.cat-tab').forEach((t) => { t.classList.remove('active-fin', 'active-crypto'); t.setAttribute('aria-selected', 'false'); });
+      btn.classList.add(cat === 'crypto' ? 'active-crypto' : 'active-fin'); btn.setAttribute('aria-selected', 'true');
+      document.querySelectorAll('.calc-card').forEach((c) => { c.style.display = (cat === 'all' || c.dataset.cat === cat) ? 'flex' : 'none'; });
     }
-
-    // Auto calc on load
-    window.addEventListener('load', calcEMI);
+    window.addEventListener('load', calcDemoEMI);
+    document.addEventListener('click', (e) => { const q = e.target.closest('.faq-question'); if (q) q.parentElement.classList.toggle('open'); });
   </script>
 </body>
 </html>
