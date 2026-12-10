@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Amortization Calculator – Full Payment Schedule | CalcyKit</title>
+<meta name="description" content="Free loan amortization calculator with a full month-by-month payment schedule. See exactly how much principal and interest you pay each month — no signup required.">
+<meta name="keywords" content="loan amortization calculator, amortization schedule, loan payment schedule, amortization table">
+<link rel="canonical" href="https://calcykit.com/finance/loan-amortization-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Amortization Calculator – CalcyKit">
+<meta property="og:description" content="Generate a full month-by-month amortization schedule for any fixed-rate loan. Free, accurate, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-amortization-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Amortization Calculator",
+  "url": "https://calcykit.com/finance/loan-amortization-calculator.html",
+  "description": "Free loan amortization calculator with a full month-by-month payment schedule showing principal, interest, and remaining balance.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is a loan amortization schedule?", "acceptedAnswer": { "@type": "Answer", "text": "An amortization schedule is a complete table showing every payment over the life of a loan, broken down into how much goes toward interest and how much goes toward principal each month, along with the remaining balance after each payment." } },
+    { "@type": "Question", "name": "Why does the principal-to-interest ratio change every month?", "acceptedAnswer": { "@type": "Answer", "text": "Interest is charged on the outstanding balance, which is highest at the start of the loan. As the balance shrinks with each payment, the interest portion of each payment shrinks too, so a larger share goes toward principal over time, even though the total payment stays the same." } },
+    { "@type": "Question", "name": "How is each month's interest calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Each month's interest equals the current outstanding balance multiplied by the monthly interest rate (the annual rate divided by 12). The remainder of the fixed payment is applied to principal." } },
+    { "@type": "Question", "name": "Does the final payment always match the regular payment exactly?", "acceptedAnswer": { "@type": "Answer", "text": "Not always. Because of rounding in the final month, the last payment is adjusted to exactly clear the remaining balance, so it can differ by a small amount (usually a few cents) from the regular monthly payment." } },
+    { "@type": "Question", "name": "Can I use an amortization schedule to plan extra payments?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. By comparing the standard schedule to one with extra principal payments applied, you can see exactly how much faster the loan would be paid off and how much interest would be saved." } },
+    { "@type": "Question", "name": "Why is my first payment almost all interest?", "acceptedAnswer": { "@type": "Answer", "text": "On a fully amortizing loan, the outstanding balance is at its highest in month one, so the interest charge is also at its highest. As the balance is paid down over time, the interest portion of each payment decreases." } },
+    { "@type": "Question", "name": "What loan types use this kind of amortization schedule?", "acceptedAnswer": { "@type": "Answer", "text": "Any standard fixed-rate, equal-installment loan — home loans, car loans, and personal loans — amortizes this way. Interest-only, balloon, and variable-rate loans follow different schedules not covered by this calculator." } },
+    { "@type": "Question", "name": "Does a longer loan term change the shape of the schedule?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A longer term spreads the same principal over more payments, lowering each payment but increasing the number of months during which interest accrues, which shifts more of the total cost toward interest." } },
+    { "@type": "Question", "name": "Is the amortization schedule the same regardless of currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The calculation works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amount without a symbol." } },
+    { "@type": "Question", "name": "Can I see a yearly summary instead of every month?", "acceptedAnswer": { "@type": "Answer", "text": "This calculator shows the full month-by-month schedule. To see annual totals, add up the interest and principal columns for each group of 12 consecutive rows." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Amortization Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Amortization Calculator</h1>
+  <p class="page-intro">Generate a complete month-by-month payment schedule for any fixed-rate loan — see exactly how much of each payment goes to principal and interest, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Amortization Calculator?</h2>
+    <p>A loan amortization calculator breaks a fixed-rate loan down into its full payment-by-payment schedule. Instead of just showing your monthly payment, it shows you, for every single payment over the life of the loan, how much goes toward interest, how much goes toward principal, and what balance remains afterward.</p>
+
+    <h2>How Does the Loan Amortization Calculator Work?</h2>
+    <p>The calculator first computes your fixed monthly payment using the standard amortizing-loan formula. It then walks forward month by month: each month's interest is the outstanding balance multiplied by the monthly rate, the rest of the payment reduces principal, and the new balance carries into the next month. This repeats until the balance reaches zero, with the final payment adjusted by a few cents if needed so the loan ends exactly at $0.00.</p>
+
+    <h2>How to Use the Loan Amortization Calculator</h2>
+    <ol>
+      <li>Enter your <strong>loan amount</strong> — the total amount you are borrowing.</li>
+      <li>Enter the <strong>annual interest rate</strong> your lender is offering.</li>
+      <li>Enter the <strong>loan term in months</strong> — for example, 4 years = 48 months.</li>
+      <li>Click <strong>Generate Schedule</strong> to see your monthly payment, then click <strong>Show Full Schedule</strong> to view every payment in the table.</li>
+    </ol>
+
+    <h2>Amortization Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Interest(m) = Balance(m) × r &nbsp;|&nbsp; Principal(m) = EMI − Interest(m) &nbsp;|&nbsp; Balance(m+1) = Balance(m) − Principal(m)</code>
+      <div class="formula-vars">
+        <p><span>EMI</span> = Fixed monthly payment, EMI = P × r × (1+r)ⁿ / ((1+r)ⁿ − 1)</p>
+        <p><span>Balance(m)</span> = Outstanding principal at the start of month m</p>
+        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
+      </div>
+    </div>
+    <p>When the interest rate is exactly 0%, every payment is pure principal: Principal(m) = EMI for all months, since there is no interest to amortize.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose you borrow $15,000 at 8% annual interest for 2 years (24 months):</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Loan Amount (P)</td><td>$15,000</td></tr>
+        <tr><td>Annual Interest Rate</td><td>8%</td></tr>
+        <tr><td>Loan Term (n)</td><td>24 months</td></tr>
+        <tr><td class="highlight">Monthly Payment</td><td class="highlight">$678.41</td></tr>
+        <tr><td>Month 1 Interest</td><td>$15,000 × (8% ÷ 12) = $100.00</td></tr>
+        <tr><td>Month 1 Principal</td><td>$678.41 − $100.00 = $578.41</td></tr>
+        <tr><td>Total Interest Paid</td><td>$1,281.82</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Use Cases</h2>
+    <p>An amortization schedule is useful whenever you want to see past the monthly payment number. Borrowers use it to understand how much of their early payments is "wasted" on interest, to decide whether making extra payments early in the loan is worth it, or to check exactly what balance will remain at a certain point if they plan to sell or refinance partway through the loan term.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is a loan amortization schedule?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>An amortization schedule is a complete table showing every payment over the life of a loan, broken down into how much goes toward interest and how much goes toward principal each month, along with the remaining balance after each payment.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does the principal-to-interest ratio change every month?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Interest is charged on the outstanding balance, which is highest at the start of the loan. As the balance shrinks with each payment, the interest portion of each payment shrinks too, so a larger share goes toward principal over time, even though the total payment stays the same.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is each month's interest calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Each month's interest equals the current outstanding balance multiplied by the monthly interest rate (the annual rate divided by 12). The remainder of the fixed payment is applied to principal.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the final payment always match the regular payment exactly?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Not always. Because of rounding in the final month, the last payment is adjusted to exactly clear the remaining balance, so it can differ by a small amount (usually a few cents) from the regular monthly payment.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use an amortization schedule to plan extra payments?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. By comparing the standard schedule to one with extra principal payments applied, you can see exactly how much faster the loan would be paid off and how much interest would be saved.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why is my first payment almost all interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>On a fully amortizing loan, the outstanding balance is at its highest in month one, so the interest charge is also at its highest. As the balance is paid down over time, the interest portion of each payment decreases.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What loan types use this kind of amortization schedule?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Any standard fixed-rate, equal-installment loan — home loans, car loans, and personal loans — amortizes this way. Interest-only, balloon, and variable-rate loans follow different schedules not covered by this calculator.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a longer loan term change the shape of the schedule?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. A longer term spreads the same principal over more payments, lowering each payment but increasing the number of months during which interest accrues, which shifts more of the total cost toward interest.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is the amortization schedule the same regardless of currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. The calculation works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amount without a symbol.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I see a yearly summary instead of every month?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>This calculator shows the full month-by-month schedule. To see annual totals, add up the interest and principal columns for each group of 12 consecutive rows.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-payoff-calculator.html" class="related-card">
+        <div class="related-icon">⏱️</div>
+        <div><div class="related-title">Loan Payoff Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-interest-calculator.html" class="related-card">
+        <div class="related-icon">📊</div>
+        <div><div class="related-title">Loan Interest Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box">
+    <h2>📅 Loan Amortization Calculator</h2>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Amount</span>
+        <span class="field-val" id="loanAmtDisplay">$20,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="20000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calcEMI()">
+      <input type="range" id="loanSlider" min="1000" max="500000" value="20000" step="500" oninput="syncInput('loanSlider','loanAmount'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Annual Interest Rate (%)</span>
+        <span class="field-val" id="rateDisplay">7.5%</span>
+      </div>
+      <input type="number" id="interestRate" value="7.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calcEMI()">
+      <input type="range" id="rateSlider" min="0" max="30" value="7.5" step="0.1" oninput="syncInput('rateSlider','interestRate'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Term (Months)</span>
+        <span class="field-val" id="termDisplay">48 months</span>
+      </div>
+      <input type="number" id="loanTerm" value="48" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calcEMI()">
+      <input type="range" id="termSlider" min="1" max="360" value="48" step="1" oninput="syncInput('termSlider','loanTerm'); calcEMI()">
+    </div>
+
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+
+    <button class="calc-btn" onclick="calcEMI()">Generate Schedule</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Monthly Payment</div>
+      <div class="result-main-value" id="emiValue">$0.00</div>
+      <div class="result-grid">
+        <div>
+          <div class="result-item-label">Principal</div>
+          <div class="result-item-val" id="principalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Interest</div>
+          <div class="result-item-val negative" id="interestVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Payment</div>
+          <div class="result-item-val" id="totalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Interest %</div>
+          <div class="result-item-val" id="interestPct">0%</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#3B82F6"></div>
+            Principal <strong id="legendPrincipal">$0</strong>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#EF4444"></div>
+            Interest <strong id="legendInterest">$0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div class="main-layout" id="scheduleSection" style="display:none;">
+  <div class="content-area" style="grid-column: 1 / -1;">
+    <h2>Full Amortization Schedule</h2>
+    <button class="calc-btn" style="max-width:260px;" onclick="toggleSchedule()" id="scheduleToggleBtn">Show Full Schedule</button>
+    <div class="example-table-wrap" id="scheduleTableWrap" style="display:none; max-height:480px; overflow-y:auto; margin-top:1rem;">
+      <table class="example-table" id="scheduleTable">
+        <thead><tr><th>Month</th><th>Payment</th><th>Principal</th><th>Interest</th><th>Balance</th></tr></thead>
+        <tbody id="scheduleBody"></tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Amortization Calculator — inline, standalone =====
+  // Formula: reducing-balance amortization + month-by-month schedule walk,
+  // per Loan Payment Core / Amortization Schedule Service spec (ENG-001 V1.0).
+
+  const DEFAULTS = { loanAmount: 20000, interestRate: 7.5, loanTerm: 48 };
+  let lastSchedule = [];
+  let scheduleShown = false;
+
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function updateDisplays() {
+    const loan = parseFloat(document.getElementById('loanAmount').value);
+    const rate = parseFloat(document.getElementById('interestRate').value);
+    const term = parseFloat(document.getElementById('loanTerm').value);
+    document.getElementById('loanAmtDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message;
+    box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+    document.getElementById('scheduleSection').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+
+  function validateInputs(P, annualRate, n) {
+    if (document.getElementById('loanAmount').value.trim() === '') return 'Please enter a loan amount.';
+    if (isNaN(P) || !isFinite(P)) return 'Loan amount must be a valid number.';
+    if (P <= 0) return 'Please enter a loan amount greater than 0.';
+    if (document.getElementById('interestRate').value.trim() === '') return 'Please enter an annual interest rate.';
+    if (isNaN(annualRate) || !isFinite(annualRate)) return 'Interest rate must be a valid number.';
+    if (annualRate < 0) return 'Interest rate cannot be negative.';
+    if (document.getElementById('loanTerm').value.trim() === '') return 'Please enter a loan term in months.';
+    if (isNaN(n) || !isFinite(n)) return 'Loan term must be a valid number.';
+    if (n <= 0 || Math.floor(n) !== n) return 'Loan term must be a whole number of months greater than 0.';
+    if (n > 600) return 'Loan term is too long to generate a schedule for. Please use 600 months or fewer.';
+    if (annualRate > 0) {
+      const r = annualRate / 100 / 12;
+      const growth = Math.pow(1 + r, n);
+      if (!isFinite(growth) || growth <= 1) return 'This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.';
+    }
+    return null;
+  }
+
+  function calcEMI() {
+    updateDisplays();
+    const P = parseFloat(document.getElementById('loanAmount').value);
+    const annualRate = parseFloat(document.getElementById('interestRate').value);
+    const n = parseFloat(document.getElementById('loanTerm').value);
+
+    const errorMsg = validateInputs(P, annualRate, n);
+    if (errorMsg) { showError(errorMsg); return; }
+    clearError();
+
+    const r = annualRate / 100 / 12;
+    let emi;
+    if (annualRate === 0) {
+      emi = P / n;
+    } else {
+      emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+    }
+    if (!isFinite(emi) || isNaN(emi)) { showError('Unable to calculate with these values. Please check your inputs.'); return; }
+
+    // Build full schedule, rounding each payment to cents and adjusting the
+    // final payment so the balance reconciles to exactly zero.
+    let balance = P;
+    const schedule = [];
+    let totalInterest = 0;
+    for (let m = 1; m <= n; m++) {
+      const interestRaw = balance * r;
+      const interest = Math.round(interestRaw * 100) / 100;
+      let payment = Math.round(emi * 100) / 100;
+      let principal = Math.round((payment - interest) * 100) / 100;
+      // Final-payment adjustment: if this payment would overshoot or
+      // undershoot the remaining balance, clear it exactly.
+      if (m === n || principal >= balance - 0.005) {
+        principal = Math.round(balance * 100) / 100;
+        payment = Math.round((principal + interest) * 100) / 100;
+        balance = 0;
+      } else {
+        balance = Math.round((balance - principal) * 100) / 100;
+      }
+      totalInterest += interest;
+      schedule.push({ m, payment, principal, interest, balance });
+      if (balance <= 0) break;
+    }
+    lastSchedule = schedule;
+
+    const total = P + totalInterest;
+    const pct = total > 0 ? (totalInterest / total * 100) : 0;
+
+    document.getElementById('emiValue').textContent = fmtD(emi);
+    document.getElementById('principalVal').textContent = fmt(P);
+    document.getElementById('interestVal').textContent = fmt(Math.max(totalInterest, 0));
+    document.getElementById('totalVal').textContent = fmt(total);
+    document.getElementById('interestPct').textContent = pct.toFixed(1) + '%';
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(Math.max(totalInterest, 0));
+    document.getElementById('resultBox').style.display = 'block';
+    document.getElementById('scheduleSection').style.display = 'block';
+
+    renderSchedule();
+    drawDonut(P, Math.max(totalInterest, 0));
+  }
+
+  function renderSchedule() {
+    const body = document.getElementById('scheduleBody');
+    body.innerHTML = '';
+    const frag = document.createDocumentFragment();
+    lastSchedule.forEach(row => {
+      const tr = document.createElement('tr');
+      tr.innerHTML = '<td>' + row.m + '</td><td>' + fmtD(row.payment) + '</td><td>' + fmtD(row.principal) + '</td><td>' + fmtD(row.interest) + '</td><td>' + fmtD(Math.max(row.balance,0)) + '</td>';
+      frag.appendChild(tr);
+    });
+    body.appendChild(frag);
+  }
+
+  function toggleSchedule() {
+    scheduleShown = !scheduleShown;
+    document.getElementById('scheduleTableWrap').style.display = scheduleShown ? 'block' : 'none';
+    document.getElementById('scheduleToggleBtn').textContent = scheduleShown ? 'Hide Full Schedule' : 'Show Full Schedule';
+  }
+
+  function drawDonut(principal, interest) {
+    const canvas = document.getElementById('donut');
+    const ctx = canvas.getContext('2d');
+    const total = principal + interest;
+    const cx = 45, cy = 45, r = 38, lineW = 10;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    const principalAngle = (principal / total) * 2 * Math.PI;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + principalAngle);
+    ctx.strokeStyle = '#3B82F6';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2 + principalAngle, -Math.PI / 2 + 2 * Math.PI);
+    ctx.strokeStyle = '#EF4444';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+  }
+
+  function resetCalc() {
+    document.getElementById('loanAmount').value = DEFAULTS.loanAmount;
+    document.getElementById('interestRate').value = DEFAULTS.interestRate;
+    document.getElementById('loanTerm').value = DEFAULTS.loanTerm;
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('termSlider').value = DEFAULTS.loanTerm;
+    scheduleShown = false;
+    clearError();
+    calcEMI();
+  }
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+
+  window.addEventListener('load', calcEMI);
+</script>
+
+</body>
+</html>

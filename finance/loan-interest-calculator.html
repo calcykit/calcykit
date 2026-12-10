@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Interest Calculator – Calculate Total Interest on Any Loan | CalcyKit</title>
+<meta name="description" content="Free loan interest calculator. Find out exactly how much interest you will pay in total and per month on any fixed-rate loan — no signup required.">
+<meta name="keywords" content="loan interest calculator, total interest calculator, interest paid calculator, loan cost calculator">
+<link rel="canonical" href="https://calcykit.com/finance/loan-interest-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Interest Calculator – CalcyKit">
+<meta property="og:description" content="Calculate the total interest you will pay on any loan instantly. Free, accurate, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-interest-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Interest Calculator",
+  "url": "https://calcykit.com/finance/loan-interest-calculator.html",
+  "description": "Free loan interest calculator. Find out exactly how much interest you will pay in total and per month on any fixed-rate loan — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I calculate total interest on a loan?", "acceptedAnswer": { "@type": "Answer", "text": "Total interest equals the sum of all your monthly payments minus the original principal: Total Interest = (Monthly Payment × Number of Payments) − Principal." } },
+    { "@type": "Question", "name": "Why does total interest vary so much between loans with the same rate?", "acceptedAnswer": { "@type": "Answer", "text": "Loan term has a major effect: a longer term lowers the monthly payment but increases total interest, because interest accrues over more months, even at the same annual rate." } },
+    { "@type": "Question", "name": "Does a longer loan term always mean more total interest?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for the same principal and interest rate, a longer term always results in more total interest paid, because the outstanding balance stays higher for longer." } },
+    { "@type": "Question", "name": "How much of my early payments goes to interest?", "acceptedAnswer": { "@type": "Answer", "text": "In the early months of an amortizing loan, a large share of each payment goes toward interest because the outstanding balance is at its highest point; this share decreases as the balance is paid down." } },
+    { "@type": "Question", "name": "Does a 0% interest loan have any total interest?", "acceptedAnswer": { "@type": "Answer", "text": "No. With a 0% rate, the total interest is $0 and the monthly payment is simply the principal divided by the number of months." } },
+    { "@type": "Question", "name": "How can I reduce the total interest I pay?", "acceptedAnswer": { "@type": "Answer", "text": "You can lower total interest by choosing a shorter loan term, making extra principal payments, negotiating a lower interest rate, or refinancing to a lower rate if one becomes available." } },
+    { "@type": "Question", "name": "Is total interest the same as APR?", "acceptedAnswer": { "@type": "Answer", "text": "No. Total interest is a dollar amount showing the cost of borrowing over the life of the loan, while APR is an annualized percentage rate that can include certain fees in addition to the interest rate." } },
+    { "@type": "Question", "name": "Does my down payment affect total interest?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A larger down payment reduces the principal you finance, which reduces both your monthly payment and the total interest paid over the loan." } },
+    { "@type": "Question", "name": "Can I use this for any type of fixed-rate loan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, it works for any standard fixed-rate, equal-installment loan such as personal loans, auto loans, and home loans. It is not designed for interest-only, balloon, or variable-rate loans." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amount without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Interest Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Interest Calculator</h1>
+  <p class="page-intro">See exactly how much interest you will pay in total — and each month — on any fixed-rate loan, with a full payment breakdown, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Interest Calculator?</h2>
+    <p>A loan interest calculator shows you the total cost of borrowing — how much of your repayments go toward interest versus how much goes toward paying down the original amount you borrowed. It is the same underlying calculation as an EMI calculator, with the focus placed on the total interest figure rather than just the monthly payment.</p>
+
+    <h2>How Does the Loan Interest Calculator Work?</h2>
+    <p>The calculator takes your loan amount, annual interest rate, and loan term, and computes the fixed monthly payment using the standard amortizing-loan formula. Total interest is then derived as the difference between the total of all payments and the original principal: Total Interest = (Monthly Payment × Number of Payments) − Principal. This tells you the true cost of the loan beyond the amount borrowed.</p>
+
+    <h2>How to Use the Loan Interest Calculator</h2>
+    <ol>
+      <li>Enter your <strong>loan amount</strong> — the total amount you are borrowing.</li>
+      <li>Enter the <strong>annual interest rate</strong> your lender is offering.</li>
+      <li>Enter the <strong>loan term in months</strong> — for example, 5 years = 60 months.</li>
+      <li>Click <strong>Calculate Interest</strong> to see your monthly payment, total interest, and total repayment instantly.</li>
+    </ol>
+
+    <h2>Loan Interest Calculator Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Total Interest = (EMI × n) − P</code>
+      <div class="formula-vars">
+        <p><span>EMI</span> = Monthly payment, where EMI = P × r × (1+r)ⁿ / ((1+r)ⁿ − 1)</p>
+        <p><span>P</span> = Principal loan amount</p>
+        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
+        <p><span>n</span> = Total number of monthly installments</p>
+      </div>
+    </div>
+    <p>When the interest rate is exactly 0%, this formula is not used — dividing by zero would be undefined. Instead, the payment is calculated as <strong>Principal ÷ n</strong>, since there is no interest to amortize.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose you borrow $20,000 at 10% annual interest for 3 years (36 months):</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Loan Amount (P)</td><td>$20,000</td></tr>
+        <tr><td>Annual Interest Rate</td><td>10%</td></tr>
+        <tr><td>Monthly Rate (r)</td><td>10 ÷ 12 ÷ 100 = 0.008333</td></tr>
+        <tr><td>Loan Term (n)</td><td>36 months</td></tr>
+        <tr><td class="highlight">Monthly Payment</td><td class="highlight">$645.34</td></tr>
+        <tr><td>Total Payment</td><td>$23,232.37</td></tr>
+        <tr><td>Total Interest Paid</td><td>$3,232.37</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Use Cases</h2>
+    <p>This calculator is useful whenever the real question isn't "what is my monthly payment" but "how much is this loan actually going to cost me." Borrowers use it to compare the total interest cost of different loan terms, to see the trade-off between a lower monthly payment and a higher total cost, or to understand how much a higher interest rate adds to a loan over its full term.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">How do I calculate total interest on a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Total interest equals the sum of all your monthly payments minus the original principal: Total Interest = (Monthly Payment × Number of Payments) − Principal.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does total interest vary so much between loans with the same rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Loan term has a major effect: a longer term lowers the monthly payment but increases total interest, because interest accrues over more months, even at the same annual rate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a longer loan term always mean more total interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, for the same principal and interest rate, a longer term always results in more total interest paid, because the outstanding balance stays higher for longer.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much of my early payments goes to interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>In the early months of an amortizing loan, a large share of each payment goes toward interest because the outstanding balance is at its highest point; this share decreases as the balance is paid down.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a 0% interest loan have any total interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. With a 0% rate, the total interest is $0 and the monthly payment is simply the principal divided by the number of months.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How can I reduce the total interest I pay?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>You can lower total interest by choosing a shorter loan term, making extra principal payments, negotiating a lower interest rate, or refinancing to a lower rate if one becomes available.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is total interest the same as APR?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. Total interest is a dollar amount showing the cost of borrowing over the life of the loan, while APR is an annualized percentage rate that can include certain fees in addition to the interest rate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does my down payment affect total interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. A larger down payment reduces the principal you finance, which reduces both your monthly payment and the total interest paid over the loan.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use this for any type of fixed-rate loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, it works for any standard fixed-rate, equal-installment loan such as personal loans, auto loans, and home loans. It is not designed for interest-only, balloon, or variable-rate loans.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amount without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/car-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🚗</div>
+        <div><div class="related-title">Car Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/personal-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">💵</div>
+        <div><div class="related-title">Personal Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box">
+    <h2>📊 Loan Interest Calculator</h2>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Amount</span>
+        <span class="field-val" id="loanAmtDisplay">$20,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="20000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calcEMI()">
+      <input type="range" id="loanSlider" min="500" max="500000" value="20000" step="500" oninput="syncInput('loanSlider','loanAmount'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Annual Interest Rate (%)</span>
+        <span class="field-val" id="rateDisplay">9%</span>
+      </div>
+      <input type="number" id="interestRate" value="9" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calcEMI()">
+      <input type="range" id="rateSlider" min="0" max="30" value="9" step="0.1" oninput="syncInput('rateSlider','interestRate'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Term (Months)</span>
+        <span class="field-val" id="termDisplay">36 months</span>
+      </div>
+      <input type="number" id="loanTerm" value="36" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calcEMI()">
+      <input type="range" id="termSlider" min="1" max="360" value="36" step="1" oninput="syncInput('termSlider','loanTerm'); calcEMI()">
+    </div>
+
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+
+    <button class="calc-btn" onclick="calcEMI()">Calculate Interest</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Monthly Payment</div>
+      <div class="result-main-value" id="emiValue">$0.00</div>
+      <div class="result-grid">
+        <div>
+          <div class="result-item-label">Principal</div>
+          <div class="result-item-val" id="principalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Interest</div>
+          <div class="result-item-val negative" id="interestVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Payment</div>
+          <div class="result-item-val" id="totalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Interest %</div>
+          <div class="result-item-val" id="interestPct">0%</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#3B82F6"></div>
+            Principal <strong id="legendPrincipal">$0</strong>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#EF4444"></div>
+            Interest <strong id="legendInterest">$0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Interest Calculator — inline, standalone, no external calculator JS =====
+  // Formula: reducing-balance amortization, per Loan Payment Core spec
+  // (ENG-001 V1.0). Rate convention: nominal annual rate / 12 = monthly rate.
+
+  const DEFAULTS = { loanAmount: 20000, interestRate: 9, loanTerm: 36 };
+
+  function fmt(v) {
+    return '$' + Math.round(v).toLocaleString('en-US');
+  }
+  function fmtD(v) {
+    return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) {
+      slider.value = val;
+    }
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+
+  function updateDisplays() {
+    const loan = parseFloat(document.getElementById('loanAmount').value);
+    const rate = parseFloat(document.getElementById('interestRate').value);
+    const term = parseFloat(document.getElementById('loanTerm').value);
+    document.getElementById('loanAmtDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
+  }
+
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message;
+    box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() {
+    document.getElementById('errorBox').style.display = 'none';
+  }
+
+  function validateInputs(P, annualRate, n) {
+    if (document.getElementById('loanAmount').value.trim() === '') {
+      return 'Please enter a loan amount.';
+    }
+    if (isNaN(P) || !isFinite(P)) {
+      return 'Loan Amount must be a valid number.';
+    }
+    if (P <= 0) {
+      return 'Please enter a loan amount greater than 0.';
+    }
+    if (document.getElementById('interestRate').value.trim() === '') {
+      return 'Please enter an annual interest rate.';
+    }
+    if (isNaN(annualRate) || !isFinite(annualRate)) {
+      return 'Interest rate must be a valid number.';
+    }
+    if (annualRate < 0) {
+      return 'Interest rate cannot be negative.';
+    }
+    if (document.getElementById('loanTerm').value.trim() === '') {
+      return 'Please enter a loan term in months.';
+    }
+    if (isNaN(n) || !isFinite(n)) {
+      return 'Loan term must be a valid number.';
+    }
+    if (n <= 0 || Math.floor(n) !== n) {
+      return 'Loan term must be a whole number of months greater than 0.';
+    }
+    if (annualRate > 0) {
+      const r = annualRate / 100 / 12;
+      const growth = Math.pow(1 + r, n);
+      if (!isFinite(growth) || growth <= 1) {
+        return 'This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.';
+      }
+    }
+    return null;
+  }
+
+  function calcEMI() {
+    updateDisplays();
+    const P = parseFloat(document.getElementById('loanAmount').value);
+    const annualRate = parseFloat(document.getElementById('interestRate').value);
+    const n = parseFloat(document.getElementById('loanTerm').value);
+
+    const errorMsg = validateInputs(P, annualRate, n);
+    if (errorMsg) {
+      showError(errorMsg);
+      return;
+    }
+    clearError();
+
+    const r = annualRate / 100 / 12;
+    let emi;
+    if (annualRate === 0) {
+      emi = P / n;
+    } else {
+      emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+    }
+
+    if (!isFinite(emi) || isNaN(emi)) {
+      showError('Unable to calculate with these values. Please check your inputs.');
+      return;
+    }
+
+    const total = emi * n;
+    const interest = total - P;
+    const pct = total > 0 ? (interest / total * 100) : 0;
+
+    document.getElementById('emiValue').textContent = fmtD(emi);
+    document.getElementById('principalVal').textContent = fmt(P);
+    document.getElementById('interestVal').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('totalVal').textContent = fmt(total);
+    document.getElementById('interestPct').textContent = pct.toFixed(1) + '%';
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('resultBox').style.display = 'block';
+
+    drawDonut(P, Math.max(interest, 0));
+  }
+
+  function drawDonut(principal, interest) {
+    const canvas = document.getElementById('donut');
+    const ctx = canvas.getContext('2d');
+    const total = principal + interest;
+    const cx = 45, cy = 45, r = 38, lineW = 10;
+
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+
+    const principalAngle = (principal / total) * 2 * Math.PI;
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + principalAngle);
+    ctx.strokeStyle = '#3B82F6';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2 + principalAngle, -Math.PI / 2 + 2 * Math.PI);
+    ctx.strokeStyle = '#EF4444';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+  }
+
+  function resetCalc() {
+    document.getElementById('loanAmount').value = DEFAULTS.loanAmount;
+    document.getElementById('interestRate').value = DEFAULTS.interestRate;
+    document.getElementById('loanTerm').value = DEFAULTS.loanTerm;
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('termSlider').value = DEFAULTS.loanTerm;
+    clearError();
+    calcEMI();
+  }
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+
+  window.addEventListener('load', calcEMI);
+</script>
+
+</body>
+</html>

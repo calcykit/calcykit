@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Affordability & Borrowing Power Calculator – How Much Can I Borrow | CalcyKit</title>
+<meta name="description" content="Free loan affordability and borrowing power calculator. Enter income, existing debts, rate and term to find the maximum loan you can afford — no signup required.">
+<meta name="keywords" content="borrowing power calculator, loan affordability calculator, how much can I borrow, how much loan can I afford, max loan amount calculator, debt to income">
+<link rel="canonical" href="https://calcykit.com/finance/loan-affordability-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Affordability & Borrowing Power Calculator – CalcyKit">
+<meta property="og:description" content="Find your borrowing power from income and existing debts. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-affordability-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Affordability & Borrowing Power Calculator",
+  "url": "https://calcykit.com/finance/loan-affordability-calculator.html",
+  "description": "Free loan affordability and borrowing power calculator. Enter income, existing debts, rate and term to find the maximum loan you can afford — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is borrowing power?", "acceptedAnswer": { "@type": "Answer", "text": "Borrowing power is the largest loan you can take on based on your income, existing debts, interest rate and term. This calculator finds it from the monthly payment you can afford." } },
+    { "@type": "Question", "name": "How is loan affordability calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Multiply your monthly income by your DTI limit, subtract existing debt payments to get the payment available, then solve the loan formula backward for the largest principal that payment supports." } },
+    { "@type": "Question", "name": "Are loan affordability and borrowing power the same thing?", "acceptedAnswer": { "@type": "Answer", "text": "In practice yes. Both ask how large a loan your income can support, so this one page answers both." } },
+    { "@type": "Question", "name": "What is a debt-to-income (DTI) ratio?", "acceptedAnswer": { "@type": "Answer", "text": "DTI is the share of your gross monthly income that goes to debt payments. Lenders use it to judge how much more debt you can safely take on; limits commonly fall between about 28% and 43%." } },
+    { "@type": "Question", "name": "What DTI limit should I use?", "acceptedAnswer": { "@type": "Answer", "text": "Use the limit your lender quotes. If you do not know it, a lower value such as 28% to 36% gives a more cautious estimate." } },
+    { "@type": "Question", "name": "Do existing debts reduce how much I can borrow?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your DTI limit covers all debt, so every payment you already make comes out of the allowance before the new loan." } },
+    { "@type": "Question", "name": "How does the down payment change the result?", "acceptedAnswer": { "@type": "Answer", "text": "It does not change the maximum loan. It adds to it, so the maximum purchase price is the loan plus the down payment." } },
+    { "@type": "Question", "name": "Why does a longer term increase borrowing power?", "acceptedAnswer": { "@type": "Answer", "text": "The same monthly payment spread over more months supports a larger loan, but you pay more interest overall." } },
+    { "@type": "Question", "name": "Should I use gross or net income?", "acceptedAnswer": { "@type": "Answer", "text": "Lenders typically use gross (pre-tax) income for DTI, so enter gross income to match their method." } },
+    { "@type": "Question", "name": "Is this a lender pre-approval?", "acceptedAnswer": { "@type": "Answer", "text": "No. It is a planning estimate. Lenders also look at credit, employment and assets, so check with local lenders." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Affordability & Borrowing Power</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Affordability &amp; Borrowing Power Calculator</h1>
+  <p class="page-intro">Find how much you can borrow from your income, debt-to-income limit and existing debts, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Affordability &amp; Borrowing Power Calculator?</h2>
+    <p>This calculator works backward from your income to show <strong>how much you can borrow</strong> — your borrowing power. Instead of starting with a loan amount and finding the payment, it starts with the monthly payment you can afford and solves for the largest loan that payment supports. Whether you search for "loan affordability", "borrowing power" or "how much can I borrow", this is the same calculation.</p>
+
+    <h2>How Does the Calculator Work?</h2>
+    <p>It first finds your total monthly debt allowance: your monthly income multiplied by the debt-to-income (DTI) limit you choose. It subtracts the debt payments you already have, which leaves the monthly payment available for the new loan. It then solves the standard loan formula in reverse for the largest principal that payment can support at your interest rate and term. If you also enter a down payment, it shows the maximum purchase price (borrowing power plus down payment).</p>
+
+    <h2>How to Use the Calculator</h2>
+    <ol>
+      <li>Enter your <strong>gross monthly income</strong> before taxes.</li>
+      <li>Enter the <strong>debt-to-income limit</strong> you want to use. A common conservative value is 28% to 36%, but lenders vary.</li>
+      <li>Enter your <strong>existing monthly debt payments</strong> (car loan, credit cards, other loans). Use 0 if none.</li>
+      <li>Enter the <strong>interest rate</strong> and <strong>loan term in months</strong>.</li>
+      <li>Optionally enter a <strong>down payment</strong> to see the maximum purchase price.</li>
+      <li>Click <strong>Calculate Borrowing Power</strong>.</li>
+    </ol>
+
+    <h2>Borrowing Power Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>M = Income × DTI − Existing Debts &nbsp;|&nbsp; P = M × ((1+r)ⁿ − 1) / (r × (1+r)ⁿ)</code>
+      <div class="formula-vars">
+        <p><span>M</span> = Monthly payment available for the new loan</p>
+        <p><span>P</span> = Maximum loan (borrowing power)</p>
+        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
+        <p><span>n</span> = Total number of monthly payments</p>
+      </div>
+    </div>
+    <p>This is the EMI formula solved for principal. At a 0% rate it becomes P = M × n.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Income 6,000 a month, 28% DTI limit, 6.5% interest, 30 years (360 months). The second column adds 300 of existing debt and a 20,000 down payment:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>No existing debt</th><th>With 300 debt + 20,000 down</th></tr></thead>
+      <tbody>
+        <tr><td>Total debt allowance (6,000 × 28%)</td><td>1,680.00</td><td>1,680.00</td></tr>
+        <tr><td>Available for new loan</td><td>1,680.00</td><td>1,380.00</td></tr>
+        <tr><td class="highlight">Maximum loan</td><td class="highlight">265,794.18</td><td class="highlight">218,330.93</td></tr>
+        <tr><td>Maximum purchase price</td><td>265,794.18</td><td>238,330.93</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Existing debt directly reduces borrowing power: 300 a month of debt removes about 47,000 from the maximum loan in this example.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use it before house-hunting or car shopping to set a realistic price range, to see how paying off existing debt increases your borrowing power, and to compare how a longer term or lower rate changes what you can borrow.</p>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>This is an estimate. Lenders also check credit history, employment, assets and their own rules.</li>
+      <li>DTI limits differ by lender and country; set the limit your lender uses.</li>
+      <li>Borrowing the maximum is not a recommendation. Leave room for savings and surprises. Check with local lenders for actual offers.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is borrowing power?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Borrowing power is the largest loan you can take on based on your income, existing debts, interest rate and term. This calculator finds it from the monthly payment you can afford.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is loan affordability calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Multiply your monthly income by your DTI limit, subtract existing debt payments to get the payment available, then solve the loan formula backward for the largest principal that payment supports.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Are loan affordability and borrowing power the same thing?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>In practice yes. Both ask how large a loan your income can support, so this one page answers both.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is a debt-to-income (DTI) ratio?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>DTI is the share of your gross monthly income that goes to debt payments. Lenders use it to judge how much more debt you can safely take on; limits commonly fall between about 28% and 43%.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What DTI limit should I use?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Use the limit your lender quotes. If you do not know it, a lower value such as 28% to 36% gives a more cautious estimate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Do existing debts reduce how much I can borrow?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Your DTI limit covers all debt, so every payment you already make comes out of the allowance before the new loan.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How does the down payment change the result?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It does not change the maximum loan. It adds to it, so the maximum purchase price is the loan plus the down payment.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does a longer term increase borrowing power?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The same monthly payment spread over more months supports a larger loan, but you pay more interest overall.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I use gross or net income?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Lenders typically use gross (pre-tax) income for DTI, so enter gross income to match their method.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this a lender pre-approval?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. It is a planning estimate. Lenders also look at credit, employment and assets, so check with local lenders.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-eligibility-calculator.html" class="related-card">
+        <div class="related-icon">✅</div>
+        <div><div class="related-title">Loan Eligibility</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/debt-to-income-calculator.html" class="related-card">
+        <div class="related-icon">📉</div>
+        <div><div class="related-title">Debt-to-Income Ratio</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>🧮 Borrowing Power Calculator</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="income">Gross Monthly Income</label></span>
+        <span class="field-val" id="incomeDisplay">$7,500</span>
+      </div>
+      <input type="number" id="income" value="7500" min="1" step="any" inputmode="decimal" oninput="syncSlider('income','incomeSlider'); calc()">
+      <input type="range" id="incomeSlider" min="500" max="50000" value="7500" step="100" aria-label="Gross Monthly Income slider" oninput="syncInput('incomeSlider','income'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="dti">Debt-to-Income Limit (%)</label></span>
+        <span class="field-val" id="dtiDisplay">30.0%</span>
+      </div>
+      <input type="number" id="dti" value="30" min="1" step="0.5" inputmode="decimal" oninput="syncSlider('dti','dtiSlider'); calc()">
+      <input type="range" id="dtiSlider" min="1" max="50" value="30" step="1" aria-label="Debt-to-Income Limit (%) slider" oninput="syncInput('dtiSlider','dti'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="existing">Existing Monthly Debt Payments</label></span>
+      </div>
+      <input type="number" id="existing" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Annual Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">6.75%</span>
+      </div>
+      <input type="number" id="interestRate" value="6.75" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="20" value="6.75" step="0.1" aria-label="Annual Interest Rate (%) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="loanTerm">Loan Term (Months)</label></span>
+        <span class="field-val" id="termDisplay">360 months</span>
+      </div>
+      <input type="number" id="loanTerm" value="360" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calc()">
+      <input type="range" id="termSlider" min="1" max="480" value="360" step="1" aria-label="Loan Term (Months) slider" oninput="syncInput('termSlider','loanTerm'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="down">Down Payment (optional)</label></span>
+      </div>
+      <input type="number" id="down" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate Borrowing Power</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Max Affordable Loan</div>
+      <div class="result-main-value" id="maxLoanValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Payment Available for New Loan</div><div class="result-item-val" id="maxPaymentVal">$0</div></div>
+        <div><div class="result-item-label">Total Debt Allowance</div><div class="result-item-val" id="allowVal">$0</div></div>
+        <div><div class="result-item-label">Existing Debt Payments</div><div class="result-item-val" id="existVal">$0</div></div>
+        <div><div class="result-item-label">Max Purchase Price</div><div class="result-item-val" id="priceVal">$0</div></div>
+      </div>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>New Loan Payment <strong id="legendDebt">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#F59E0B"></div>Existing Debts <strong id="legendExist">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#10B981"></div>Remaining Income <strong id="legendRemaining">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Affordability / Borrowing Power Calculator — inline, standalone =====
+  // M = income*DTI - existing; P = M*((1+r)^n-1)/(r*(1+r)^n); 0% -> P = M*n.
+
+  const DEFAULTS = { income: 7500, dti: 30, existing: 0, interestRate: 6.75, loanTerm: 360, down: 0 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const income = num('income'), dti = num('dti'), rate = num('interestRate'), term = num('loanTerm');
+    document.getElementById('incomeDisplay').textContent = isFinite(income) ? fmt(income) : '—';
+    document.getElementById('dtiDisplay').textContent = isFinite(dti) ? dti.toFixed(1) + '%' : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
+  }
+  function calc() {
+    updateDisplays();
+    const income = num('income'), dti = num('dti'), ex = num('existing'), rate = num('interestRate'), n = num('loanTerm'), down = num('down');
+    if (blank('income')) return showError('Please enter your monthly income.');
+    if (isNaN(income) || !isFinite(income)) return showError('Monthly income must be a valid number.');
+    if (income <= 0) return showError('Please enter a monthly income greater than 0.');
+    if (blank('dti')) return showError('Please enter a debt-to-income limit.');
+    if (isNaN(dti) || !isFinite(dti)) return showError('DTI limit must be a valid number.');
+    if (dti <= 0 || dti > 100) return showError('DTI limit must be greater than 0% and no more than 100%.');
+    if (blank('existing') || blank('down')) return showError('Please fill in existing debts and down payment (0 if none).');
+    if (isNaN(ex) || isNaN(down) || !isFinite(ex) || !isFinite(down)) return showError('Existing debts and down payment must be valid numbers.');
+    if (ex < 0 || down < 0) return showError('Existing debts and down payment cannot be negative.');
+    if (blank('interestRate')) return showError('Please enter an annual interest rate.');
+    if (isNaN(rate) || !isFinite(rate)) return showError('Interest rate must be a valid number.');
+    if (rate < 0) return showError('Interest rate cannot be negative.');
+    if (rate > 100) return showError('Interest rate must be 100% or less.');
+    if (blank('loanTerm')) return showError('Please enter a loan term in months.');
+    if (isNaN(n) || !isFinite(n)) return showError('Loan term must be a valid number.');
+    if (n <= 0 || Math.floor(n) !== n) return showError('Loan term must be a whole number of months greater than 0.');
+    const r = rate / 1200;
+    if (r > 0 && !(Math.pow(1 + r, n) > 1 && isFinite(Math.pow(1 + r, n)))) return showError('This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.');
+    const allow = income * dti / 100;
+    if (ex >= allow) return showError('Your existing debt payments (' + fmtD(ex) + ') already use up your debt allowance (' + fmtD(allow) + '). Raise the DTI limit or reduce existing debts to see any borrowing power.');
+    clearError();
+    const M = allow - ex;
+    const P = r === 0 ? M * n : M * (1 - Math.pow(1 + r, -n)) / r;
+    if (!isFinite(P) || isNaN(P)) return showError('Unable to calculate with these values. Please check your inputs.');
+    document.getElementById('maxLoanValue').textContent = fmtD(P);
+    document.getElementById('maxPaymentVal').textContent = fmtD(M);
+    document.getElementById('allowVal').textContent = fmtD(allow);
+    document.getElementById('existVal').textContent = fmtD(ex);
+    document.getElementById('priceVal').textContent = fmtD(P + down);
+    document.getElementById('legendDebt').textContent = fmt(M);
+    document.getElementById('legendExist').textContent = fmt(ex);
+    document.getElementById('legendRemaining').textContent = fmt(Math.max(income - allow, 0));
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: M, color: '#3B82F6' }, { v: ex, color: '#F59E0B' }, { v: Math.max(income - allow, 0), color: '#10B981' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('incomeSlider').value = DEFAULTS.income;
+    document.getElementById('dtiSlider').value = DEFAULTS.dti;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('termSlider').value = DEFAULTS.loanTerm;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

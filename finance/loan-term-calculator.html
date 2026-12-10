@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Term Calculator – How Long to Pay Off a Loan | CalcyKit</title>
+<meta name="description" content="Free loan term calculator. Enter the loan amount, interest rate and monthly payment to find how long it takes to pay off the loan and the total interest — no signup required.">
+<meta name="keywords" content="loan term calculator, how long to pay off a loan, loan payoff time calculator, number of payments calculator, loan length calculator">
+<link rel="canonical" href="https://calcykit.com/finance/loan-term-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Term Calculator – CalcyKit">
+<meta property="og:description" content="Find how long it takes to pay off a loan at your monthly payment. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-term-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Term Calculator",
+  "url": "https://calcykit.com/finance/loan-term-calculator.html",
+  "description": "Free loan term calculator. Enter the loan amount, interest rate and monthly payment to find how long it takes to pay off the loan and the total interest — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I calculate how long it takes to pay off a loan?", "acceptedAnswer": { "@type": "Answer", "text": "Enter the loan amount, interest rate and your monthly payment. The calculator works through the balance month by month until it reaches zero and reports the number of payments." } },
+    { "@type": "Question", "name": "What is the formula for the loan term?", "acceptedAnswer": { "@type": "Answer", "text": "n = \u2212ln(1 \u2212 P \u00d7 i \u00f7 M) \u00f7 ln(1 + i), where P is the loan, i the monthly rate and M the monthly payment. The result is rounded up to a whole month." } },
+    { "@type": "Question", "name": "Why does the calculator say my payment is too low?", "acceptedAnswer": { "@type": "Answer", "text": "If your payment does not exceed the interest charged in the first month (loan \u00d7 monthly rate), the balance never falls. Increase the payment above the minimum the calculator shows." } },
+    { "@type": "Question", "name": "Why is my last payment smaller?", "acceptedAnswer": { "@type": "Answer", "text": "The balance rarely divides evenly by the payment, so the final payment only clears what is left." } },
+    { "@type": "Question", "name": "How much does paying extra shorten the term?", "acceptedAnswer": { "@type": "Answer", "text": "Even a small increase can cut months or years because the extra goes straight to principal and reduces future interest. Try different payments and compare the term and total interest." } },
+    { "@type": "Question", "name": "Does a longer term mean paying more interest?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A lower payment means a longer term and more total interest, even though each payment is easier to afford." } },
+    { "@type": "Question", "name": "What if the interest rate is 0%?", "acceptedAnswer": { "@type": "Answer", "text": "The term is the loan divided by the payment, rounded up, and there is no interest." } },
+    { "@type": "Question", "name": "Can I use this for a car loan or a student loan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for any fixed-rate loan with equal monthly payments. Fees and variable rates are not included." } },
+    { "@type": "Question", "name": "Is the result the same as my lender's schedule?", "acceptedAnswer": { "@type": "Answer", "text": "It should be very close. Lenders can differ by a few cents because of rounding and payment dates." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Term Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Term Calculator</h1>
+  <p class="page-intro">Enter the loan amount, interest rate and monthly payment to see how long repayment takes and what the interest costs, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Term Calculator?</h2>
+    <p>A loan term calculator answers the question <strong>"how long will it take to pay off this loan?"</strong> You enter the amount you borrow, the interest rate and the amount you can pay each month. The calculator tells you the number of payments, the term in years and months, the total interest, and the size of the smaller final payment. It is the reverse of an EMI calculator: instead of finding the payment for a set term, it finds the term for a set payment.</p>
+
+    <h2>How Does the Loan Term Calculator Work?</h2>
+    <p>Each month, interest is charged on the remaining balance and the rest of your payment reduces the balance. The calculator repeats this month by month, rounding interest to the cent as a lender would, until the balance reaches zero. The last payment is usually smaller than the others. A loan can only be paid off if your payment is <strong>larger than the first month's interest</strong>; otherwise the balance never falls, and the calculator tells you the minimum payment needed.</p>
+
+    <h2>How to Use the Loan Term Calculator</h2>
+    <ol>
+      <li>Enter the <strong>loan amount</strong>.</li>
+      <li>Enter the <strong>annual interest rate</strong>.</li>
+      <li>Enter the <strong>monthly payment</strong> you plan to make.</li>
+      <li>Click <strong>Calculate Term</strong> to see how long repayment takes and what it costs.</li>
+      <li>Change the payment to see how paying more shortens the term and cuts interest.</li>
+    </ol>
+
+    <h2>Loan Term Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>n = −ln(1 − P × i ÷ M) ÷ ln(1 + i)</code>
+      <div class="formula-vars">
+        <p><span>n</span> = Number of monthly payments (rounded up to a whole month)</p>
+        <p><span>P</span> = Loan amount</p>
+        <p><span>i</span> = Monthly interest rate (annual rate ÷ 12)</p>
+        <p><span>M</span> = Monthly payment</p>
+      </div>
+    </div>
+    <p>The formula only has an answer when M is greater than P × i. At a 0% rate the term is simply P ÷ M. The calculator runs the schedule month by month to get the exact final payment and total interest.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Borrow 20,000 at 7% a year and pay 500 a month; then see the effect of paying 450 instead:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>500 a month</th><th>450 a month</th></tr></thead>
+      <tbody>
+        <tr><td>Number of payments</td><td>46</td><td>52</td></tr>
+        <tr><td>Term</td><td>3 years 10 months</td><td>4 years 4 months</td></tr>
+        <tr><td>Final payment</td><td>341.25</td><td>268.71</td></tr>
+        <tr><td class="highlight">Total interest</td><td class="highlight">2,841.25</td><td class="highlight">3,218.71</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Paying 50 more a month saves 6 months and about 377 in interest.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use it to see when a loan will be paid off at your current payment, to find out how much sooner extra payments would clear it, and to check whether a lender's payment gives a sensible term. It works for personal, car, student and other fixed-rate loans.</p>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>It assumes a fixed rate, monthly payments and no fees or missed payments.</li>
+      <li>Your lender's schedule may differ by a few cents because of rounding rules and payment dates.</li>
+      <li>For a full month-by-month schedule use the Loan Amortization Calculator.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">How do I calculate how long it takes to pay off a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Enter the loan amount, interest rate and your monthly payment. The calculator works through the balance month by month until it reaches zero and reports the number of payments.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the formula for the loan term?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>n = −ln(1 − P × i ÷ M) ÷ ln(1 + i), where P is the loan, i the monthly rate and M the monthly payment. The result is rounded up to a whole month.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does the calculator say my payment is too low?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>If your payment does not exceed the interest charged in the first month (loan × monthly rate), the balance never falls. Increase the payment above the minimum the calculator shows.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why is my last payment smaller?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The balance rarely divides evenly by the payment, so the final payment only clears what is left.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much does paying extra shorten the term?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Even a small increase can cut months or years because the extra goes straight to principal and reduces future interest. Try different payments and compare the term and total interest.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a longer term mean paying more interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. A lower payment means a longer term and more total interest, even though each payment is easier to afford.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if the interest rate is 0%?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The term is the loan divided by the payment, rounded up, and there is no interest.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use this for a car loan or a student loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, for any fixed-rate loan with equal monthly payments. Fees and variable rates are not included.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is the result the same as my lender's schedule?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It should be very close. Lenders can differ by a few cents because of rounding and payment dates.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-payoff-calculator.html" class="related-card">
+        <div class="related-icon">🏁</div>
+        <div><div class="related-title">Loan Payoff Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-amortization-calculator.html" class="related-card">
+        <div class="related-icon">📅</div>
+        <div><div class="related-title">Loan Amortization</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/interest-rate-calculator.html" class="related-card">
+        <div class="related-icon">🔎</div>
+        <div><div class="related-title">Interest Rate Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>⏳ Loan Term Calculator</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="loanAmount">Loan Amount</label></span>
+        <span class="field-val" id="loanDisplay">$20,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="20000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calc()">
+      <input type="range" id="loanSlider" min="1000" max="1000000" value="20000" step="500" aria-label="Loan Amount slider" oninput="syncInput('loanSlider','loanAmount'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Annual Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">7.00%</span>
+      </div>
+      <input type="number" id="interestRate" value="7" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="7" step="0.1" aria-label="Annual Interest Rate (%) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="payment">Monthly Payment</label></span>
+        <span class="field-val" id="payDisplay">$500</span>
+      </div>
+      <input type="number" id="payment" value="500" min="0" step="any" inputmode="decimal" oninput="syncSlider('payment','paySlider'); calc()">
+      <input type="range" id="paySlider" min="50" max="10000" value="500" step="10" aria-label="Monthly Payment slider" oninput="syncInput('paySlider','payment'); calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate Term</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Time to Pay Off</div>
+      <div class="result-main-value" id="mainValue">—</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Number of Payments</div><div class="result-item-val" id="nVal">0</div></div>
+        <div><div class="result-item-label">Final Payment</div><div class="result-item-val" id="lastVal">$0</div></div>
+        <div><div class="result-item-label">Total Interest</div><div class="result-item-val negative" id="interestVal">$0</div></div>
+        <div><div class="result-item-label">Total Paid</div><div class="result-item-val" id="totalVal">$0</div></div>
+        <div><div class="result-item-label">Minimum Payment</div><div class="result-item-val" id="minVal">$0</div></div>
+        <div><div class="result-item-label">Interest % of Loan</div><div class="result-item-val" id="pctVal">0%</div></div>
+      </div>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>Principal <strong id="legendPrincipal">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest <strong id="legendInterest">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Term Calculator — inline, standalone =====
+  // Solves for n given P, rate, payment M. Schedule is walked in whole cents
+  // (interest rounded half-up each month) for exact final payment and interest.
+
+  const DEFAULTS = { loanAmount: 20000, interestRate: 7, payment: 500 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const loan = num('loanAmount'), rate = num('interestRate'), pay = num('payment');
+    document.getElementById('loanDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('payDisplay').textContent = isFinite(pay) ? fmt(pay) : '—';
+  }
+  function calc() {
+    updateDisplays();
+    const P = num('loanAmount'), rate = num('interestRate'), M = num('payment');
+    if (blank('loanAmount')) return showError('Please enter a loan amount.');
+    if (isNaN(P) || !isFinite(P)) return showError('Loan amount must be a valid number.');
+    if (P <= 0) return showError('Please enter a loan amount greater than 0.');
+    if (blank('interestRate')) return showError('Please enter an annual interest rate.');
+    if (isNaN(rate) || !isFinite(rate)) return showError('Interest rate must be a valid number.');
+    if (rate < 0) return showError('Interest rate cannot be negative.');
+    if (rate > 100) return showError('Interest rate must be 100% or less.');
+    if (blank('payment')) return showError('Please enter a monthly payment.');
+    if (isNaN(M) || !isFinite(M)) return showError('Monthly payment must be a valid number.');
+    if (M <= 0) return showError('Please enter a monthly payment greater than 0.');
+    const i = rate / 1200;
+    const minPay = P * i;
+    if (M <= minPay + 0.005) return showError('Your payment must be more than the first month’s interest (' + fmtD(minPay) + '), or the loan will never be paid off. Please increase the monthly payment.');
+    let bal = Math.round(P * 100), pc = Math.round(M * 100), n = 0, intTot = 0, last = 0;
+    while (bal > 0) {
+      const intr = Math.round(bal * i);
+      const pay = Math.min(pc, bal + intr);
+      bal = bal + intr - pay; intTot += intr; last = pay; n++;
+      if (n > 1200) return showError('At this payment the loan would take more than 100 years. Please increase the monthly payment.');
+    }
+    clearError();
+    const y = Math.floor(n / 12), m = n % 12;
+    const parts = [];
+    if (y) parts.push(y + (y === 1 ? ' year' : ' years'));
+    if (m) parts.push(m + (m === 1 ? ' month' : ' months'));
+    const interest = intTot / 100;
+    document.getElementById('mainValue').textContent = parts.join(' ');
+    document.getElementById('nVal').textContent = n;
+    document.getElementById('lastVal').textContent = fmtD(last / 100);
+    document.getElementById('interestVal').textContent = fmtD(interest);
+    document.getElementById('totalVal').textContent = fmtD(P + interest);
+    document.getElementById('minVal').textContent = fmtD(minPay);
+    document.getElementById('pctVal').textContent = (interest / P * 100).toFixed(2) + '%';
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(interest);
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: P, color: '#3B82F6' }, { v: interest, color: '#EF4444' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('paySlider').value = DEFAULTS.payment;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

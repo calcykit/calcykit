@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Personal Loan EMI Calculator – Calculate Monthly Payment | CalcyKit</title>
+<meta name="description" content="Free personal loan EMI calculator. Calculate your exact monthly installment, total interest, and total repayment instantly — no signup required.">
+<meta name="keywords" content="personal loan EMI calculator, personal loan calculator, unsecured loan payment calculator">
+<link rel="canonical" href="https://calcykit.com/finance/personal-loan-emi-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Personal Loan EMI Calculator – CalcyKit">
+<meta property="og:description" content="Calculate your monthly personal loan payment instantly. Free, accurate, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/personal-loan-emi-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Personal Loan EMI Calculator",
+  "url": "https://calcykit.com/finance/personal-loan-emi-calculator.html",
+  "description": "Free personal loan EMI calculator. Calculate your exact monthly installment, total interest, and total repayment instantly.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is a personal loan EMI?", "acceptedAnswer": { "@type": "Answer", "text": "A personal loan EMI is the fixed monthly payment you make toward an unsecured personal loan until it is fully repaid. Each payment includes both interest and principal, with the split changing every month as the loan amortizes." } },
+    { "@type": "Question", "name": "How is personal loan EMI calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Personal loan EMI uses the standard reducing-balance formula: EMI = P x r x (1+r)^n / ((1+r)^n - 1), where P is the loan amount, r is the monthly interest rate, and n is the number of monthly installments." } },
+    { "@type": "Question", "name": "Why are personal loan interest rates higher than home or car loans?", "acceptedAnswer": { "@type": "Answer", "text": "Personal loans are usually unsecured, meaning there is no collateral backing the loan. Lenders charge higher rates to offset the greater risk compared to secured loans like mortgages or auto loans." } },
+    { "@type": "Question", "name": "What loan term is typical for a personal loan?", "acceptedAnswer": { "@type": "Answer", "text": "Personal loans commonly range from 12 to 60 months, though some lenders offer terms up to 84 months. Shorter terms mean higher EMIs but less total interest paid." } },
+    { "@type": "Question", "name": "Can I prepay a personal loan early?", "acceptedAnswer": { "@type": "Answer", "text": "Many lenders allow early repayment, though some charge a prepayment penalty on personal loans specifically. Check your loan agreement before assuming prepayment is free." } },
+    { "@type": "Question", "name": "Does my credit score affect my personal loan EMI?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Your credit score is one of the main factors lenders use to set your interest rate. A higher score typically qualifies you for a lower rate, which directly reduces your EMI." } },
+    { "@type": "Question", "name": "What happens if I miss a personal loan EMI?", "acceptedAnswer": { "@type": "Answer", "text": "Missing an EMI usually triggers a late fee and can lower your credit score. Since personal loans are unsecured, lenders cannot seize collateral, but repeated missed payments can lead to collections or legal action." } },
+    { "@type": "Question", "name": "Is it better to consolidate debt with a personal loan?", "acceptedAnswer": { "@type": "Answer", "text": "It can be, if the personal loan's interest rate is lower than what you're currently paying on credit cards or other debts, and if a fixed EMI helps you budget more predictably." } },
+    { "@type": "Question", "name": "Can I use this calculator for any personal loan amount?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Enter any loan amount, rate, and term, and the calculator applies the same fixed-rate amortization formula regardless of the loan size." } },
+    { "@type": "Question", "name": "Does a larger personal loan always mean a proportionally larger EMI?", "acceptedAnswer": { "@type": "Answer", "text": "Generally yes, since EMI scales with principal for the same rate and term. But the exact relationship isn't perfectly linear because the interest portion also depends on the outstanding balance each month." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Personal Loan EMI Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Personal Loan EMI Calculator</h1>
+  <p class="page-intro">Calculate your exact monthly personal loan payment, total interest, and total repayment — free, instant, and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Personal Loan EMI Calculator?</h2>
+    <p>A personal loan EMI calculator works out your <strong>Equated Monthly Installment</strong> — the fixed amount you pay each month to repay an unsecured personal loan. Because personal loans typically carry higher interest rates than secured loans, checking your exact EMI before borrowing helps you see the real monthly cost and compare offers from different lenders.</p>
+
+    <h2>How Does the Personal Loan EMI Calculator Work?</h2>
+    <p>Enter your loan amount, annual interest rate, and repayment term, and the calculator applies the standard fixed-rate amortization formula to compute your monthly payment. Each EMI is split between interest (on the remaining balance) and principal (which reduces what you owe). Since personal loans are unsecured, lenders price in more risk through the rate rather than through collateral — which is why the same formula can produce a noticeably higher EMI than a secured loan of the same amount and term.</p>
+
+    <h2>How to Use the Personal Loan EMI Calculator</h2>
+    <ol>
+      <li>Enter your <strong>personal loan amount</strong> — the total amount you want to borrow.</li>
+      <li>Enter the <strong>annual interest rate</strong> your lender is offering.</li>
+      <li>Enter the <strong>loan term in months</strong> — commonly 12 to 60 months for personal loans.</li>
+      <li>Click <strong>Calculate EMI</strong> to see your monthly payment, total interest, and total repayment instantly.</li>
+    </ol>
+
+    <h2>Personal Loan EMI Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>EMI = P × r × (1 + r)ⁿ / ((1 + r)ⁿ − 1)</code>
+      <div class="formula-vars">
+        <p><span>P</span> = Personal loan principal (amount borrowed)</p>
+        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
+        <p><span>n</span> = Total number of monthly payments (loan term in months)</p>
+      </div>
+    </div>
+    <p>If the interest rate is 0%, EMI is calculated as <strong>Principal ÷ n</strong> instead, since the standard formula would divide by zero.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose you take an $8,000 personal loan at 14% annual interest for 24 months:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Loan Amount (P)</td><td>$8,000</td></tr>
+        <tr><td>Annual Interest Rate</td><td>14%</td></tr>
+        <tr><td>Monthly Rate (r)</td><td>14 ÷ 12 ÷ 100 = 0.011667</td></tr>
+        <tr><td>Loan Term (n)</td><td>24 months</td></tr>
+        <tr><td class="highlight">Monthly EMI</td><td class="highlight">$384.10</td></tr>
+        <tr><td>Total Payment</td><td>$9,218.47</td></tr>
+        <tr><td>Total Interest Paid</td><td>$1,218.47</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Use Cases</h2>
+    <p>This calculator is useful for anyone comparing personal loan offers — whether for debt consolidation, a major purchase, home improvement, or an unexpected expense. It helps you see whether a lower rate from one lender or a shorter term from another actually saves you money, rather than relying on a lender's advertised rate alone.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is a personal loan EMI?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A personal loan EMI is the fixed monthly payment you make toward an unsecured personal loan until it is fully repaid. Each payment includes both interest and principal, with the split changing every month as the loan amortizes.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is personal loan EMI calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Personal loan EMI uses the standard reducing-balance formula: EMI = P × r × (1+r)ⁿ / ((1+r)ⁿ − 1), where P is the loan amount, r is the monthly interest rate, and n is the number of monthly installments.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why are personal loan interest rates higher than home or car loans?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Personal loans are usually unsecured, meaning there is no collateral backing the loan. Lenders charge higher rates to offset the greater risk compared to secured loans like mortgages or auto loans.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What loan term is typical for a personal loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Personal loans commonly range from 12 to 60 months, though some lenders offer terms up to 84 months. Shorter terms mean higher EMIs but less total interest paid.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I prepay a personal loan early?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Many lenders allow early repayment, though some charge a prepayment penalty on personal loans specifically. Check your loan agreement before assuming prepayment is free.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does my credit score affect my personal loan EMI?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Your credit score is one of the main factors lenders use to set your interest rate. A higher score typically qualifies you for a lower rate, which directly reduces your EMI.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What happens if I miss a personal loan EMI?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Missing an EMI usually triggers a late fee and can lower your credit score. Since personal loans are unsecured, lenders cannot seize collateral, but repeated missed payments can lead to collections or legal action.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is it better to consolidate debt with a personal loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It can be, if the personal loan's interest rate is lower than what you're currently paying on credit cards or other debts, and if a fixed EMI helps you budget more predictably.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use this calculator for any personal loan amount?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Enter any loan amount, rate, and term, and the calculator applies the same fixed-rate amortization formula regardless of the loan size.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a larger personal loan always mean a proportionally larger EMI?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Generally yes, since EMI scales with principal for the same rate and term. But the exact relationship isn't perfectly linear because the interest portion also depends on the outstanding balance each month.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/home-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🏠</div>
+        <div><div class="related-title">Home Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/car-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🚗</div>
+        <div><div class="related-title">Car Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated August 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box">
+    <h2>💵 Personal Loan EMI Calculator</h2>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Amount</span>
+        <span class="field-val" id="loanAmtDisplay">$8,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="8000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calcEMI()">
+      <input type="range" id="loanSlider" min="500" max="100000" value="8000" step="500" oninput="syncInput('loanSlider','loanAmount'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Annual Interest Rate (%)</span>
+        <span class="field-val" id="rateDisplay">14%</span>
+      </div>
+      <input type="number" id="interestRate" value="14" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calcEMI()">
+      <input type="range" id="rateSlider" min="0" max="36" value="14" step="0.1" oninput="syncInput('rateSlider','interestRate'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Term (Months)</span>
+        <span class="field-val" id="termDisplay">24 months</span>
+      </div>
+      <input type="number" id="loanTerm" value="24" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calcEMI()">
+      <input type="range" id="termSlider" min="1" max="84" value="24" step="1" oninput="syncInput('termSlider','loanTerm'); calcEMI()">
+    </div>
+
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+
+    <button class="calc-btn" onclick="calcEMI()">Calculate EMI</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Monthly EMI</div>
+      <div class="result-main-value" id="emiValue">$0.00</div>
+      <div class="result-grid">
+        <div>
+          <div class="result-item-label">Principal</div>
+          <div class="result-item-val" id="principalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Interest</div>
+          <div class="result-item-val negative" id="interestVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Payment</div>
+          <div class="result-item-val" id="totalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Interest %</div>
+          <div class="result-item-val" id="interestPct">0%</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#3B82F6"></div>
+            Principal <strong id="legendPrincipal">$0</strong>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#EF4444"></div>
+            Interest <strong id="legendInterest">$0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Personal Loan EMI Calculator — inline, standalone, no external calculator JS =====
+  // Formula: reducing-balance amortization, per Loan Payment Core spec
+  // (ENG-001 V1.0), Classification A-DIRECT, calculator #3 in the frozen
+  // V1.1 audit. Same math as calculators #1/#2, personal-loan defaults only.
+
+  const DEFAULTS = { loanAmount: 8000, interestRate: 14, loanTerm: 24 };
+
+  function fmt(v) {
+    return '$' + Math.round(v).toLocaleString('en-US');
+  }
+  function fmtD(v) {
+    return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) {
+      slider.value = val;
+    }
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+
+  function updateDisplays() {
+    const loan = parseFloat(document.getElementById('loanAmount').value);
+    const rate = parseFloat(document.getElementById('interestRate').value);
+    const term = parseFloat(document.getElementById('loanTerm').value);
+    document.getElementById('loanAmtDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
+  }
+
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message;
+    box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() {
+    document.getElementById('errorBox').style.display = 'none';
+  }
+
+  function validateInputs(P, annualRate, n) {
+    if (document.getElementById('loanAmount').value.trim() === '') {
+      return 'Please enter a loan amount.';
+    }
+    if (isNaN(P) || !isFinite(P)) {
+      return 'Loan amount must be a valid number.';
+    }
+    if (P <= 0) {
+      return 'Please enter a loan amount greater than 0.';
+    }
+    if (document.getElementById('interestRate').value.trim() === '') {
+      return 'Please enter an annual interest rate.';
+    }
+    if (isNaN(annualRate) || !isFinite(annualRate)) {
+      return 'Interest rate must be a valid number.';
+    }
+    if (annualRate < 0) {
+      return 'Interest rate cannot be negative.';
+    }
+    if (document.getElementById('loanTerm').value.trim() === '') {
+      return 'Please enter a loan term in months.';
+    }
+    if (isNaN(n) || !isFinite(n)) {
+      return 'Loan term must be a valid number.';
+    }
+    if (n <= 0 || Math.floor(n) !== n) {
+      return 'Loan term must be a whole number of months greater than 0.';
+    }
+    if (annualRate > 0) {
+      const r = annualRate / 100 / 12;
+      const growth = Math.pow(1 + r, n);
+      if (!isFinite(growth) || growth <= 1) {
+        return 'This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.';
+      }
+    }
+    return null;
+  }
+
+  function calcEMI() {
+    updateDisplays();
+    const P = parseFloat(document.getElementById('loanAmount').value);
+    const annualRate = parseFloat(document.getElementById('interestRate').value);
+    const n = parseFloat(document.getElementById('loanTerm').value);
+
+    const errorMsg = validateInputs(P, annualRate, n);
+    if (errorMsg) {
+      showError(errorMsg);
+      return;
+    }
+    clearError();
+
+    const r = annualRate / 100 / 12;
+    let emi;
+    if (annualRate === 0) {
+      emi = P / n;
+    } else {
+      emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+    }
+
+    if (!isFinite(emi) || isNaN(emi)) {
+      showError('Unable to calculate EMI with these values. Please check your inputs.');
+      return;
+    }
+
+    const total = emi * n;
+    const interest = total - P;
+    const pct = total > 0 ? (interest / total * 100) : 0;
+
+    document.getElementById('emiValue').textContent = fmtD(emi);
+    document.getElementById('principalVal').textContent = fmt(P);
+    document.getElementById('interestVal').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('totalVal').textContent = fmt(total);
+    document.getElementById('interestPct').textContent = pct.toFixed(1) + '%';
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('resultBox').style.display = 'block';
+
+    drawDonut(P, Math.max(interest, 0));
+  }
+
+  function drawDonut(principal, interest) {
+    const canvas = document.getElementById('donut');
+    const ctx = canvas.getContext('2d');
+    const total = principal + interest;
+    const cx = 45, cy = 45, r = 38, lineW = 10;
+
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+
+    const principalAngle = (principal / total) * 2 * Math.PI;
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + principalAngle);
+    ctx.strokeStyle = '#3B82F6';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2 + principalAngle, -Math.PI / 2 + 2 * Math.PI);
+    ctx.strokeStyle = '#EF4444';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+  }
+
+  function resetCalc() {
+    document.getElementById('loanAmount').value = DEFAULTS.loanAmount;
+    document.getElementById('interestRate').value = DEFAULTS.interestRate;
+    document.getElementById('loanTerm').value = DEFAULTS.loanTerm;
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('termSlider').value = DEFAULTS.loanTerm;
+    clearError();
+    calcEMI();
+  }
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+
+  window.addEventListener('load', calcEMI);
+</script>
+
+</body>
+</html>

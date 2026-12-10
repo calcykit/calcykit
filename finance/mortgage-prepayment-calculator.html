@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mortgage Prepayment Calculator – Pay Off Your Mortgage Early | CalcyKit</title>
+<meta name="description" content="Free mortgage prepayment calculator. See how extra monthly payments, yearly payments or a lump sum cut your mortgage term and interest, with prepayment penalty — no signup required.">
+<meta name="keywords" content="mortgage prepayment calculator, extra mortgage payment calculator, pay off mortgage early, mortgage prepayment penalty, mortgage overpayment, home loan prepayment calculator">
+<link rel="canonical" href="https://calcykit.com/finance/mortgage-prepayment-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Mortgage Prepayment Calculator – CalcyKit">
+<meta property="og:description" content="See how extra mortgage payments cut your term and interest. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/mortgage-prepayment-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Mortgage Prepayment Calculator",
+  "url": "https://calcykit.com/finance/mortgage-prepayment-calculator.html",
+  "description": "Free mortgage prepayment calculator. See how extra monthly payments, yearly payments or a lump sum cut your mortgage term and interest, with prepayment penalty — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is a mortgage prepayment?", "acceptedAnswer": { "@type": "Answer", "text": "A mortgage prepayment is any payment above your required monthly payment. It goes to the principal balance, so less interest is charged in later months and the mortgage ends sooner." } },
+    { "@type": "Question", "name": "How do I pay off my mortgage early?", "acceptedAnswer": { "@type": "Answer", "text": "Pay an extra amount each month, make an extra payment each year, put windfalls such as bonuses on the loan, or combine them. This calculator shows the effect of each plan." } },
+    { "@type": "Question", "name": "How much interest will I save by making extra mortgage payments?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on your balance, rate, term and when you pay. On a 240,000 mortgage at 6.5% for 30 years, an extra 200 a month saves about 96,000 in interest. Enter your numbers to see yours." } },
+    { "@type": "Question", "name": "Is it better to make extra monthly payments or a lump-sum payment?", "acceptedAnswer": { "@type": "Answer", "text": "The sooner money reaches the balance, the more interest it saves. A large lump sum early in the loan saves a lot at once, while regular extras save steadily. Try both in the calculator." } },
+    { "@type": "Question", "name": "What is a mortgage prepayment penalty?", "acceptedAnswer": { "@type": "Answer", "text": "It is a fee some lenders charge when you pay more than an allowed amount, or pay the mortgage off early, usually in the first years. It is often a percentage of the amount prepaid or a number of months of interest." } },
+    { "@type": "Question", "name": "How do I know if my mortgage has a prepayment penalty?", "acceptedAnswer": { "@type": "Answer", "text": "Check your mortgage agreement or ask your lender. Look for the yearly penalty-free allowance and for what applies above it." } },
+    { "@type": "Question", "name": "Does an extra payment lower my monthly payment?", "acceptedAnswer": { "@type": "Answer", "text": "No. In this calculator the monthly payment stays the same and the mortgage ends sooner, which saves the most interest. Some lenders let you re-amortize to lower the payment instead." } },
+    { "@type": "Question", "name": "How many years can I cut off a 30-year mortgage?", "acceptedAnswer": { "@type": "Answer", "text": "With 200 extra a month on a 240,000 loan at 6.5%, about eight years. The larger the extra payment and the earlier you start, the more time you save." } },
+    { "@type": "Question", "name": "Should I prepay my mortgage or invest the money?", "acceptedAnswer": { "@type": "Answer", "text": "Compare your mortgage rate with the return you could reasonably expect elsewhere, and keep an emergency fund first. A higher mortgage rate makes prepayment more attractive." } },
+    { "@type": "Question", "name": "Does the calculator include property tax and insurance?", "acceptedAnswer": { "@type": "Answer", "text": "No. It covers principal and interest only. Taxes, insurance and fees are separate costs." } },
+    { "@type": "Question", "name": "Is this the same as the Loan Prepayment Calculator?", "acceptedAnswer": { "@type": "Answer", "text": "It uses the same method, but this page is set up for mortgages: you enter the home price and down payment and can subtract a prepayment penalty to see net savings." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Mortgage Prepayment Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Mortgage Prepayment Calculator</h1>
+  <p class="page-intro">See how extra monthly payments, yearly payments or a lump sum shorten your mortgage and cut interest, including any prepayment penalty, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Mortgage Prepayment Calculator?</h2>
+    <p>A mortgage prepayment calculator shows how much interest you save and how many years you cut off your home loan when you pay more than the required monthly payment. Because a mortgage is large and runs for decades, even a modest <strong>extra mortgage payment</strong> has a big effect. This calculator takes your home price and down payment, then compares your regular schedule with one that includes a monthly extra, a yearly extra and a one-time lump sum. It can also subtract a <strong>mortgage prepayment penalty</strong> so you see the net saving.</p>
+
+    <h2>How Does the Mortgage Prepayment Calculator Work?</h2>
+    <p>The mortgage amount is the home price minus your down payment. The calculator works out the regular monthly payment (principal and interest) from the amount, rate and term in years. It then walks the mortgage month by month twice: once with only the regular payment and once with your extra payments. Interest is charged on the balance each month (rounded to the cent) and every extra dollar goes straight to principal. Comparing the two walks gives the interest saved, the time saved and the new payoff time. If your lender charges a prepayment penalty, the penalty percentage is applied to the extra principal you pay, and the net savings are shown after it.</p>
+
+    <h2>How to Use the Mortgage Prepayment Calculator</h2>
+    <ol>
+      <li>Enter the <strong>home price</strong> and your <strong>down payment %</strong>.</li>
+      <li>Enter the <strong>mortgage interest rate</strong> and the <strong>term in years</strong>.</li>
+      <li>Enter your <strong>extra monthly payment</strong>, an <strong>extra yearly payment</strong> (paid with every 12th payment) and/or a <strong>one-time lump sum</strong> with the payment number it is paid with. Use 0 for any you do not plan.</li>
+      <li>If your lender charges one, enter the <strong>prepayment penalty %</strong>. Use 0 if there is none.</li>
+      <li>Click <strong>Calculate</strong> to see the interest saved, new payoff time and net savings.</li>
+    </ol>
+
+    <h2>Mortgage Prepayment Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Balance(t) = Balance(t−1) + Interest(t) − Payment − Extra(t)</code>
+      <div class="formula-vars">
+        <p><span>Mortgage amount</span> = Home price × (1 − down payment %)</p>
+        <p><span>Payment</span> = P × i × (1 + i)ⁿ ÷ ((1 + i)ⁿ − 1), with i the annual rate ÷ 12 and n the number of months</p>
+        <p><span>Interest(t)</span> = Balance(t−1) × i</p>
+        <p><span>Penalty</span> = Penalty % × total extra principal paid</p>
+        <p><span>Net savings</span> = Interest saved − Penalty</p>
+      </div>
+    </div>
+    <p>Because extra payments change every month, the schedule is calculated step by step until the balance reaches zero. The last payment clears whatever is left.</p>
+
+    <h2>Example Calculation</h2>
+    <p>A 300,000 home with 20% down gives a 240,000 mortgage at 6.5% for 30 years. The regular payment is 1,516.96 and the total interest is 306,108.97:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Prepayment plan</th><th>Payoff time</th><th>Total interest</th><th>Interest saved</th></tr></thead>
+      <tbody>
+        <tr><td>200 extra every month</td><td>262 months</td><td>209,838.28</td><td class="highlight">96,270.69</td></tr>
+        <tr><td>200 every month + 1,000 every year</td><td>239 months</td><td>187,927.09</td><td>118,181.88</td></tr>
+        <tr><td>10,000 lump sum with payment 12</td><td>322 months</td><td>257,067.84</td><td>49,041.13</td></tr>
+        <tr><td>50,000 lump sum with payment 1</td><td>211 months</td><td>129,443.47</td><td>176,665.50</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>With a 2% prepayment penalty, the 50,000 lump sum would cost 1,000 in penalty, leaving net savings of 175,665.50. Paying 200 extra a month shortens a 30-year mortgage by 98 months, more than eight years.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use it to see whether it is worth paying extra on your mortgage, to plan how a bonus or inheritance would shorten the loan, to compare monthly extra payments with a yearly extra payment, and to check that the interest you save is larger than any prepayment penalty. It suits any fixed-rate home loan with equal monthly payments.</p>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li><strong>Check your mortgage terms.</strong> Many lenders allow a set amount of penalty-free prepayment each year and charge a penalty above it. Rules differ by country and lender, so check with your lender before you prepay.</li>
+      <li>The penalty here is a single percentage of the extra principal paid. Your lender's penalty may be calculated differently, such as months of interest.</li>
+      <li>This covers principal and interest only. Property tax, insurance, fees and mortgage insurance are not included.</li>
+      <li>It assumes a fixed rate and that extra money reduces principal immediately. Compare the interest saved with what the same money could earn elsewhere, and keep an emergency fund.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is a mortgage prepayment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A mortgage prepayment is any payment above your required monthly payment. It goes to the principal balance, so less interest is charged in later months and the mortgage ends sooner.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I pay off my mortgage early?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Pay an extra amount each month, make an extra payment each year, put windfalls such as bonuses on the loan, or combine them. This calculator shows the effect of each plan.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much interest will I save by making extra mortgage payments?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It depends on your balance, rate, term and when you pay. On a 240,000 mortgage at 6.5% for 30 years, an extra 200 a month saves about 96,000 in interest. Enter your numbers to see yours.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is it better to make extra monthly payments or a lump-sum payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The sooner money reaches the balance, the more interest it saves. A large lump sum early in the loan saves a lot at once, while regular extras save steadily. Try both in the calculator.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is a mortgage prepayment penalty?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It is a fee some lenders charge when you pay more than an allowed amount, or pay the mortgage off early, usually in the first years. It is often a percentage of the amount prepaid or a number of months of interest.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I know if my mortgage has a prepayment penalty?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Check your mortgage agreement or ask your lender. Look for the yearly penalty-free allowance and for what applies above it.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does an extra payment lower my monthly payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. In this calculator the monthly payment stays the same and the mortgage ends sooner, which saves the most interest. Some lenders let you re-amortize to lower the payment instead.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How many years can I cut off a 30-year mortgage?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>With 200 extra a month on a 240,000 loan at 6.5%, about eight years. The larger the extra payment and the earlier you start, the more time you save.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I prepay my mortgage or invest the money?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Compare your mortgage rate with the return you could reasonably expect elsewhere, and keep an emergency fund first. A higher mortgage rate makes prepayment more attractive.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the calculator include property tax and insurance?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. It covers principal and interest only. Taxes, insurance and fees are separate costs.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this the same as the Loan Prepayment Calculator?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It uses the same method, but this page is set up for mortgages: you enter the home price and down payment and can subtract a prepayment penalty to see net savings.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-prepayment-calculator.html" class="related-card">
+        <div class="related-icon">⚡</div>
+        <div><div class="related-title">Loan Prepayment Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/home-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🏠</div>
+        <div><div class="related-title">Home Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-to-value-calculator.html" class="related-card">
+        <div class="related-icon">📐</div>
+        <div><div class="related-title">Loan-to-Value</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>🏠 Mortgage Prepayment Calculator</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="homePrice">Home Price</label></span>
+        <span class="field-val" id="priceDisplay">$300,000</span>
+      </div>
+      <input type="number" id="homePrice" value="300000" min="1" step="any" inputmode="decimal" oninput="syncSlider('homePrice','priceSlider'); calc()">
+      <input type="range" id="priceSlider" min="20000" max="3000000" value="300000" step="5000" aria-label="Home Price slider" oninput="syncInput('priceSlider','homePrice'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="downPct">Down Payment (%)</label></span>
+        <span class="field-val" id="downDisplay">20%</span>
+      </div>
+      <input type="number" id="downPct" value="20" min="0" step="0.1" inputmode="decimal" oninput="syncSlider('downPct','downSlider'); calc()">
+      <input type="range" id="downSlider" min="0" max="80" value="20" step="1" aria-label="Down Payment (%) slider" oninput="syncInput('downSlider','downPct'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Mortgage Interest Rate (% per year)</label></span>
+        <span class="field-val" id="rateDisplay">6.50%</span>
+      </div>
+      <input type="number" id="interestRate" value="6.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="20" value="6.5" step="0.1" aria-label="Mortgage Interest Rate (% per year) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termYears">Mortgage Term (Years)</label></span>
+        <span class="field-val" id="termDisplay">30 years</span>
+      </div>
+      <input type="number" id="termYears" value="30" min="1" step="1" inputmode="numeric" oninput="syncSlider('termYears','termSlider'); calc()">
+      <input type="range" id="termSlider" min="1" max="40" value="30" step="1" aria-label="Mortgage Term (Years) slider" oninput="syncInput('termSlider','termYears'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="extraMonthly">Extra Payment Every Month</label></span>
+      </div>
+      <input type="number" id="extraMonthly" value="200" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="extraYearly">Extra Payment Every Year (with every 12th payment)</label></span>
+      </div>
+      <input type="number" id="extraYearly" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="lumpAmt">One-Time Lump Sum</label></span>
+      </div>
+      <input type="number" id="lumpAmt" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="lumpMonth">Lump Sum Paid With Payment Number</label></span>
+      </div>
+      <input type="number" id="lumpMonth" value="12" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="penaltyPct">Prepayment Penalty (% of extra principal paid)</label></span>
+      </div>
+      <input type="number" id="penaltyPct" value="0" min="0" step="0.1" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Interest Saved</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Mortgage Amount</div><div class="result-item-val" id="loanVal">$0</div></div>
+        <div><div class="result-item-label">Regular Payment</div><div class="result-item-val" id="regVal">$0</div></div>
+        <div><div class="result-item-label">New Payoff Time</div><div class="result-item-val" id="newTimeVal">—</div></div>
+        <div><div class="result-item-label">Time Saved</div><div class="result-item-val" id="savedTimeVal">—</div></div>
+        <div><div class="result-item-label">Extra Principal Paid</div><div class="result-item-val" id="extraVal">$0</div></div>
+        <div><div class="result-item-label">Prepayment Penalty</div><div class="result-item-val" id="penVal">$0</div></div>
+        <div><div class="result-item-label">Interest Without Extras</div><div class="result-item-val negative" id="baseIntVal">$0</div></div>
+        <div><div class="result-item-label">Net Savings After Penalty</div><div class="result-item-val" id="netVal">$0</div></div>
+      </div>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest paid <strong id="legendInterest">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#10B981"></div>Interest saved <strong id="legendSaved">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Mortgage Prepayment Calculator — inline, standalone =====
+  // Whole-cent schedule walk. Loan = price*(1-down%). Regular payment rounded to cents;
+  // the last scheduled payment clears any rounding residue. Penalty = pct * extra principal paid.
+
+  const DEFAULTS = { homePrice: 300000, downPct: 20, interestRate: 6.5, termYears: 30, extraMonthly: 200, extraYearly: 0, lumpAmt: 0, lumpMonth: 12, penaltyPct: 0 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const price = num('homePrice'), down = num('downPct'), rate = num('interestRate'), term = num('termYears');
+    document.getElementById('priceDisplay').textContent = isFinite(price) ? fmt(price) : '—';
+    document.getElementById('downDisplay').textContent = isFinite(down) ? down.toFixed(down % 1 ? 1 : 0) + '%' : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' years' : '—';
+  }
+  function isWhole(x) { return Math.floor(x) === x; }
+  function walk(Pc, i, regC, monthlyC, yearlyC, lumpC, lumpM, nS) {
+    let bal = Pc, m = 0, intTot = 0, extraPaid = 0;
+    while (bal > 0) {
+      m++;
+      const intr = Math.round(bal * i);
+      const ex = monthlyC + (m % 12 === 0 ? yearlyC : 0) + (m === lumpM ? lumpC : 0);
+      const pay = (m === nS) ? bal + intr : Math.min(regC + ex, bal + intr);
+      extraPaid += Math.max(0, Math.min(ex, pay - Math.min(regC, pay)));
+      bal = bal + intr - pay; intTot += intr;
+      if (m > 6000) return null;
+    }
+    return { months: m, interest: intTot, extraPaid: extraPaid };
+  }
+  function span(n) {
+    const y = Math.floor(n / 12), mo = n % 12, p = [];
+    if (y) p.push(y + (y === 1 ? ' year' : ' years'));
+    if (mo) p.push(mo + (mo === 1 ? ' month' : ' months'));
+    return p.length ? p.join(' ') : '0 months';
+  }
+  function calc() {
+    updateDisplays();
+    const price = num('homePrice'), down = num('downPct'), rate = num('interestRate'), yrs = num('termYears');
+    if (blank('homePrice')) return showError('Please enter the home price.');
+    if (isNaN(price) || !isFinite(price)) return showError('Home price must be a valid number.');
+    if (price <= 0) return showError('Please enter a home price greater than 0.');
+    if (blank('downPct')) return showError('Please enter a down payment percentage (0 if none).');
+    if (isNaN(down) || !isFinite(down)) return showError('Down payment must be a valid number.');
+    if (down < 0 || down >= 100) return showError('Down payment must be at least 0% and less than 100%.');
+    if (blank('interestRate')) return showError('Please enter the mortgage interest rate.');
+    if (isNaN(rate) || !isFinite(rate)) return showError('Interest rate must be a valid number.');
+    if (rate < 0 || rate > 100) return showError('Interest rate must be between 0% and 100%.');
+    if (blank('termYears')) return showError('Please enter the mortgage term in years.');
+    if (isNaN(yrs) || !isFinite(yrs) || !isWhole(yrs) || yrs < 1 || yrs > 50) return showError('Mortgage term must be a whole number of years from 1 to 50.');
+    for (const id of ['extraMonthly', 'extraYearly', 'lumpAmt', 'lumpMonth', 'penaltyPct']) {
+      if (blank(id)) return showError('Please fill in every extra payment and penalty field (0 if none).');
+      if (isNaN(num(id)) || !isFinite(num(id))) return showError('Extra payments and the penalty must be valid numbers.');
+    }
+    const a = num('extraMonthly'), b = num('extraYearly'), l = num('lumpAmt'), k = num('lumpMonth'), pen = num('penaltyPct');
+    if (a < 0 || b < 0 || l < 0) return showError('Extra payments cannot be negative.');
+    if (pen < 0 || pen > 100) return showError('Prepayment penalty must be between 0% and 100%.');
+    const n = yrs * 12;
+    if (!isWhole(k) || k < 1) return showError('Lump sum payment number must be a whole number, at least 1.');
+    if (l > 0 && k > n) return showError('The lump sum payment number cannot be after the last payment (' + n + ').');
+    const i = rate / 1200;
+    if (i > 0 && !isFinite(Math.pow(1 + i, n))) return showError('This combination of rate and term is too extreme to calculate reliably.');
+    const loan = Math.round(price * (100 - down)) / 100;
+    if (loan <= 0) return showError('The mortgage amount must be greater than 0.');
+    const Pc = Math.round(loan * 100);
+    const regC = Math.round(pmtRate(loan, i, n) * 100);
+    if (!isFinite(regC) || isNaN(regC) || regC <= 0) return showError('Unable to calculate with these values. Please check your inputs.');
+    const base = walk(Pc, i, regC, 0, 0, 0, 0, n);
+    const res = walk(Pc, i, regC, Math.round(a * 100), Math.round(b * 100), Math.round(l * 100), k, n);
+    if (!base || !res) return showError('Unable to calculate with these values. Please check your inputs.');
+    clearError();
+    const saved = (base.interest - res.interest) / 100;
+    const penalty = Math.round(res.extraPaid * pen / 100) / 100;
+    document.getElementById('mainValue').textContent = fmtD(saved);
+    document.getElementById('loanVal').textContent = fmtD(loan);
+    document.getElementById('regVal').textContent = fmtD(regC / 100);
+    document.getElementById('newTimeVal').textContent = res.months + ' mo (' + span(res.months) + ')';
+    document.getElementById('savedTimeVal').textContent = (base.months - res.months) + ' mo (' + span(base.months - res.months) + ')';
+    document.getElementById('extraVal').textContent = fmtD(res.extraPaid / 100);
+    document.getElementById('penVal').textContent = fmtD(penalty);
+    document.getElementById('baseIntVal').textContent = fmtD(base.interest / 100);
+    document.getElementById('netVal').textContent = fmtD(saved - penalty);
+    document.getElementById('legendInterest').textContent = fmt(res.interest / 100);
+    document.getElementById('legendSaved').textContent = fmt(Math.max(saved, 0));
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: res.interest / 100, color: '#EF4444' }, { v: Math.max(saved, 0), color: '#10B981' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('priceSlider').value = DEFAULTS.homePrice;
+    document.getElementById('downSlider').value = DEFAULTS.downPct;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('termSlider').value = DEFAULTS.termYears;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

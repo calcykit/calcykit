@@ -3,9 +3,9 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EMI Calculator – Calculate Your Loan Monthly Installment | CalcyKit</title>
-<meta name="description" content="Free EMI calculator for any loan type. Calculate your exact monthly installment, total interest, and total payment instantly — no signup required.">
-<meta name="keywords" content="EMI calculator, loan EMI, monthly installment calculator, loan payment calculator">
+<title>EMI Calculator – Loan Payment & Monthly Loan Payment Calculator | CalcyKit</title>
+<meta name="description" content="Free EMI, loan payment and monthly loan payment calculator in one. Find your instalment for monthly, biweekly or weekly payments, total interest and total cost — no signup required.">
+<meta name="keywords" content="EMI calculator, loan payment calculator, monthly loan payment calculator, loan EMI, monthly installment calculator">
 <link rel="canonical" href="https://calcykit.com/finance/emi-calculator.html">
 
 <link rel="icon" href="/assets/img/favicon.ico" sizes="any">
@@ -15,7 +15,7 @@
 <meta name="theme-color" content="#050D1F">
 
 <meta property="og:title" content="EMI Calculator – CalcyKit">
-<meta property="og:description" content="Calculate your monthly EMI for any loan instantly. Free, accurate, no signup required.">
+<meta property="og:description" content="One calculator for EMI, loan payment and monthly loan payment. Free, accurate, no signup required.">
 <meta property="og:url" content="https://calcykit.com/finance/emi-calculator.html">
 <meta property="og:type" content="website">
 
@@ -25,7 +25,7 @@
   "@type": "WebApplication",
   "name": "EMI Calculator",
   "url": "https://calcykit.com/finance/emi-calculator.html",
-  "description": "Free EMI calculator for any loan type. Calculate your exact monthly installment, total interest, and total payment instantly.",
+  "description": "Free EMI, loan payment and monthly loan payment calculator in one. Find your instalment for monthly, biweekly or weekly payments, total interest and total cost — no signup required.",
   "applicationCategory": "FinanceApplication",
   "offers": { "@type": "Offer", "price": "0" }
 }
@@ -36,21 +36,29 @@
   "@type": "FAQPage",
   "mainEntity": [
     { "@type": "Question", "name": "What is EMI?", "acceptedAnswer": { "@type": "Answer", "text": "EMI stands for Equated Monthly Installment. It is the fixed amount you pay to a lender every month until a loan is fully repaid. Each EMI is made up of a principal portion and an interest portion, and that split changes every month as the loan amortizes." } },
-    { "@type": "Question", "name": "How is EMI calculated?", "acceptedAnswer": { "@type": "Answer", "text": "EMI is calculated using the standard reducing-balance amortization formula: EMI = P x r x (1+r)^n / ((1+r)^n - 1), where P is the loan amount, r is the monthly interest rate, and n is the number of monthly installments." } },
-    { "@type": "Question", "name": "Does a 0% interest loan still have an EMI?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. When the interest rate is zero, EMI is simply the loan amount divided by the number of months, since there is no interest to amortize." } },
-    { "@type": "Question", "name": "What happens if I miss an EMI payment?", "acceptedAnswer": { "@type": "Answer", "text": "Missing an EMI typically triggers a late fee, additional interest on the overdue amount, and a negative mark on your credit history. Repeated missed payments can lead to default." } },
-    { "@type": "Question", "name": "Can I reduce my EMI after taking a loan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, usually by making a lump-sum prepayment that reduces the outstanding principal, by refinancing at a lower interest rate, or by requesting a longer repayment term from your lender." } },
-    { "@type": "Question", "name": "Is a higher down payment always better?", "acceptedAnswer": { "@type": "Answer", "text": "A higher down payment reduces the loan principal, which lowers both your EMI and the total interest paid over the loan term, so in most cases it reduces your overall cost." } },
-    { "@type": "Question", "name": "Does loan tenure affect total interest paid?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A longer tenure lowers the monthly EMI but increases the total interest paid over the life of the loan, because interest accrues for a longer period." } },
-    { "@type": "Question", "name": "Is this EMI calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amount without a symbol." } },
-    { "@type": "Question", "name": "Why does my bank's EMI figure differ slightly from this calculator?", "acceptedAnswer": { "@type": "Answer", "text": "Small differences usually come from processing fees, insurance premiums, or a slightly different rounding convention used by the lender. This calculator shows the pure principal-and-interest EMI without added fees." } },
-    { "@type": "Question", "name": "What loan types can I use this calculator for?", "acceptedAnswer": { "@type": "Answer", "text": "Any standard fixed-rate loan with equal monthly installments — home loans, car loans, personal loans, and similar term loans. It is not designed for interest-only, balloon, or variable-rate loans." } }
+    { "@type": "Question", "name": "Is EMI the same as a loan payment or monthly loan payment?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for a standard fixed-rate loan they are the same calculation. EMI is the common term in South Asia, loan payment is the general term, and monthly loan payment is the usual US and UK wording. This calculator handles all three in one place." } },
+    { "@type": "Question", "name": "How is EMI calculated?", "acceptedAnswer": { "@type": "Answer", "text": "EMI is calculated using the standard reducing-balance amortization formula: EMI = P \u00d7 i \u00d7 (1+i)\u207f / ((1+i)\u207f \u2212 1), where P is the loan amount, i is the monthly interest rate, and n is the number of monthly installments." } },
+    { "@type": "Question", "name": "Does a 0% interest loan still have a payment?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. When the interest rate is zero, the payment is simply the loan amount divided by the number of payments, since there is no interest to amortize." } },
+    { "@type": "Question", "name": "How do I calculate weekly or biweekly loan payments?", "acceptedAnswer": { "@type": "Answer", "text": "Switch to Loan Payment mode, enter your term in years and months, and pick weekly or biweekly. The calculator divides the annual rate by the number of payments per year and uses that many payments." } },
+    { "@type": "Question", "name": "Why does paying biweekly or weekly cost less interest?", "acceptedAnswer": { "@type": "Answer", "text": "Because each payment is made sooner, the balance on which interest accrues falls sooner. The difference is real but modest, as the example above shows." } },
+    { "@type": "Question", "name": "What should I include in the monthly add-ons?", "acceptedAnswer": { "@type": "Answer", "text": "Costs your lender bundles into the monthly bill, such as loan insurance, a monthly account fee, or, for a mortgage, property tax and home insurance. They are added to the principal-and-interest payment and are not part of the loan balance." } },
+    { "@type": "Question", "name": "What happens if I miss an EMI payment?", "acceptedAnswer": { "@type": "Answer", "text": "Missing a payment typically triggers a late fee, additional interest on the overdue amount, and a negative mark on your credit history. Repeated missed payments can lead to default." } },
+    { "@type": "Question", "name": "Can I reduce my payment after taking a loan?", "acceptedAnswer": { "@type": "Answer", "text": "Usually, yes: by making a lump-sum prepayment that reduces the principal, by refinancing at a lower interest rate, or by asking your lender for a longer term." } },
+    { "@type": "Question", "name": "Does a longer term affect total interest?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. A longer term lowers the payment but increases the total interest paid, because interest accrues for more months." } },
+    { "@type": "Question", "name": "Why does my bank's figure differ slightly from this calculator?", "acceptedAnswer": { "@type": "Answer", "text": "Small differences usually come from processing fees, insurance premiums, a different compounding convention, or the way the lender rounds each payment. This calculator shows the pure principal-and-interest payment." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so you can use it for loans in any currency by entering amounts without a symbol." } }
   ]
 }
 </script>
 
 <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/assets/css/theme.css">
+<style>
+  .mode-tabs { display:flex; gap:0.4rem; margin-bottom:1.25rem; flex-wrap:wrap; }
+  .mode-tab { flex:1 1 auto; padding:0.55rem 0.6rem; border-radius:8px; border:1px solid var(--border); background:transparent; color:var(--gray); font-family:var(--font-b); font-size:0.8rem; cursor:pointer; }
+  .mode-tab[aria-selected="true"] { background:var(--accent); border-color:var(--accent); color:var(--white); }
+  .mode-panel[hidden] { display:none; }
+</style>
 </head>
 <body data-accent="blue">
 
@@ -62,49 +70,62 @@
 
 <div class="page-header">
   <div class="page-tag">FINANCE CALCULATOR</div>
-  <h1>EMI Calculator</h1>
-  <p class="page-intro">Calculate your exact monthly loan installment — home, car, or personal loan. Instant results with a full interest breakdown, free and with no signup.</p>
+  <h1>EMI Calculator – Loan Payment &amp; Monthly Payment</h1>
+  <p class="page-intro">Calculate your EMI, loan payment or full monthly loan payment in one place — monthly, biweekly or weekly, with a complete interest breakdown. Free, with no signup.</p>
 </div>
 
 <div class="main-layout">
 
   <div class="content-area">
 
-    <h2>What Is an EMI Calculator?</h2>
-    <p>An EMI calculator is a tool that works out your <strong>Equated Monthly Installment</strong> — the fixed amount you pay every month to repay a loan over an agreed term. It applies the same reducing-balance formula banks and lenders use, so you can check your monthly payment, total interest, and total repayment before you borrow, without waiting on a lender's quote.</p>
+    <h2>What Is an EMI, Loan Payment and Monthly Loan Payment Calculator?</h2>
+    <p>"EMI", "loan payment" and "monthly loan payment" are three names people use for the same thing: the fixed instalment you repay on an amortizing loan until it is cleared. <strong>EMI</strong> (Equated Monthly Installment) is the term used in India, Pakistan and much of Asia. <strong>Loan payment</strong> is the general term, and it often needs to cover payment schedules other than monthly. <strong>Monthly loan payment</strong> is what most borrowers in the US and UK search for, and they often want the full monthly outlay including insurance or other recurring costs.</p>
+    <p>This single calculator covers all three. Pick a mode above the form: each one asks for the inputs that fit that question and frames the result accordingly, while using the same standard formula underneath.</p>
 
-    <h2>How Does the EMI Calculator Work?</h2>
-    <p>The calculator takes your loan amount, annual interest rate, and loan term, and applies the standard amortizing-loan formula to work out a fixed monthly payment. Every EMI is split into two parts: interest on the outstanding balance, and a portion that reduces the principal. In the early months, more of each EMI goes toward interest, because the outstanding balance is highest. As the loan is paid down, more of each EMI goes toward principal instead — the total EMI itself stays the same throughout the loan.</p>
+    <h2>Which Mode Should I Use?</h2>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Mode</th><th>Use it when</th><th>You enter</th><th>You get</th></tr></thead>
+      <tbody>
+        <tr><td>EMI</td><td>Your lender quotes the loan term in months</td><td>Amount, rate, term in months</td><td>Monthly EMI, total interest, total repayment</td></tr>
+        <tr><td>Loan Payment</td><td>Payments are weekly, biweekly, quarterly or yearly, or the term is in years and months</td><td>Amount, rate, term in years and months, payment frequency</td><td>Payment per period, number of payments, total interest</td></tr>
+        <tr><td>Monthly Payment</td><td>You want the real monthly cost, not just principal and interest</td><td>Amount, rate, term in years, monthly add-ons</td><td>Total monthly payment, split between loan and add-ons</td></tr>
+      </tbody>
+    </table>
+    </div>
 
-    <h2>How to Use the EMI Calculator</h2>
+    <h2>How Does the Calculator Work?</h2>
+    <p>Every mode applies the standard reducing-balance amortization formula to find a fixed payment that clears the loan exactly. Each payment covers the interest that has built up on the outstanding balance, and the rest reduces the principal. Early payments are mostly interest; later ones are mostly principal, while the payment itself never changes. The calculator then multiplies the payment by the number of payments to get the total repayment, and subtracts the amount borrowed to get the total interest.</p>
+
+    <h2>How to Use the Calculator</h2>
     <ol>
-      <li>Enter your <strong>loan amount</strong> — the total amount you want to borrow.</li>
-      <li>Enter the <strong>annual interest rate</strong> your lender is offering.</li>
-      <li>Enter the <strong>loan term in months</strong> — for example, 5 years = 60 months.</li>
-      <li>Click <strong>Calculate EMI</strong> to see your monthly payment, total interest, and total repayment instantly.</li>
+      <li>Choose a mode: <strong>EMI</strong>, <strong>Loan Payment</strong> or <strong>Monthly Payment</strong>.</li>
+      <li>Enter the <strong>loan amount</strong> and the <strong>annual interest rate</strong> your lender is offering.</li>
+      <li>Enter the <strong>term</strong> in the form the mode asks for. In Loan Payment mode also pick how often you pay; in Monthly Payment mode add any monthly costs bundled into your payment.</li>
+      <li>Click <strong>Calculate</strong> to see your payment, total interest and total repayment instantly.</li>
     </ol>
 
-    <h2>EMI Formula</h2>
+    <h2>EMI and Loan Payment Formula</h2>
     <div class="formula-box">
       <div class="formula-title">Formula</div>
-      <code>EMI = P × r × (1 + r)ⁿ / ((1 + r)ⁿ − 1)</code>
+      <code>Payment = P × i × (1 + i)ⁿ / ((1 + i)ⁿ − 1)</code>
       <div class="formula-vars">
         <p><span>P</span> = Principal loan amount</p>
-        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
-        <p><span>n</span> = Total number of monthly installments</p>
+        <p><span>i</span> = Interest rate per payment period (annual rate ÷ payments per year ÷ 100)</p>
+        <p><span>n</span> = Total number of payments (term in years × payments per year)</p>
       </div>
     </div>
-    <p>When the interest rate is exactly 0%, this formula is not used — dividing by zero would be undefined. Instead, EMI is calculated as <strong>Principal ÷ n</strong>, since there is no interest to amortize.</p>
+    <p>For a monthly loan, i = annual rate ÷ 12 ÷ 100 and n = the term in months. When the rate is exactly 0%, the formula would divide by zero, so the payment is simply <strong>Principal ÷ n</strong>.</p>
 
-    <h2>Example Calculation</h2>
-    <p>Suppose you borrow $50,000 at 9% annual interest for 3 years (36 months):</p>
+    <h2>Example Calculations</h2>
+    <p><strong>EMI mode.</strong> Borrow $50,000 at 9% annual interest for 36 months:</p>
     <div class="example-table-wrap">
     <table class="example-table">
       <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
       <tbody>
         <tr><td>Loan Amount (P)</td><td>$50,000</td></tr>
         <tr><td>Annual Interest Rate</td><td>9%</td></tr>
-        <tr><td>Monthly Rate (r)</td><td>9 ÷ 12 ÷ 100 = 0.0075</td></tr>
+        <tr><td>Monthly Rate (i)</td><td>9 ÷ 12 ÷ 100 = 0.0075</td></tr>
         <tr><td>Loan Term (n)</td><td>36 months</td></tr>
         <tr><td class="highlight">Monthly EMI</td><td class="highlight">$1,589.99</td></tr>
         <tr><td>Total Payment</td><td>$57,239.52</td></tr>
@@ -112,9 +133,31 @@
       </tbody>
     </table>
     </div>
+    <p><strong>Loan Payment mode.</strong> Borrow $100,000 at 8.5% for 5 years and compare payment frequencies:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Frequency</th><th>Payments</th><th>Payment</th><th>Total Interest</th></tr></thead>
+      <tbody>
+        <tr><td>Monthly</td><td>60</td><td>$2,051.65</td><td>$23,099.19</td></tr>
+        <tr><td>Biweekly</td><td>130</td><td>$945.47</td><td>$22,911.64</td></tr>
+        <tr><td>Weekly</td><td>260</td><td>$472.43</td><td>$22,831.19</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Paying more often costs slightly less interest because the balance falls sooner. <strong>Monthly Payment mode.</strong> The same $100,000 loan with $150 a month of insurance and fees costs $2,051.65 + $150 = <strong>$2,201.65</strong> a month in total.</p>
 
     <h2>Use Cases</h2>
-    <p>This calculator is useful any time you're comparing loan offers or planning a repayment budget. Homebuyers use it to check a mortgage payment before making an offer. Car buyers use it to compare loan terms from a dealership against a bank pre-approval. Anyone taking a personal loan can use it to see the real monthly cost of borrowing at different interest rates or terms, rather than relying on a lender's marketing figure alone.</p>
+    <p>Homebuyers use this calculator to check a mortgage payment before making an offer. Car buyers use it to compare dealership financing against a bank pre-approval. Anyone taking a personal loan can see the real monthly cost of borrowing at different rates and terms. Borrowers paid weekly or biweekly can model a matching repayment schedule, and anyone budgeting can include insurance or fees to see the full monthly outlay.</p>
+
+    <h2>Notes and Assumptions</h2>
+    <ul>
+      <li>The interest rate is treated as a nominal annual rate and divided by the number of payments per year. Some lenders compound or quote rates differently, so your lender's figure can differ slightly.</li>
+      <li>"Biweekly" means 26 payments a year, not the accelerated schedule of 13 monthly-equivalent payments.</li>
+      <li>Fees, insurance and taxes are not part of the loan payment. In Monthly Payment mode they are shown separately from principal and interest.</li>
+      <li>This calculator suits fixed-rate loans with equal instalments. It is not designed for interest-only, balloon or variable-rate loans.</li>
+      <li>Results are estimates for planning, not a loan offer or approval.</li>
+    </ul>
+
 
     <h2>Frequently Asked Questions</h2>
 
@@ -123,40 +166,48 @@
       <div class="faq-answer"><p>EMI stands for Equated Monthly Installment. It is the fixed amount you pay to a lender every month until a loan is fully repaid. Each EMI is made up of a principal portion and an interest portion, and that split changes every month as the loan amortizes.</p></div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">How is EMI calculated?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>EMI is calculated using the standard reducing-balance amortization formula: EMI = P × r × (1+r)ⁿ / ((1+r)ⁿ − 1), where P is the loan amount, r is the monthly interest rate, and n is the number of monthly installments.</p></div>
+      <div class="faq-question">Is EMI the same as a loan payment or monthly loan payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, for a standard fixed-rate loan they are the same calculation. EMI is the common term in South Asia, loan payment is the general term, and monthly loan payment is the usual US and UK wording. This calculator handles all three in one place.</p></div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Does a 0% interest loan still have an EMI?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>Yes. When the interest rate is zero, EMI is simply the loan amount divided by the number of months, since there is no interest to amortize.</p></div>
+      <div class="faq-question">How is EMI calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>EMI is calculated using the standard reducing-balance amortization formula: EMI = P × i × (1+i)ⁿ / ((1+i)ⁿ − 1), where P is the loan amount, i is the monthly interest rate, and n is the number of monthly installments.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a 0% interest loan still have a payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. When the interest rate is zero, the payment is simply the loan amount divided by the number of payments, since there is no interest to amortize.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I calculate weekly or biweekly loan payments?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Switch to Loan Payment mode, enter your term in years and months, and pick weekly or biweekly. The calculator divides the annual rate by the number of payments per year and uses that many payments.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does paying biweekly or weekly cost less interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Because each payment is made sooner, the balance on which interest accrues falls sooner. The difference is real but modest, as the example above shows.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What should I include in the monthly add-ons?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Costs your lender bundles into the monthly bill, such as loan insurance, a monthly account fee, or, for a mortgage, property tax and home insurance. They are added to the principal-and-interest payment and are not part of the loan balance.</p></div>
     </div>
     <div class="faq-item">
       <div class="faq-question">What happens if I miss an EMI payment?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>Missing an EMI typically triggers a late fee, additional interest on the overdue amount, and a negative mark on your credit history. Repeated missed payments can lead to default.</p></div>
+      <div class="faq-answer"><p>Missing a payment typically triggers a late fee, additional interest on the overdue amount, and a negative mark on your credit history. Repeated missed payments can lead to default.</p></div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Can I reduce my EMI after taking a loan?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>Yes, usually by making a lump-sum prepayment that reduces the outstanding principal, by refinancing at a lower interest rate, or by requesting a longer repayment term from your lender.</p></div>
+      <div class="faq-question">Can I reduce my payment after taking a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Usually, yes: by making a lump-sum prepayment that reduces the principal, by refinancing at a lower interest rate, or by asking your lender for a longer term.</p></div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Is a higher down payment always better?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>A higher down payment reduces the loan principal, which lowers both your EMI and the total interest paid over the loan term, so in most cases it reduces your overall cost.</p></div>
+      <div class="faq-question">Does a longer term affect total interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. A longer term lowers the payment but increases the total interest paid, because interest accrues for more months.</p></div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Does loan tenure affect total interest paid?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>Yes. A longer tenure lowers the monthly EMI but increases the total interest paid over the life of the loan, because interest accrues for a longer period.</p></div>
+      <div class="faq-question">Why does my bank's figure differ slightly from this calculator?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Small differences usually come from processing fees, insurance premiums, a different compounding convention, or the way the lender rounds each payment. This calculator shows the pure principal-and-interest payment.</p></div>
     </div>
     <div class="faq-item">
-      <div class="faq-question">Is this EMI calculator accurate for any currency?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amount without a symbol.</p></div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">Why does my bank's EMI figure differ slightly from this calculator?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>Small differences usually come from processing fees, insurance premiums, or a slightly different rounding convention used by the lender. This calculator shows the pure principal-and-interest EMI without added fees.</p></div>
-    </div>
-    <div class="faq-item">
-      <div class="faq-question">What loan types can I use this calculator for?<span class="faq-icon">+</span></div>
-      <div class="faq-answer"><p>Any standard fixed-rate loan with equal monthly installments — home loans, car loans, personal loans, and similar term loans. It is not designed for interest-only, balloon, or variable-rate loans.</p></div>
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so you can use it for loans in any currency by entering amounts without a symbol.</p></div>
     </div>
 
     <h2>Related Calculators</h2>
@@ -177,83 +228,103 @@
         <div class="related-icon">🏦</div>
         <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
       </a>
+      <a href="/finance/loan-amortization-calculator.html" class="related-card">
+        <div class="related-icon">📅</div>
+        <div><div class="related-title">Loan Amortization</div><div class="related-cat">FINANCE</div></div>
+      </a>
     </div>
 
     <div class="author-box">
       <div class="author-avatar">CK</div>
-      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated August 2026</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
     </div>
 
   </div>
 
-  <div class="calc-box">
-    <h2>💳 EMI Calculator</h2>
-
+  <div class="calc-box" style="position:static;">
+    <h2>💳 EMI &amp; Loan Payment Calculator</h2>
+    <div class="mode-tabs" role="tablist" aria-label="Calculator mode">
+      <button type="button" class="mode-tab" role="tab" id="tab-emi" aria-selected="true" aria-controls="panel-emi" onclick="setMode('emi')">EMI</button>
+      <button type="button" class="mode-tab" role="tab" id="tab-payment" aria-selected="false" aria-controls="panel-payment" onclick="setMode('payment')">Loan Payment</button>
+      <button type="button" class="mode-tab" role="tab" id="tab-monthly" aria-selected="false" aria-controls="panel-monthly" onclick="setMode('monthly')">Monthly Payment</button>
+    </div>
     <div class="calc-field">
       <div class="field-top">
-        <span class="field-label">Loan Amount</span>
+        <span class="field-label"><label for="loanAmount">Loan Amount</label></span>
         <span class="field-val" id="loanAmtDisplay">$100,000</span>
       </div>
-      <input type="number" id="loanAmount" value="100000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calcEMI()">
-      <input type="range" id="loanSlider" min="1000" max="1000000" value="100000" step="1000" oninput="syncInput('loanSlider','loanAmount'); calcEMI()">
+      <input type="number" id="loanAmount" value="100000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calc()">
+      <input type="range" id="loanSlider" min="1000" max="1000000" value="100000" step="1000" aria-label="Loan Amount slider" oninput="syncInput('loanSlider','loanAmount'); calc()">
     </div>
-
     <div class="calc-field">
       <div class="field-top">
-        <span class="field-label">Annual Interest Rate (%)</span>
-        <span class="field-val" id="rateDisplay">8.5%</span>
+        <span class="field-label"><label for="interestRate">Annual Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">8.50%</span>
       </div>
-      <input type="number" id="interestRate" value="8.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calcEMI()">
-      <input type="range" id="rateSlider" min="0" max="30" value="8.5" step="0.1" oninput="syncInput('rateSlider','interestRate'); calcEMI()">
+      <input type="number" id="interestRate" value="8.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="8.5" step="0.1" aria-label="Annual Interest Rate (%) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
     </div>
-
+    <div class="mode-panel" id="panel-emi" role="tabpanel" aria-labelledby="tab-emi">
     <div class="calc-field">
       <div class="field-top">
-        <span class="field-label">Loan Term (Months)</span>
+        <span class="field-label"><label for="termMonths">Loan Term (Months)</label></span>
         <span class="field-val" id="termDisplay">60 months</span>
       </div>
-      <input type="number" id="loanTerm" value="60" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calcEMI()">
-      <input type="range" id="termSlider" min="1" max="360" value="60" step="1" oninput="syncInput('termSlider','loanTerm'); calcEMI()">
+      <input type="number" id="termMonths" value="60" min="1" step="1" inputmode="numeric" oninput="syncSlider('termMonths','termSlider'); calc()">
+      <input type="range" id="termSlider" min="1" max="360" value="60" step="1" aria-label="Loan Term (Months) slider" oninput="syncInput('termSlider','termMonths'); calc()">
     </div>
-
-    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
-
-    <button class="calc-btn" onclick="calcEMI()">Calculate EMI</button>
-    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
-
-    <div class="result-box" id="resultBox" style="display:none;">
-      <div class="result-main-label">Monthly EMI</div>
-      <div class="result-main-value" id="emiValue">$0.00</div>
-      <div class="result-grid">
-        <div>
-          <div class="result-item-label">Principal</div>
-          <div class="result-item-val" id="principalVal">$0</div>
-        </div>
-        <div>
-          <div class="result-item-label">Total Interest</div>
-          <div class="result-item-val negative" id="interestVal">$0</div>
-        </div>
-        <div>
-          <div class="result-item-label">Total Payment</div>
-          <div class="result-item-val" id="totalVal">$0</div>
-        </div>
-        <div>
-          <div class="result-item-label">Interest %</div>
-          <div class="result-item-val" id="interestPct">0%</div>
-        </div>
+    </div>
+    <div class="mode-panel" id="panel-payment" role="tabpanel" aria-labelledby="tab-payment" hidden>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termYears">Loan Term (Years)</label></span>
       </div>
-
+      <input type="number" id="termYears" value="5" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termExtra">Loan Term (Extra Months)</label></span>
+      </div>
+      <input type="number" id="termExtra" value="0" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="frequency">Payment Frequency</label></span></div>
+      <select id="frequency" onchange="calc()"><option value="12" selected>Monthly (12/yr)</option><option value="26">Biweekly (26/yr)</option><option value="52">Weekly (52/yr)</option><option value="4">Quarterly (4/yr)</option><option value="2">Semi-annually (2/yr)</option><option value="1">Annually (1/yr)</option></select>
+    </div>
+    </div>
+    <div class="mode-panel" id="panel-monthly" role="tabpanel" aria-labelledby="tab-monthly" hidden>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termYears2">Loan Term (Years)</label></span>
+      </div>
+      <input type="number" id="termYears2" value="5" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="addons">Monthly Add-ons (insurance, fees, taxes)</label></span>
+      </div>
+      <input type="number" id="addons" value="150" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label" id="mainLabel">Monthly EMI</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Principal</div><div class="result-item-val" id="principalVal">$0</div></div>
+        <div><div class="result-item-label">Total Interest</div><div class="result-item-val negative" id="interestVal">$0</div></div>
+        <div><div class="result-item-label" id="totalLabel">Total Payment</div><div class="result-item-val" id="totalVal">$0</div></div>
+        <div><div class="result-item-label">Interest %</div><div class="result-item-val" id="interestPct">0%</div></div>
+        <div id="x1Wrap"><div class="result-item-label" id="x1Label">—</div><div class="result-item-val" id="x1Val">—</div></div>
+        <div id="x2Wrap"><div class="result-item-label" id="x2Label">—</div><div class="result-item-val" id="x2Val">—</div></div>
+      </div>
       <div class="chart-wrap">
         <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
         <div class="chart-legend">
-          <div class="legend-item">
-            <div class="legend-dot" style="background:#3B82F6"></div>
-            Principal <strong id="legendPrincipal">$0</strong>
-          </div>
-          <div class="legend-item">
-            <div class="legend-dot" style="background:#EF4444"></div>
-            Interest <strong id="legendInterest">$0</strong>
-          </div>
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>Principal <strong id="legendPrincipal">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest <strong id="legendInterest">$0</strong></div>
         </div>
       </div>
     </div>
@@ -266,177 +337,200 @@
 <script src="/assets/js/include.js"></script>
 
 <script>
-  // ===== EMI Calculator — inline, standalone, no external calculator JS =====
-  // Formula: reducing-balance amortization, per Loan Payment Core spec
-  // (ENG-001 V1.0), Classification A-DIRECT, calculator #1 in the frozen
-  // V1.1 audit. Rate convention: nominal annual rate / 12 = monthly rate.
+  // ===== EMI / Loan Payment / Monthly Loan Payment Calculator — inline, standalone =====
+  // One amortizing formula, three modes (consolidated #1 + #9 + #17).
+  // Periodic rate i = annual rate / payments-per-year; n = term in years * payments-per-year.
 
-  const DEFAULTS = { loanAmount: 100000, interestRate: 8.5, loanTerm: 60 };
-
-  function fmt(v) {
-    return '$' + Math.round(v).toLocaleString('en-US');
-  }
-  function fmtD(v) {
-    return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  }
+  const DEFAULTS = { loanAmount: 100000, interestRate: 8.5, termMonths: 60, termYears: 5, termExtra: 0, frequency: 12, termYears2: 5, addons: 150 };
+  const MODES = ['emi', 'payment', 'monthly'];
+  const FREQ_NAMES = { 52: 'Week', 26: '2 Weeks', 12: 'Month', 4: 'Quarter', 2: '6 Months', 1: 'Year' };
+  let mode = 'emi';
 
   function syncSlider(inputId, sliderId) {
     const val = parseFloat(document.getElementById(inputId).value);
     const slider = document.getElementById(sliderId);
-    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) {
-      slider.value = val;
-    }
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
     updateDisplays();
   }
   function syncInput(sliderId, inputId) {
     document.getElementById(inputId).value = document.getElementById(sliderId).value;
     updateDisplays();
   }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
 
   function updateDisplays() {
-    const loan = parseFloat(document.getElementById('loanAmount').value);
-    const rate = parseFloat(document.getElementById('interestRate').value);
-    const term = parseFloat(document.getElementById('loanTerm').value);
+    const loan = num('loanAmount'), rate = num('interestRate'), term = num('termMonths');
     document.getElementById('loanAmtDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
     document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
     document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
   }
 
-  function showError(message) {
-    const box = document.getElementById('errorBox');
-    box.textContent = message;
-    box.style.display = 'block';
-    document.getElementById('resultBox').style.display = 'none';
+  function setMode(m, fromHash) {
+    if (MODES.indexOf(m) === -1) m = 'emi';
+    mode = m;
+    MODES.forEach((k) => {
+      document.getElementById('panel-' + k).hidden = (k !== m);
+      document.getElementById('tab-' + k).setAttribute('aria-selected', k === m ? 'true' : 'false');
+    });
+    if (!fromHash) {
+      try { history.replaceState(null, '', m === 'emi' ? location.pathname : '#' + (m === 'payment' ? 'loan-payment' : 'monthly-payment')); } catch (e) {}
+    }
+    calc();
   }
-  function clearError() {
-    document.getElementById('errorBox').style.display = 'none';
-  }
-
-  function validateInputs(P, annualRate, n) {
-    if (document.getElementById('loanAmount').value.trim() === '') {
-      return 'Please enter a loan amount.';
-    }
-    if (isNaN(P) || !isFinite(P)) {
-      return 'Loan amount must be a valid number.';
-    }
-    if (P <= 0) {
-      return 'Please enter a loan amount greater than 0.';
-    }
-    if (document.getElementById('interestRate').value.trim() === '') {
-      return 'Please enter an annual interest rate.';
-    }
-    if (isNaN(annualRate) || !isFinite(annualRate)) {
-      return 'Interest rate must be a valid number.';
-    }
-    if (annualRate < 0) {
-      return 'Interest rate cannot be negative.';
-    }
-    if (document.getElementById('loanTerm').value.trim() === '') {
-      return 'Please enter a loan term in months.';
-    }
-    if (isNaN(n) || !isFinite(n)) {
-      return 'Loan term must be a valid number.';
-    }
-    if (n <= 0 || Math.floor(n) !== n) {
-      return 'Loan term must be a whole number of months greater than 0.';
-    }
-    // Guard against combinations that would overflow (1+r)^n
-    if (annualRate > 0) {
-      const r = annualRate / 100 / 12;
-      const growth = Math.pow(1 + r, n);
-      if (!isFinite(growth) || growth <= 1) {
-        return 'This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.';
-      }
-    }
-    return null;
+  function modeFromHash() {
+    const h = (location.hash || '').toLowerCase();
+    if (h === '#loan-payment') return 'payment';
+    if (h === '#monthly-payment') return 'monthly';
+    return 'emi';
   }
 
-  function calcEMI() {
+  function isWhole(x) { return Math.floor(x) === x; }
+
+  // Returns { error } or { n, f, addons }
+  function readTerm() {
+    if (mode === 'emi') {
+      if (blank('termMonths')) return { error: 'Please enter a loan term in months.' };
+      const n = num('termMonths');
+      if (isNaN(n) || !isFinite(n)) return { error: 'Loan term must be a valid number.' };
+      if (n <= 0 || !isWhole(n)) return { error: 'Loan term must be a whole number of months greater than 0.' };
+      if (n > 1200) return { error: 'Loan term must be 1,200 months or fewer.' };
+      return { n: n, f: 12, addons: 0 };
+    }
+    if (mode === 'payment') {
+      if (blank('termYears') || blank('termExtra')) return { error: 'Please enter the loan term in years and months (use 0 where needed).' };
+      const y = num('termYears'), mo = num('termExtra'), f = num('frequency');
+      if (isNaN(y) || isNaN(mo) || !isFinite(y) || !isFinite(mo)) return { error: 'Loan term must be valid numbers.' };
+      if (y < 0 || mo < 0 || !isWhole(y) || !isWhole(mo)) return { error: 'Years and months must be whole numbers, 0 or more.' };
+      if (mo > 11) return { error: 'Extra months must be between 0 and 11.' };
+      const totalMonths = y * 12 + mo;
+      if (totalMonths <= 0) return { error: 'Please enter a loan term greater than 0.' };
+      if (totalMonths > 1200) return { error: 'Loan term must be 100 years or fewer.' };
+      const n = Math.round(totalMonths / 12 * f);
+      if (n < 1) return { error: 'That term is shorter than one payment period. Choose a more frequent payment schedule or a longer term.' };
+      return { n: n, f: f, addons: 0 };
+    }
+    if (blank('termYears2')) return { error: 'Please enter the loan term in years.' };
+    const y = num('termYears2');
+    if (isNaN(y) || !isFinite(y)) return { error: 'Loan term must be a valid number.' };
+    if (y <= 0 || !isWhole(y)) return { error: 'Loan term must be a whole number of years greater than 0.' };
+    if (y > 100) return { error: 'Loan term must be 100 years or fewer.' };
+    if (blank('addons')) return { error: 'Please enter monthly add-ons (0 if none).' };
+    const a = num('addons');
+    if (isNaN(a) || !isFinite(a)) return { error: 'Monthly add-ons must be a valid number.' };
+    if (a < 0) return { error: 'Monthly add-ons cannot be negative.' };
+    return { n: y * 12, f: 12, addons: a };
+  }
+
+  function calc() {
     updateDisplays();
-    const P = parseFloat(document.getElementById('loanAmount').value);
-    const annualRate = parseFloat(document.getElementById('interestRate').value);
-    const n = parseFloat(document.getElementById('loanTerm').value);
-
-    const errorMsg = validateInputs(P, annualRate, n);
-    if (errorMsg) {
-      showError(errorMsg);
-      return;
-    }
+    const P = num('loanAmount'), annual = num('interestRate');
+    if (blank('loanAmount')) return showError('Please enter a loan amount.');
+    if (isNaN(P) || !isFinite(P)) return showError('Loan amount must be a valid number.');
+    if (P <= 0) return showError('Please enter a loan amount greater than 0.');
+    if (blank('interestRate')) return showError('Please enter an annual interest rate.');
+    if (isNaN(annual) || !isFinite(annual)) return showError('Interest rate must be a valid number.');
+    if (annual < 0) return showError('Interest rate cannot be negative.');
+    if (annual > 100) return showError('Interest rate must be 100% or less.');
+    const t = readTerm();
+    if (t.error) return showError(t.error);
     clearError();
 
-    const r = annualRate / 100 / 12;
-    let emi;
-    if (annualRate === 0) {
-      // Zero-interest case: standard formula divides by zero, so this
-      // branch is evaluated explicitly, per ENG-001 V1.0 spec Section 8.
-      emi = P / n;
+    const i = annual / 100 / t.f;
+    if (i > 0) {
+      const growth = Math.pow(1 + i, t.n);
+      if (!isFinite(growth) || growth <= 1) return showError('This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.');
+    }
+    const payment = pmtRate(P, i, t.n);
+    if (!isFinite(payment) || isNaN(payment)) return showError('Unable to calculate with these values. Please check your inputs.');
+
+    const total = payment * t.n;
+    const interest = Math.max(total - P, 0);
+    const pct = total > 0 ? interest / total * 100 : 0;
+
+    if (mode === 'emi') {
+      document.getElementById('mainLabel').textContent = 'Monthly EMI';
+      document.getElementById('mainValue').textContent = fmtD(payment);
+      document.getElementById('totalLabel').textContent = 'Total Payment';
+      show('x1Wrap', false); show('x2Wrap', false);
+    } else if (mode === 'payment') {
+      document.getElementById('mainLabel').textContent = 'Payment Every ' + FREQ_NAMES[t.f];
+      document.getElementById('mainValue').textContent = fmtD(payment);
+      document.getElementById('totalLabel').textContent = 'Total of ' + t.n + ' Payments';
+      show('x1Wrap', true); show('x2Wrap', true);
+      document.getElementById('x1Label').textContent = 'Number of Payments';
+      document.getElementById('x1Val').textContent = String(t.n);
+      document.getElementById('x2Label').textContent = 'Payments per Year';
+      document.getElementById('x2Val').textContent = String(t.f);
     } else {
-      emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+      document.getElementById('mainLabel').textContent = 'Total Monthly Payment';
+      document.getElementById('mainValue').textContent = fmtD(payment + t.addons);
+      document.getElementById('totalLabel').textContent = 'Total of ' + t.n + ' P&I Payments';
+      show('x1Wrap', true); show('x2Wrap', true);
+      document.getElementById('x1Label').textContent = 'Principal & Interest';
+      document.getElementById('x1Val').textContent = fmtD(payment);
+      document.getElementById('x2Label').textContent = 'Monthly Add-ons';
+      document.getElementById('x2Val').textContent = fmtD(t.addons);
     }
-
-    if (!isFinite(emi) || isNaN(emi)) {
-      showError('Unable to calculate EMI with these values. Please check your inputs.');
-      return;
-    }
-
-    const total = emi * n;
-    const interest = total - P;
-    const pct = total > 0 ? (interest / total * 100) : 0;
-
-    document.getElementById('emiValue').textContent = fmtD(emi);
     document.getElementById('principalVal').textContent = fmt(P);
-    document.getElementById('interestVal').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('interestVal').textContent = fmt(interest);
     document.getElementById('totalVal').textContent = fmt(total);
     document.getElementById('interestPct').textContent = pct.toFixed(1) + '%';
     document.getElementById('legendPrincipal').textContent = fmt(P);
-    document.getElementById('legendInterest').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('legendInterest').textContent = fmt(interest);
     document.getElementById('resultBox').style.display = 'block';
-
-    drawDonut(P, Math.max(interest, 0));
+    drawDonut('donut', [{ v: P, color: '#3B82F6' }, { v: interest, color: '#EF4444' }]);
   }
-
-  function drawDonut(principal, interest) {
-    const canvas = document.getElementById('donut');
-    const ctx = canvas.getContext('2d');
-    const total = principal + interest;
-    const cx = 45, cy = 45, r = 38, lineW = 10;
-
-    ctx.clearRect(0, 0, 90, 90);
-    if (total <= 0) return;
-
-    const principalAngle = (principal / total) * 2 * Math.PI;
-
-    ctx.beginPath();
-    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + principalAngle);
-    ctx.strokeStyle = '#3B82F6';
-    ctx.lineWidth = lineW;
-    ctx.stroke();
-
-    ctx.beginPath();
-    ctx.arc(cx, cy, r, -Math.PI / 2 + principalAngle, -Math.PI / 2 + 2 * Math.PI);
-    ctx.strokeStyle = '#EF4444';
-    ctx.lineWidth = lineW;
-    ctx.stroke();
-  }
+  function show(id, on) { document.getElementById(id).style.display = on ? '' : 'none'; }
 
   function resetCalc() {
-    document.getElementById('loanAmount').value = DEFAULTS.loanAmount;
-    document.getElementById('interestRate').value = DEFAULTS.interestRate;
-    document.getElementById('loanTerm').value = DEFAULTS.loanTerm;
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
     document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
     document.getElementById('rateSlider').value = DEFAULTS.interestRate;
-    document.getElementById('termSlider').value = DEFAULTS.loanTerm;
+    document.getElementById('termSlider').value = DEFAULTS.termMonths;
     clearError();
-    calcEMI();
+    calc();
   }
 
-  // FAQ accordion
+  window.addEventListener('hashchange', () => setMode(modeFromHash(), true));
+  document.addEventListener('DOMContentLoaded', () => { mode = modeFromHash(); setMode(mode, true); });
+
+
   document.addEventListener('click', (e) => {
     const q = e.target.closest('.faq-question');
     if (q) q.parentElement.classList.toggle('open');
   });
-
-  window.addEventListener('load', calcEMI);
+  window.addEventListener('load', calc);
 </script>
 
 </body>

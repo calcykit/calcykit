@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Eligibility Calculator – How Much Loan Can I Get? | CalcyKit</title>
+<meta name="description" content="Free loan eligibility calculator. Enter income, expenses and existing EMIs to estimate how much you can borrow, with a clear recommendation — no signup required.">
+<meta name="keywords" content="loan eligibility calculator, how much loan can I get, loan eligibility by salary, borrowing capacity calculator, loan affordability by income">
+<link rel="canonical" href="https://calcykit.com/finance/loan-eligibility-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Eligibility Calculator – CalcyKit">
+<meta property="og:description" content="Estimate how much loan you may qualify for. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-eligibility-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Eligibility Calculator",
+  "url": "https://calcykit.com/finance/loan-eligibility-calculator.html",
+  "description": "Free loan eligibility calculator. Enter income, expenses and existing EMIs to estimate how much you can borrow, with a clear recommendation — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is loan eligibility?", "acceptedAnswer": { "@type": "Answer", "text": "Loan eligibility is the amount a lender is willing to lend you, based mainly on your income, existing debts, credit history and the loan terms. This calculator estimates it from income, expenses and existing payments." } },
+    { "@type": "Question", "name": "How is loan eligibility calculated?", "acceptedAnswer": { "@type": "Answer", "text": "The calculator finds how much you can afford to repay each month, using a debt burden limit and a budget check, and converts that monthly amount into a total loan using your interest rate and tenure." } },
+    { "@type": "Question", "name": "What debt burden ratio do lenders use?", "acceptedAnswer": { "@type": "Answer", "text": "It varies by lender and country; many use a limit somewhere around 35% to 50% of income, but the number differs. Set the limit in the calculator to match what your lender tells you." } },
+    { "@type": "Question", "name": "Should I enter gross or take-home income?", "acceptedAnswer": { "@type": "Answer", "text": "Use whatever your lender counts. Many look at gross income; some use net. Using take-home is the more cautious choice for your own budget." } },
+    { "@type": "Question", "name": "Why does the calculator use a safety buffer?", "acceptedAnswer": { "@type": "Answer", "text": "Expenses rise and income can dip. A buffer keeps part of your income free so that a new instalment does not leave you with nothing spare." } },
+    { "@type": "Question", "name": "What if my income is irregular?", "acceptedAnswer": { "@type": "Answer", "text": "Enter a conservative monthly average, such as your lower months or the average of the last 12 months, and keep the safety buffer high." } },
+    { "@type": "Question", "name": "Will I definitely get the loan if the result says I am eligible?", "acceptedAnswer": { "@type": "Answer", "text": "No. Approval depends on the lender's checks, including credit history, employment and documents. This is a planning estimate only." } },
+    { "@type": "Question", "name": "How can I increase my eligibility?", "acceptedAnswer": { "@type": "Answer", "text": "Pay down existing debts, extend the tenure (which lowers the EMI but raises total interest), add a co-applicant with income, improve your credit record, or choose a smaller loan." } },
+    { "@type": "Question", "name": "What does the tenure needed result mean?", "acceptedAnswer": { "@type": "Answer", "text": "It is the number of months it would take to repay the amount you want at your monthly capacity. If it exceeds what lenders offer, borrow less or raise your capacity." } },
+    { "@type": "Question", "name": "Do I need to check with local lenders?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lenders set their own rules and rates, so confirm eligibility, documents and fees with your bank or a regulated lender in your area." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Eligibility Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Eligibility Calculator</h1>
+  <p class="page-intro">Enter your income, expenses and existing payments to estimate how much you could borrow, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Eligibility Calculator?</h2>
+    <p>A loan eligibility calculator estimates <strong>how much you could borrow</strong> based on your income, your regular expenses and the loan payments you already have. Lenders look at the same things: how much of your income is left after existing commitments, and whether a new instalment fits. This tool gives you that estimate before you apply, plus a plain-language recommendation.</p>
+
+    <h2>How Does the Loan Eligibility Calculator Work?</h2>
+    <p>It works out your <strong>monthly repayment capacity</strong> in two ways and uses the smaller (more cautious) figure:</p>
+    <ol>
+      <li><strong>Debt burden limit:</strong> a maximum share of your income that may go to loan payments (your total EMIs, existing and new). You can set this percentage. The default of 40% is a common rule of thumb, not a legal rule.</li>
+      <li><strong>Budget method:</strong> your income minus your living expenses, existing EMIs and a safety buffer you choose.</li>
+    </ol>
+    <p>That capacity, together with the interest rate and tenure, is converted into the <strong>maximum loan amount</strong> using the standard loan formula in reverse. If you also enter the amount you want to borrow, the calculator shows its EMI, how your debt burden would look, and the tenure you would need.</p>
+
+    <h2>How to Use the Loan Eligibility Calculator</h2>
+    <ol>
+      <li>Enter your <strong>total monthly income</strong> (take-home or gross, whichever your lender uses; be consistent).</li>
+      <li>Enter your <strong>monthly living expenses</strong>: rent, food, bills, transport, school fees.</li>
+      <li>Enter your <strong>existing monthly loan payments</strong> (EMIs, credit card minimums). Use 0 if none.</li>
+      <li>Set the <strong>interest rate</strong> and <strong>loan tenure</strong> you expect.</li>
+      <li>Adjust the <strong>safety buffer</strong> and <strong>maximum debt burden</strong> if you want, then enter the <strong>loan amount you would like</strong>.</li>
+      <li>Click <strong>Check Eligibility</strong>.</li>
+    </ol>
+
+    <h2>Loan Eligibility Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Max Loan = Capacity × (1 − (1 + i)<sup>−n</sup>) ÷ i</code>
+      <div class="formula-vars">
+        <p><span>Capacity</span> = smaller of (Income × Debt Burden % − Existing EMIs) and (Income − Expenses − Existing EMIs − Income × Buffer %)</p>
+        <p><span>i</span> = Monthly interest rate (annual rate ÷ 12)</p>
+        <p><span>n</span> = Number of monthly payments</p>
+        <p><span>Debt Burden After Loan</span> = (Existing EMIs + New EMI) ÷ Income</p>
+      </div>
+    </div>
+    <p>At a 0% rate the maximum loan is simply Capacity × n.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Income 6,000 a month, expenses 2,200, existing EMIs 500, safety buffer 10%, debt burden limit 40%, rate 12%, tenure 60 months, desired loan 80,000:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Capacity by debt burden limit (6,000 × 40% − 500)</td><td>1,900.00</td></tr>
+        <tr><td>Capacity by budget (6,000 − 2,200 − 500 − 600)</td><td>2,700.00</td></tr>
+        <tr><td>Monthly capacity used (smaller)</td><td>1,900.00</td></tr>
+        <tr><td class="highlight">Maximum loan amount</td><td class="highlight">85,414.57</td></tr>
+        <tr><td>EMI for a loan of 80,000</td><td>1,779.56</td></tr>
+        <tr><td>Debt burden after this loan</td><td>37.99%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>An 80,000 loan fits. A 120,000 loan would need an EMI of 2,669.33 and push the debt burden to 52.82%, so it would not fit within 60 months. It would take about 101 months at this capacity.</p>
+
+    <h2>Notes: Check With Local Lenders</h2>
+    <ul>
+      <li><strong>This is an estimate, not an approval.</strong> Every lender and every country has its own rules on income proof, maximum debt burden, minimum income, age, credit history and employment type.</li>
+      <li><strong>Please check with local lenders</strong> (banks, credit unions, regulated finance companies) for their actual criteria, rates and fees before you apply. The debt burden limit here is an editable assumption, not a rule from your lender or regulator.</li>
+      <li>Credit score, employment history, co-applicants, collateral and down payment all affect real decisions and are not modeled here.</li>
+      <li>Do not borrow up to the maximum if your budget is tight. A lower amount or longer tenure leaves more room for surprises.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is loan eligibility?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Loan eligibility is the amount a lender is willing to lend you, based mainly on your income, existing debts, credit history and the loan terms. This calculator estimates it from income, expenses and existing payments.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is loan eligibility calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The calculator finds how much you can afford to repay each month, using a debt burden limit and a budget check, and converts that monthly amount into a total loan using your interest rate and tenure.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What debt burden ratio do lenders use?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It varies by lender and country; many use a limit somewhere around 35% to 50% of income, but the number differs. Set the limit in the calculator to match what your lender tells you.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I enter gross or take-home income?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Use whatever your lender counts. Many look at gross income; some use net. Using take-home is the more cautious choice for your own budget.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does the calculator use a safety buffer?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Expenses rise and income can dip. A buffer keeps part of your income free so that a new instalment does not leave you with nothing spare.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if my income is irregular?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Enter a conservative monthly average, such as your lower months or the average of the last 12 months, and keep the safety buffer high.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Will I definitely get the loan if the result says I am eligible?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. Approval depends on the lender's checks, including credit history, employment and documents. This is a planning estimate only.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How can I increase my eligibility?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Pay down existing debts, extend the tenure (which lowers the EMI but raises total interest), add a co-applicant with income, improve your credit record, or choose a smaller loan.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What does the tenure needed result mean?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It is the number of months it would take to repay the amount you want at your monthly capacity. If it exceeds what lenders offer, borrow less or raise your capacity.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Do I need to check with local lenders?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Lenders set their own rules and rates, so confirm eligibility, documents and fees with your bank or a regulated lender in your area.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-affordability-calculator.html" class="related-card">
+        <div class="related-icon">💰</div>
+        <div><div class="related-title">Loan Affordability</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/debt-to-income-calculator.html" class="related-card">
+        <div class="related-icon">📉</div>
+        <div><div class="related-title">Debt-to-Income Ratio</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-to-income-calculator.html" class="related-card">
+        <div class="related-icon">📈</div>
+        <div><div class="related-title">Loan-to-Income</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>✅ Loan Eligibility Calculator</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="income">Total Monthly Income</label></span>
+        <span class="field-val" id="incomeDisplay">$6,000</span>
+      </div>
+      <input type="number" id="income" value="6000" min="0" step="any" inputmode="decimal" oninput="syncSlider('income','incomeSlider'); calc()">
+      <input type="range" id="incomeSlider" min="500" max="50000" value="6000" step="100" aria-label="Total Monthly Income slider" oninput="syncInput('incomeSlider','income'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="expenses">Monthly Living Expenses</label></span>
+      </div>
+      <input type="number" id="expenses" value="2200" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="existing">Existing Monthly Loan Payments (EMIs)</label></span>
+      </div>
+      <input type="number" id="existing" value="500" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Interest Rate (% per year)</label></span>
+        <span class="field-val" id="rateDisplay">12.00%</span>
+      </div>
+      <input type="number" id="interestRate" value="12" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="40" value="12" step="0.1" aria-label="Interest Rate (% per year) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termMonths">Loan Tenure (Months)</label></span>
+      </div>
+      <input type="number" id="termMonths" value="60" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="buffer">Safety Buffer (% of income)</label></span>
+      </div>
+      <input type="number" id="buffer" value="10" min="0" step="0.5" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="dbr">Max Debt Burden (% of income)</label></span>
+      </div>
+      <input type="number" id="dbr" value="40" min="1" step="0.5" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="wanted">Loan Amount You Want</label></span>
+      </div>
+      <input type="number" id="wanted" value="80000" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Check Eligibility</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Estimated Maximum Loan</div>
+      <div class="result-main-value" id="mainValue">$0</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Monthly Capacity</div><div class="result-item-val" id="capVal">$0</div></div>
+        <div><div class="result-item-label">EMI for Wanted Loan</div><div class="result-item-val" id="emiVal">$0</div></div>
+        <div><div class="result-item-label">Debt Burden Now</div><div class="result-item-val" id="dbrNow">0%</div></div>
+        <div><div class="result-item-label">Debt Burden After Loan</div><div class="result-item-val" id="dbrAfter">0%</div></div>
+        <div><div class="result-item-label">Tenure Needed</div><div class="result-item-val" id="tenureVal">—</div></div>
+        <div><div class="result-item-label">Verdict</div><div class="result-item-val" id="verdictVal">—</div></div>
+      </div>
+      <p id="advice" style="margin-top:1rem; font-size:0.88rem; line-height:1.5;"></p>
+      <p style="margin-top:0.6rem; font-size:0.8rem; opacity:0.8;">Estimate only. Check with local lenders for their actual criteria.</p>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Eligibility Calculator — inline, standalone =====
+  // capacity = max(0, min(income*DBR - existing, income - expenses - existing - income*buffer))
+  // maxLoan = capacity * (1-(1+i)^-n)/i   (capacity*n at 0%)
+  // tenure needed = ceil(-ln(1 - P*i/capacity) / ln(1+i))
+
+  const DEFAULTS = { income: 6000, expenses: 2200, existing: 500, interestRate: 12, termMonths: 60, buffer: 10, dbr: 40, wanted: 80000 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const inc = num('income'), rate = num('interestRate');
+    document.getElementById('incomeDisplay').textContent = isFinite(inc) ? fmt(inc) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+  }
+  function calc() {
+    updateDisplays();
+    const ids = ['income', 'expenses', 'existing', 'interestRate', 'termMonths', 'buffer', 'dbr', 'wanted'];
+    for (const id of ids) {
+      if (blank(id)) return showError('Please fill in every field (use 0 where it does not apply).');
+      if (isNaN(num(id)) || !isFinite(num(id))) return showError('All fields must be valid numbers.');
+    }
+    const inc = num('income'), exp = num('expenses'), ex = num('existing'), rate = num('interestRate');
+    const n = num('termMonths'), buf = num('buffer'), dbr = num('dbr'), want = num('wanted');
+    if (inc <= 0) return showError('Please enter a monthly income greater than 0.');
+    if (exp < 0 || ex < 0 || want < 0) return showError('Expenses, existing payments and the wanted amount cannot be negative.');
+    if (rate < 0 || rate > 100) return showError('Interest rate must be between 0% and 100%.');
+    if (Math.floor(n) !== n || n < 1 || n > 1200) return showError('Tenure must be a whole number of months from 1 to 1200.');
+    if (buf < 0 || buf > 100) return showError('Safety buffer must be between 0% and 100%.');
+    if (dbr <= 0 || dbr > 100) return showError('Maximum debt burden must be above 0% and at most 100%.');
+    const i = rate / 1200;
+    if (i > 0 && !isFinite(Math.pow(1 + i, n))) return showError('This combination of rate and tenure is too extreme to calculate.');
+    clearError();
+
+    const capDbr = inc * dbr / 100 - ex;
+    const capBud = inc - exp - ex - inc * buf / 100;
+    const cap = Math.max(0, Math.min(capDbr, capBud));
+    const maxLoan = i === 0 ? cap * n : cap * (1 - Math.pow(1 + i, -n)) / i;
+    const emi = pmtRate(want, i, n);
+    const dbrNow = ex / inc * 100;
+    const dbrAfter = (ex + emi) / inc * 100;
+    let tenure = '—';
+    if (want > 0 && cap > 0) {
+      if (i === 0) tenure = Math.ceil(want / cap - 1e-9) + ' months';
+      else if (want * i >= cap) tenure = 'Not repayable';
+      else tenure = Math.ceil(-Math.log(1 - want * i / cap) / Math.log(1 + i) - 1e-9) + ' months';
+    } else if (want > 0) tenure = 'Not repayable';
+    const fits = want <= maxLoan + 0.005;
+    document.getElementById('mainValue').textContent = fmt(maxLoan);
+    document.getElementById('capVal').textContent = fmtD(cap);
+    document.getElementById('emiVal').textContent = fmtD(emi);
+    document.getElementById('dbrNow').textContent = dbrNow.toFixed(2) + '%';
+    document.getElementById('dbrAfter').textContent = dbrAfter.toFixed(2) + '%';
+    document.getElementById('tenureVal').textContent = tenure;
+    document.getElementById('verdictVal').textContent = want === 0 ? '—' : (fits ? 'Likely fits' : 'Too high');
+    let msg;
+    if (cap <= 0) msg = 'Your income does not leave room for a new loan payment under these settings. Reduce expenses or existing debt, or lower the buffer, before applying.';
+    else if (want === 0) msg = 'Enter the amount you want to borrow to compare it with your estimated maximum.';
+    else if (fits) msg = 'The loan you want fits inside your estimated capacity. Borrowing less than the maximum leaves more breathing room.';
+    else msg = 'The loan you want is above your estimated maximum. Consider borrowing about ' + fmt(maxLoan) + ' or less, a longer tenure (' + tenure + ' at this capacity), a co-applicant, or paying down existing debt first.';
+    document.getElementById('advice').textContent = msg;
+    document.getElementById('resultBox').style.display = 'block';
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('incomeSlider').value = DEFAULTS.income;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

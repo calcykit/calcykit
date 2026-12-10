@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mortgage Calculator – Calculate Your Monthly Mortgage Payment | CalcyKit</title>
+<meta name="description" content="Free mortgage calculator. Calculate your exact monthly mortgage payment, total interest, and total cost over the life of your home loan — no signup required.">
+<meta name="keywords" content="mortgage calculator, home loan calculator, monthly mortgage payment, mortgage payment calculator">
+<link rel="canonical" href="https://calcykit.com/finance/mortgage-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Mortgage Calculator – CalcyKit">
+<meta property="og:description" content="Calculate your monthly mortgage payment instantly. Free, accurate, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/mortgage-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Mortgage Calculator",
+  "url": "https://calcykit.com/finance/mortgage-calculator.html",
+  "description": "Free mortgage calculator. Calculate your exact monthly mortgage payment, total interest, and total cost over the life of your home loan — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What does this mortgage calculator include?", "acceptedAnswer": { "@type": "Answer", "text": "This calculator computes the principal-and-interest (P&I) portion of your monthly mortgage payment. It does not include property taxes, homeowners insurance, mortgage insurance, or HOA fees, which can add significantly to your total monthly housing cost." } },
+    { "@type": "Question", "name": "How is a mortgage payment calculated?", "acceptedAnswer": { "@type": "Answer", "text": "It uses the standard reducing-balance amortization formula: EMI = P × r × (1+r)ⁿ / ((1+r)ⁿ − 1), where P is the loan amount, r is the monthly interest rate, and n is the number of monthly payments." } },
+    { "@type": "Question", "name": "Should I choose a 15-year or 30-year mortgage?", "acceptedAnswer": { "@type": "Answer", "text": "A 15-year mortgage has a higher monthly payment but far less total interest over the life of the loan. A 30-year mortgage lowers the monthly payment, improving affordability, but costs more in total interest." } },
+    { "@type": "Question", "name": "How does my down payment affect my mortgage payment?", "acceptedAnswer": { "@type": "Answer", "text": "A larger down payment reduces the principal you need to borrow, which lowers both your monthly payment and the total interest paid over the loan term." } },
+    { "@type": "Question", "name": "Does this calculator account for private mortgage insurance (PMI)?", "acceptedAnswer": { "@type": "Answer", "text": "No. PMI is typically required when your down payment is below 20% of the home's value and is charged separately from the principal-and-interest payment calculated here." } },
+    { "@type": "Question", "name": "Why is my lender's payment estimate higher than this calculator's result?", "acceptedAnswer": { "@type": "Answer", "text": "Lenders usually quote a total monthly payment that includes property taxes, homeowners insurance, and sometimes PMI or HOA dues, in addition to principal and interest — this calculator covers P&I only." } },
+    { "@type": "Question", "name": "Does a lower interest rate make a big difference on a mortgage?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Because mortgage terms are long and principal amounts are large, even a small rate difference can change the monthly payment and total interest by tens of thousands of dollars over the loan." } },
+    { "@type": "Question", "name": "Can I use this calculator for a refinance?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Enter the new loan balance, the refinance interest rate, and the new loan term to see what your new monthly principal-and-interest payment would be." } },
+    { "@type": "Question", "name": "What happens if I make extra principal payments?", "acceptedAnswer": { "@type": "Answer", "text": "Extra payments applied to principal reduce the outstanding balance faster, which shortens the payoff time and reduces total interest paid, though this calculator shows the standard scheduled payment without extra payments factored in." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for home loans in any currency by entering the amount without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Mortgage Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Mortgage Calculator</h1>
+  <p class="page-intro">Calculate your exact monthly mortgage payment — see the full principal-and-interest breakdown before you commit to a home loan, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Mortgage Calculator?</h2>
+    <p>A mortgage calculator is a tool that works out your fixed monthly principal-and-interest payment on a home loan. It uses the same reducing-balance formula lenders use to amortize a mortgage, so you can estimate affordability, compare loan terms, or check a lender's quote before you commit.</p>
+
+    <h2>How Does the Mortgage Calculator Work?</h2>
+    <p>The calculator takes your mortgage loan amount, annual interest rate, and loan term, and applies the standard amortizing-loan formula to work out a fixed monthly payment. Each payment is split between interest on the outstanding balance and principal that pays down the loan. In the early years of a mortgage, most of each payment goes toward interest; in later years, more goes toward principal, while the total monthly payment stays the same throughout the term. (This calculator covers principal and interest only — it does not include property taxes, homeowners insurance, or HOA fees.)</p>
+
+    <h2>How to Use the Mortgage Calculator</h2>
+    <ol>
+      <li>Enter your <strong>mortgage loan amount</strong> — the amount you are borrowing after your down payment.</li>
+      <li>Enter the <strong>annual interest rate</strong> your lender is offering.</li>
+      <li>Enter the <strong>loan term in months</strong> — for example, 5 years = 60 months.</li>
+      <li>Click <strong>Calculate Payment</strong> to see your monthly payment, total interest, and total repayment instantly.</li>
+    </ol>
+
+    <h2>Mortgage Calculator Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>EMI = P × r × (1 + r)ⁿ / ((1 + r)ⁿ − 1)</code>
+      <div class="formula-vars">
+        <p><span>P</span> = Principal mortgage amount</p>
+        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
+        <p><span>n</span> = Total number of monthly installments (30-year term = 360 months)</p>
+      </div>
+    </div>
+    <p>When the interest rate is exactly 0%, this formula is not used — dividing by zero would be undefined. Instead, the payment is calculated as <strong>Principal ÷ n</strong>, since there is no interest to amortize.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose you take a $300,000 mortgage at 6.5% annual interest over 30 years (360 months):</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Mortgage Amount (P)</td><td>$300,000</td></tr>
+        <tr><td>Annual Interest Rate</td><td>6.5%</td></tr>
+        <tr><td>Monthly Rate (r)</td><td>6.5 ÷ 12 ÷ 100 = 0.005417</td></tr>
+        <tr><td>Loan Term (n)</td><td>360 months</td></tr>
+        <tr><td class="highlight">Monthly Payment</td><td class="highlight">$1,896.20</td></tr>
+        <tr><td>Total Payment</td><td>$682,633.47</td></tr>
+        <tr><td>Total Interest Paid</td><td>$382,633.47</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Use Cases</h2>
+    <p>This calculator is useful any time you're house-hunting or comparing mortgage offers. Homebuyers use it to check what monthly payment a given purchase price and down payment would require, to compare a 15-year term against a 30-year term, or to see how a rate change from a lender affects affordability before locking in a rate.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What does this mortgage calculator include?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>This calculator computes the principal-and-interest (P&I) portion of your monthly mortgage payment. It does not include property taxes, homeowners insurance, mortgage insurance, or HOA fees, which can add significantly to your total monthly housing cost.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is a mortgage payment calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It uses the standard reducing-balance amortization formula: EMI = P × r × (1+r)ⁿ / ((1+r)ⁿ − 1), where P is the loan amount, r is the monthly interest rate, and n is the number of monthly payments.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I choose a 15-year or 30-year mortgage?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A 15-year mortgage has a higher monthly payment but far less total interest over the life of the loan. A 30-year mortgage lowers the monthly payment, improving affordability, but costs more in total interest.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How does my down payment affect my mortgage payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A larger down payment reduces the principal you need to borrow, which lowers both your monthly payment and the total interest paid over the loan term.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does this calculator account for private mortgage insurance (PMI)?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. PMI is typically required when your down payment is below 20% of the home's value and is charged separately from the principal-and-interest payment calculated here.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why is my lender's payment estimate higher than this calculator's result?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Lenders usually quote a total monthly payment that includes property taxes, homeowners insurance, and sometimes PMI or HOA dues, in addition to principal and interest — this calculator covers P&I only.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a lower interest rate make a big difference on a mortgage?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Because mortgage terms are long and principal amounts are large, even a small rate difference can change the monthly payment and total interest by tens of thousands of dollars over the loan.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use this calculator for a refinance?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Enter the new loan balance, the refinance interest rate, and the new loan term to see what your new monthly principal-and-interest payment would be.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What happens if I make extra principal payments?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Extra payments applied to principal reduce the outstanding balance faster, which shortens the payoff time and reduces total interest paid, though this calculator shows the standard scheduled payment without extra payments factored in.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for home loans in any currency by entering the amount without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/home-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🏠</div>
+        <div><div class="related-title">Home Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/car-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🚗</div>
+        <div><div class="related-title">Car Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/personal-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">💵</div>
+        <div><div class="related-title">Personal Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box">
+    <h2>🏦 Mortgage Calculator</h2>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Mortgage Amount</span>
+        <span class="field-val" id="loanAmtDisplay">$300,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="300000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calcEMI()">
+      <input type="range" id="loanSlider" min="10000" max="2000000" value="300000" step="5000" oninput="syncInput('loanSlider','loanAmount'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Annual Interest Rate (%)</span>
+        <span class="field-val" id="rateDisplay">6.75%</span>
+      </div>
+      <input type="number" id="interestRate" value="6.75" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calcEMI()">
+      <input type="range" id="rateSlider" min="0" max="15" value="6.75" step="0.1" oninput="syncInput('rateSlider','interestRate'); calcEMI()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Term (Months)</span>
+        <span class="field-val" id="termDisplay">360 months</span>
+      </div>
+      <input type="number" id="loanTerm" value="360" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calcEMI()">
+      <input type="range" id="termSlider" min="1" max="480" value="360" step="1" oninput="syncInput('termSlider','loanTerm'); calcEMI()">
+    </div>
+
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+
+    <button class="calc-btn" onclick="calcEMI()">Calculate Payment</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Monthly Payment (P&I)</div>
+      <div class="result-main-value" id="emiValue">$0.00</div>
+      <div class="result-grid">
+        <div>
+          <div class="result-item-label">Principal</div>
+          <div class="result-item-val" id="principalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Interest</div>
+          <div class="result-item-val negative" id="interestVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Total Payment</div>
+          <div class="result-item-val" id="totalVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Interest %</div>
+          <div class="result-item-val" id="interestPct">0%</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#3B82F6"></div>
+            Principal <strong id="legendPrincipal">$0</strong>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#EF4444"></div>
+            Interest <strong id="legendInterest">$0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Mortgage Calculator — inline, standalone, no external calculator JS =====
+  // Formula: reducing-balance amortization, per Loan Payment Core spec
+  // (ENG-001 V1.0). Rate convention: nominal annual rate / 12 = monthly rate.
+
+  const DEFAULTS = { loanAmount: 300000, interestRate: 6.75, loanTerm: 360 };
+
+  function fmt(v) {
+    return '$' + Math.round(v).toLocaleString('en-US');
+  }
+  function fmtD(v) {
+    return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) {
+      slider.value = val;
+    }
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+
+  function updateDisplays() {
+    const loan = parseFloat(document.getElementById('loanAmount').value);
+    const rate = parseFloat(document.getElementById('interestRate').value);
+    const term = parseFloat(document.getElementById('loanTerm').value);
+    document.getElementById('loanAmtDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
+  }
+
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message;
+    box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() {
+    document.getElementById('errorBox').style.display = 'none';
+  }
+
+  function validateInputs(P, annualRate, n) {
+    if (document.getElementById('loanAmount').value.trim() === '') {
+      return 'Please enter a mortgage loan amount.';
+    }
+    if (isNaN(P) || !isFinite(P)) {
+      return 'Mortgage Amount must be a valid number.';
+    }
+    if (P <= 0) {
+      return 'Please enter a mortgage loan amount greater than 0.';
+    }
+    if (document.getElementById('interestRate').value.trim() === '') {
+      return 'Please enter an annual interest rate.';
+    }
+    if (isNaN(annualRate) || !isFinite(annualRate)) {
+      return 'Interest rate must be a valid number.';
+    }
+    if (annualRate < 0) {
+      return 'Interest rate cannot be negative.';
+    }
+    if (document.getElementById('loanTerm').value.trim() === '') {
+      return 'Please enter a loan term in months.';
+    }
+    if (isNaN(n) || !isFinite(n)) {
+      return 'Loan term must be a valid number.';
+    }
+    if (n <= 0 || Math.floor(n) !== n) {
+      return 'Loan term must be a whole number of months greater than 0.';
+    }
+    if (annualRate > 0) {
+      const r = annualRate / 100 / 12;
+      const growth = Math.pow(1 + r, n);
+      if (!isFinite(growth) || growth <= 1) {
+        return 'This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.';
+      }
+    }
+    return null;
+  }
+
+  function calcEMI() {
+    updateDisplays();
+    const P = parseFloat(document.getElementById('loanAmount').value);
+    const annualRate = parseFloat(document.getElementById('interestRate').value);
+    const n = parseFloat(document.getElementById('loanTerm').value);
+
+    const errorMsg = validateInputs(P, annualRate, n);
+    if (errorMsg) {
+      showError(errorMsg);
+      return;
+    }
+    clearError();
+
+    const r = annualRate / 100 / 12;
+    let emi;
+    if (annualRate === 0) {
+      emi = P / n;
+    } else {
+      emi = (P * r * Math.pow(1 + r, n)) / (Math.pow(1 + r, n) - 1);
+    }
+
+    if (!isFinite(emi) || isNaN(emi)) {
+      showError('Unable to calculate with these values. Please check your inputs.');
+      return;
+    }
+
+    const total = emi * n;
+    const interest = total - P;
+    const pct = total > 0 ? (interest / total * 100) : 0;
+
+    document.getElementById('emiValue').textContent = fmtD(emi);
+    document.getElementById('principalVal').textContent = fmt(P);
+    document.getElementById('interestVal').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('totalVal').textContent = fmt(total);
+    document.getElementById('interestPct').textContent = pct.toFixed(1) + '%';
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(Math.max(interest, 0));
+    document.getElementById('resultBox').style.display = 'block';
+
+    drawDonut(P, Math.max(interest, 0));
+  }
+
+  function drawDonut(principal, interest) {
+    const canvas = document.getElementById('donut');
+    const ctx = canvas.getContext('2d');
+    const total = principal + interest;
+    const cx = 45, cy = 45, r = 38, lineW = 10;
+
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+
+    const principalAngle = (principal / total) * 2 * Math.PI;
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + principalAngle);
+    ctx.strokeStyle = '#3B82F6';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2 + principalAngle, -Math.PI / 2 + 2 * Math.PI);
+    ctx.strokeStyle = '#EF4444';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+  }
+
+  function resetCalc() {
+    document.getElementById('loanAmount').value = DEFAULTS.loanAmount;
+    document.getElementById('interestRate').value = DEFAULTS.interestRate;
+    document.getElementById('loanTerm').value = DEFAULTS.loanTerm;
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('termSlider').value = DEFAULTS.loanTerm;
+    clearError();
+    calcEMI();
+  }
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+
+  window.addEventListener('load', calcEMI);
+</script>
+
+</body>
+</html>

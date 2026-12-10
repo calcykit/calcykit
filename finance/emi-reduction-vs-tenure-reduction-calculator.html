@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EMI Reduction vs Tenure Reduction Calculator – Which Saves More? | CalcyKit</title>
+<meta name="description" content="Free EMI reduction vs tenure reduction calculator. Compare lowering your EMI with shortening your loan tenure after a part prepayment, and see the interest saved — no signup required.">
+<meta name="keywords" content="EMI reduction vs tenure reduction, reduce EMI or reduce tenure, part prepayment calculator, loan prepayment EMI or tenure, home loan prepayment option">
+<link rel="canonical" href="https://calcykit.com/finance/emi-reduction-vs-tenure-reduction-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="EMI Reduction vs Tenure Reduction Calculator – CalcyKit">
+<meta property="og:description" content="Reduce EMI or reduce tenure after a prepayment? Compare both. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/emi-reduction-vs-tenure-reduction-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "EMI Reduction vs Tenure Reduction Calculator",
+  "url": "https://calcykit.com/finance/emi-reduction-vs-tenure-reduction-calculator.html",
+  "description": "Free EMI reduction vs tenure reduction calculator. Compare lowering your EMI with shortening your loan tenure after a part prepayment, and see the interest saved — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is the difference between EMI reduction and tenure reduction?", "acceptedAnswer": { "@type": "Answer", "text": "With EMI reduction, your loan ends on the same date but each payment is smaller. With tenure reduction, each payment stays the same and the loan ends sooner. Both start from the same prepayment." } },
+    { "@type": "Question", "name": "Which saves more interest, reducing EMI or reducing tenure?", "acceptedAnswer": { "@type": "Answer", "text": "Reducing tenure almost always saves much more interest, because you keep paying the original EMI and the balance falls faster. Reducing EMI saves some interest but mainly lowers your monthly outgo." } },
+    { "@type": "Question", "name": "When should I choose to reduce my EMI?", "acceptedAnswer": { "@type": "Answer", "text": "Choose it if you need more room in your monthly budget or want a lower commitment, for example if your income is uncertain." } },
+    { "@type": "Question", "name": "When should I choose to reduce my tenure?", "acceptedAnswer": { "@type": "Answer", "text": "Choose it if you can comfortably keep paying the same EMI and want to be debt-free sooner while paying the least interest." } },
+    { "@type": "Question", "name": "How is the new EMI calculated after a prepayment?", "acceptedAnswer": { "@type": "Answer", "text": "The EMI formula is applied again to the reduced balance with the same interest rate and the same remaining months." } },
+    { "@type": "Question", "name": "How is the new tenure calculated?", "acceptedAnswer": { "@type": "Answer", "text": "The old EMI is kept and the schedule is run month by month on the reduced balance until it reaches zero. The number of months it takes is the new tenure." } },
+    { "@type": "Question", "name": "Can I choose between the two options with my lender?", "acceptedAnswer": { "@type": "Answer", "text": "Many lenders let you choose when you make a part prepayment, and some default to one option. Ask your lender before you pay." } },
+    { "@type": "Question", "name": "Does a prepayment have a fee?", "acceptedAnswer": { "@type": "Answer", "text": "Some lenders charge a prepayment fee, often for fixed-rate loans or in the first years. This calculator assumes none, so subtract any fee from the savings." } },
+    { "@type": "Question", "name": "Does the result change if my rate changes?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. This assumes a fixed rate. For a floating-rate loan, rerun the calculator when the rate changes." } },
+    { "@type": "Question", "name": "What if the interest rate is 0%?", "acceptedAnswer": { "@type": "Answer", "text": "There is no interest to save. Reducing EMI or tenure only changes how the balance is paid down." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>EMI vs Tenure Reduction</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>EMI Reduction vs Tenure Reduction Calculator</h1>
+  <p class="page-intro">After a part prepayment, should you lower your EMI or shorten your tenure? Compare both options side by side, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is an EMI Reduction vs Tenure Reduction Calculator?</h2>
+    <p>When you make a part prepayment on a loan, most lenders let you choose what the prepayment does. You can <strong>reduce your EMI</strong> and keep the same remaining tenure, or <strong>reduce your tenure</strong> and keep paying the same EMI so the loan ends sooner. This calculator compares both choices side by side for the same prepayment, so you can see the new EMI, the new loan end date and the interest you save under each option.</p>
+
+    <h2>How Does the Calculator Work?</h2>
+    <p>You enter your outstanding loan balance, interest rate, remaining months and the lump-sum prepayment you plan to make. The calculator first works out your current EMI and the interest you would pay with no prepayment. Then it runs two scenarios from the reduced balance:</p>
+    <ul>
+      <li><strong>Reduce EMI:</strong> the remaining tenure stays the same and the EMI is recalculated lower on the smaller balance.</li>
+      <li><strong>Reduce tenure:</strong> the EMI stays the same and the schedule is walked month by month until the balance reaches zero, which happens sooner.</li>
+    </ul>
+    <p>Interest is rounded to the cent each month, as in a lender's schedule, and the last payment clears any leftover cents.</p>
+
+    <h2>How to Use the Calculator</h2>
+    <ol>
+      <li>Enter your <strong>outstanding loan balance</strong> (the principal still owed).</li>
+      <li>Enter the <strong>annual interest rate</strong> and the <strong>remaining tenure in months</strong>.</li>
+      <li>Enter the <strong>prepayment amount</strong> you plan to pay now.</li>
+      <li>Click <strong>Compare Options</strong> to see both results and the difference.</li>
+    </ol>
+
+    <h2>EMI Reduction vs Tenure Reduction Formulas</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>EMI = B × i × (1 + i)ⁿ ÷ ((1 + i)ⁿ − 1)</code>
+      <div class="formula-vars">
+        <p><span>Reduce EMI</span> = same formula with the balance replaced by B − Prepayment and n unchanged</p>
+        <p><span>Reduce tenure</span> = keep the old EMI; solve n = −ln(1 − (B − Prepayment) × i ÷ EMI) ÷ ln(1 + i), rounded up</p>
+        <p><span>i</span> = monthly interest rate (annual rate ÷ 12); <span>n</span> = remaining months; <span>B</span> = outstanding balance</p>
+      </div>
+    </div>
+    <p>At a 0% rate the EMI is simply balance ÷ months and there is no interest to save.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Outstanding balance 200,000 at 7.5% with 240 months left. The current EMI is 1,611.19 and the remaining interest is 186,683.89. You prepay 20,000:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>Reduce EMI</th><th>Reduce tenure</th></tr></thead>
+      <tbody>
+        <tr><td>EMI after prepayment</td><td>1,450.07</td><td>1,611.19</td></tr>
+        <tr><td>Remaining tenure</td><td>240 months</td><td>193 months</td></tr>
+        <tr><td>Total interest from now</td><td>168,015.57</td><td>129,831.42</td></tr>
+        <tr><td class="highlight">Interest saved</td><td class="highlight">18,668.32</td><td class="highlight">56,852.47</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Reducing tenure saves about three times as much interest, because you keep paying the higher EMI. Reducing the EMI frees up 161.12 every month instead.</p>
+
+    <h2>Which Option Is Better?</h2>
+    <p>If your goal is to <strong>save the most interest</strong> and be debt-free sooner, reduce the tenure. If your goal is <strong>monthly cash flow</strong>, for example because your budget is tight, reduce the EMI. A common approach is to reduce the tenure and keep the higher payment, since you were already managing it. Some lenders only offer one of the two options, so check what your lender allows.</p>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>It assumes a fixed rate, monthly payments and no prepayment charge. Check with your lender for prepayment fees and the options they offer.</li>
+      <li>Lender schedules can differ by a few cents because of rounding and payment dates.</li>
+      <li>For several prepayments, monthly extras or a target payoff date, use the Loan Prepayment Calculator.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is the difference between EMI reduction and tenure reduction?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>With EMI reduction, your loan ends on the same date but each payment is smaller. With tenure reduction, each payment stays the same and the loan ends sooner. Both start from the same prepayment.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Which saves more interest, reducing EMI or reducing tenure?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Reducing tenure almost always saves much more interest, because you keep paying the original EMI and the balance falls faster. Reducing EMI saves some interest but mainly lowers your monthly outgo.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">When should I choose to reduce my EMI?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Choose it if you need more room in your monthly budget or want a lower commitment, for example if your income is uncertain.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">When should I choose to reduce my tenure?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Choose it if you can comfortably keep paying the same EMI and want to be debt-free sooner while paying the least interest.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is the new EMI calculated after a prepayment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The EMI formula is applied again to the reduced balance with the same interest rate and the same remaining months.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is the new tenure calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The old EMI is kept and the schedule is run month by month on the reduced balance until it reaches zero. The number of months it takes is the new tenure.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I choose between the two options with my lender?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Many lenders let you choose when you make a part prepayment, and some default to one option. Ask your lender before you pay.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a prepayment have a fee?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Some lenders charge a prepayment fee, often for fixed-rate loans or in the first years. This calculator assumes none, so subtract any fee from the savings.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the result change if my rate changes?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. This assumes a fixed rate. For a floating-rate loan, rerun the calculator when the rate changes.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if the interest rate is 0%?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>There is no interest to save. Reducing EMI or tenure only changes how the balance is paid down.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-prepayment-calculator.html" class="related-card">
+        <div class="related-icon">⚡</div>
+        <div><div class="related-title">Loan Prepayment Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-prepayment-calculator.html" class="related-card">
+        <div class="related-icon">🏡</div>
+        <div><div class="related-title">Mortgage Prepayment</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-term-calculator.html" class="related-card">
+        <div class="related-icon">⏳</div>
+        <div><div class="related-title">Loan Term Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated November 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>⚖️ EMI vs Tenure Reduction</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="balance">Outstanding Loan Balance</label></span>
+        <span class="field-val" id="balDisplay">$200,000</span>
+      </div>
+      <input type="number" id="balance" value="200000" min="1" step="any" inputmode="decimal" oninput="syncSlider('balance','balSlider'); calc()">
+      <input type="range" id="balSlider" min="1000" max="2000000" value="200000" step="1000" aria-label="Outstanding Loan Balance slider" oninput="syncInput('balSlider','balance'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Annual Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">7.50%</span>
+      </div>
+      <input type="number" id="interestRate" value="7.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="7.5" step="0.1" aria-label="Annual Interest Rate (%) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="remaining">Remaining Tenure (Months)</label></span>
+        <span class="field-val" id="remDisplay">240 months</span>
+      </div>
+      <input type="number" id="remaining" value="240" min="1" step="1" inputmode="numeric" oninput="syncSlider('remaining','remSlider'); calc()">
+      <input type="range" id="remSlider" min="1" max="480" value="240" step="1" aria-label="Remaining Tenure (Months) slider" oninput="syncInput('remSlider','remaining'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="prepay">Prepayment Amount</label></span>
+      </div>
+      <input type="number" id="prepay" value="20000" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Compare Options</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Extra Interest Saved by Reducing Tenure</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Current EMI</div><div class="result-item-val" id="emiNow">$0</div></div>
+        <div><div class="result-item-label">Interest With No Prepayment</div><div class="result-item-val negative" id="baseInt">$0</div></div>
+        <div><div class="result-item-label">Reduce EMI: New EMI</div><div class="result-item-val" id="aEmi">$0</div></div>
+        <div><div class="result-item-label">Reduce EMI: Interest Saved</div><div class="result-item-val" id="aSaved">$0</div></div>
+        <div><div class="result-item-label">Reduce Tenure: New Tenure</div><div class="result-item-val" id="bTenure">—</div></div>
+        <div><div class="result-item-label">Reduce Tenure: Interest Saved</div><div class="result-item-val" id="bSaved">$0</div></div>
+        <div><div class="result-item-label">Monthly Saving (Reduce EMI)</div><div class="result-item-val" id="aMonthly">$0</div></div>
+        <div><div class="result-item-label">Time Saved (Reduce Tenure)</div><div class="result-item-val" id="bTime">—</div></div>
+      </div>
+      <p id="advice" style="margin-top:1rem; font-size:0.88rem; line-height:1.5;"></p>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>Saved: reduce EMI <strong id="legendA">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#10B981"></div>Extra saved: reduce tenure <strong id="legendB">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== EMI Reduction vs Tenure Reduction — inline, standalone =====
+  // Whole-cent schedule walk; last scheduled payment clears rounding residue.
+  // Reduce EMI: new EMI on (balance - prepay) over same n. Reduce tenure: keep EMI, walk to zero.
+
+  const DEFAULTS = { balance: 200000, interestRate: 7.5, remaining: 240, prepay: 20000 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const b = num('balance'), r = num('interestRate'), n = num('remaining');
+    document.getElementById('balDisplay').textContent = isFinite(b) ? fmt(b) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(r) ? r.toFixed(2) + '%' : '—';
+    document.getElementById('remDisplay').textContent = isFinite(n) ? Math.round(n) + ' months' : '—';
+  }
+  function span(n) {
+    const y = Math.floor(n / 12), m = n % 12, p = [];
+    if (y) p.push(y + (y === 1 ? ' year' : ' years'));
+    if (m) p.push(m + (m === 1 ? ' month' : ' months'));
+    return p.length ? p.join(' ') : '0 months';
+  }
+  function walk(Pc, i, payC, nS) {      // cents; returns {months, interest}
+    let bal = Pc, m = 0, it = 0;
+    while (bal > 0) {
+      m++;
+      const intr = Math.round(bal * i);
+      const pay = (m === nS) ? bal + intr : Math.min(payC, bal + intr);
+      bal = bal + intr - pay; it += intr;
+      if (m > 6000) return null;
+    }
+    return { months: m, interest: it };
+  }
+  function calc() {
+    updateDisplays();
+    const B = num('balance'), rate = num('interestRate'), n = num('remaining'), L = num('prepay');
+    if (blank('balance')) return showError('Please enter the outstanding loan balance.');
+    if (isNaN(B) || !isFinite(B)) return showError('Loan balance must be a valid number.');
+    if (B <= 0) return showError('Please enter a loan balance greater than 0.');
+    if (blank('interestRate')) return showError('Please enter an annual interest rate.');
+    if (isNaN(rate) || !isFinite(rate)) return showError('Interest rate must be a valid number.');
+    if (rate < 0 || rate > 100) return showError('Interest rate must be between 0% and 100%.');
+    if (blank('remaining')) return showError('Please enter the remaining tenure in months.');
+    if (isNaN(n) || !isFinite(n) || Math.floor(n) !== n || n < 1) return showError('Remaining tenure must be a whole number of months, at least 1.');
+    if (n > 1200) return showError('Remaining tenure must be 1200 months (100 years) or fewer.');
+    if (blank('prepay')) return showError('Please enter a prepayment amount (0 if none).');
+    if (isNaN(L) || !isFinite(L)) return showError('Prepayment must be a valid number.');
+    if (L < 0) return showError('Prepayment cannot be negative.');
+    if (L >= B) return showError('The prepayment must be less than the outstanding balance. A prepayment of the full balance simply closes the loan.');
+    const i = rate / 1200;
+    if (i > 0 && !isFinite(Math.pow(1 + i, n))) return showError('This combination of rate and tenure is too extreme to calculate reliably.');
+    const Bc = Math.round(B * 100), Lc = Math.round(L * 100), Nc = Bc - Lc;
+    const emiC = Math.round(pmtRate(B, i, n) * 100);
+    const emiAC = Math.round(pmtRate(Nc / 100, i, n) * 100);
+    if (!(emiC > 0) || !(emiAC > 0)) return showError('Unable to calculate with these values. Please check your inputs.');
+    const base = walk(Bc, i, emiC, n), A = walk(Nc, i, emiAC, n), Bt = walk(Nc, i, emiC, n);
+    if (!base || !A || !Bt) return showError('Unable to calculate with these values. Please check your inputs.');
+    clearError();
+    const savedA = (base.interest - A.interest) / 100, savedB = (base.interest - Bt.interest) / 100;
+    document.getElementById('mainValue').textContent = fmtD(savedB - savedA);
+    document.getElementById('emiNow').textContent = fmtD(emiC / 100);
+    document.getElementById('baseInt').textContent = fmtD(base.interest / 100);
+    document.getElementById('aEmi').textContent = fmtD(emiAC / 100);
+    document.getElementById('aSaved').textContent = fmtD(savedA);
+    document.getElementById('bTenure').textContent = Bt.months + ' mo (' + span(Bt.months) + ')';
+    document.getElementById('bSaved').textContent = fmtD(savedB);
+    document.getElementById('aMonthly').textContent = fmtD((emiC - emiAC) / 100);
+    document.getElementById('bTime').textContent = (base.months - Bt.months) + ' mo (' + span(base.months - Bt.months) + ')';
+    let msg;
+    if (L === 0) msg = 'With no prepayment both options are the same. Enter an amount to compare them.';
+    else if (i === 0) msg = 'At a 0% rate there is no interest to save. Reducing the EMI lowers each payment by ' + fmtD((emiC - emiAC) / 100) + '; reducing the tenure ends the loan ' + (base.months - Bt.months) + ' months sooner.';
+    else msg = 'Reducing the tenure saves ' + fmtD(savedB - savedA) + ' more interest and ends the loan ' + (base.months - Bt.months) + ' months sooner. Reducing the EMI lowers your payment by ' + fmtD((emiC - emiAC) / 100) + ' a month. Choose tenure reduction to save the most; choose EMI reduction if you need monthly breathing room.';
+    document.getElementById('advice').textContent = msg;
+    document.getElementById('legendA').textContent = fmt(savedA);
+    document.getElementById('legendB').textContent = fmt(Math.max(savedB - savedA, 0));
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: savedA, color: '#3B82F6' }, { v: Math.max(savedB - savedA, 0), color: '#10B981' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('balSlider').value = DEFAULTS.balance;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('remSlider').value = DEFAULTS.remaining;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>APR Calculator – Find the Real APR of a Loan With Fees | CalcyKit</title>
+<meta name="description" content="Free APR calculator. Find the real annual percentage rate of a loan including financed and upfront fees, with payment, total interest and total cost — no signup required.">
+<meta name="keywords" content="APR calculator, annual percentage rate calculator, real APR, loan APR with fees, true cost of a loan">
+<link rel="canonical" href="https://calcykit.com/finance/apr-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="APR Calculator – CalcyKit">
+<meta property="og:description" content="Find the real APR of a loan including fees. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/apr-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "APR Calculator",
+  "url": "https://calcykit.com/finance/apr-calculator.html",
+  "description": "Free APR calculator. Find the real annual percentage rate of a loan including financed and upfront fees, with payment, total interest and total cost — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is APR?", "acceptedAnswer": { "@type": "Answer", "text": "APR (annual percentage rate) is the yearly cost of a loan including certain fees, shown as a percentage. It lets you compare loans that have different interest rates and fees on a common basis." } },
+    { "@type": "Question", "name": "What is the difference between interest rate and APR?", "acceptedAnswer": { "@type": "Answer", "text": "The interest rate is the price of borrowing the money. APR also folds in fees, so it is equal to or higher than the interest rate. The larger the fees relative to the loan, the bigger the gap." } },
+    { "@type": "Question", "name": "What are financed fees and upfront out-of-pocket fees?", "acceptedAnswer": { "@type": "Answer", "text": "Financed fees are added to the loan balance, so you pay interest on them. Upfront out-of-pocket fees are paid in cash at the start, so you receive less than the loan amount. Both raise the APR." } },
+    { "@type": "Question", "name": "How is APR calculated?", "acceptedAnswer": { "@type": "Answer", "text": "The calculator finds the rate that makes all your payments worth the net amount you received, meaning the loan amount minus upfront fees, and expresses it as an annual rate. There is no closed-form formula, so it is solved numerically." } },
+    { "@type": "Question", "name": "Why is my lender's APR different from this result?", "acceptedAnswer": { "@type": "Answer", "text": "Legal APR definitions differ by country and by loan type, including which fees count and how the rate is annualized. Lenders must disclose their own APR; use this calculator for comparison and estimates." } },
+    { "@type": "Question", "name": "Does a loan with no fees have an APR equal to its rate?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, when interest compounds monthly and you pay monthly, the APR equals the stated interest rate. With other compounding or payment schedules it can differ slightly because of how the rate is annualized." } },
+    { "@type": "Question", "name": "What does compounding frequency change?", "acceptedAnswer": { "@type": "Answer", "text": "More frequent compounding means interest is added to the balance more often, which raises the cost slightly. The calculator converts the rate to match your payment schedule." } },
+    { "@type": "Question", "name": "Does early repayment affect APR?", "acceptedAnswer": { "@type": "Answer", "text": "APR assumes you keep the loan for its full term. If you repay early, the upfront fees are spread over fewer months, so the real cost for you is higher than the APR shows." } },
+    { "@type": "Question", "name": "Can APR be lower than the interest rate?", "acceptedAnswer": { "@type": "Answer", "text": "Not for a normal loan with fees. A lower APR than the rate would imply a negative fee. In the zero-rate case the APR comes entirely from the fees." } },
+    { "@type": "Question", "name": "Which fees should I include?", "acceptedAnswer": { "@type": "Answer", "text": "Include fees your lender requires to get the loan, such as origination, arrangement or application fees. Do not include optional extras or costs that are not tied to the loan, and follow your local rules on what counts." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>APR Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>APR Calculator</h1>
+  <p class="page-intro">Find the real annual percentage rate of a loan once fees are included — with the payment, total interest and full cost, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is an APR Calculator?</h2>
+    <p>The annual percentage rate (APR) is the yearly cost of a loan expressed as a single percentage that includes certain fees, not just the interest rate. Two loans with the same interest rate can have different APRs if one charges more in fees. This calculator finds the <strong>real APR</strong> of a fixed-rate loan from the loan amount, term, interest rate, and the fees you will pay, so you can compare offers on a like-for-like basis.</p>
+
+    <h2>How Does the APR Calculator Work?</h2>
+    <p>First it works out the regular payment from the loan amount (plus any fees that are added to the loan), the interest rate, and how often you pay. Then it looks at what you actually received: the loan amount minus any fees you pay out of pocket at the start. Finally it finds the rate at which the stream of payments is worth exactly that net amount. That rate, expressed on the conventional monthly basis, is the APR. When there are no fees it equals the interest rate (when the rate is compounded monthly and paid monthly).</p>
+
+    <h2>How to Use the APR Calculator</h2>
+    <ol>
+      <li>Enter the <strong>loan amount</strong>, the <strong>term</strong> in years and months, and the <strong>interest rate</strong>.</li>
+      <li>Choose how often interest <strong>compounds</strong> and how often you <strong>pay back</strong>. Monthly for both is the usual case.</li>
+      <li>Enter <strong>fees added to the loan</strong> (financed fees), if any. They increase the amount you owe and pay interest.</li>
+      <li>Enter <strong>upfront out-of-pocket fees</strong>, if any. You pay these at closing, so they reduce the money you actually receive.</li>
+      <li>Click <strong>Calculate APR</strong> to see the real APR, payment, total interest and the full cost including fees.</li>
+    </ol>
+    <p>Fees can be entered as a currency amount or as a percentage of the loan; pick the unit above the fee fields.</p>
+
+    <h2>APR Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Net received = Σ Payment ÷ (1 + x)ᵏ &nbsp;(k = 1 … n) &nbsp;→&nbsp; solve for x</code>
+      <div class="formula-vars">
+        <p><span>Payment</span> = Level payment on (loan + financed fees) at the loan's interest rate</p>
+        <p><span>Net received</span> = Loan amount − upfront out-of-pocket fees</p>
+        <p><span>x</span> = Periodic rate that makes the payments worth the net amount, found numerically</p>
+        <p><span>APR</span> = 12 × ((1 + x)<sup>payments per year</sup>)<sup>1/12</sup> − 12 &nbsp;(monthly-equivalent annual rate)</p>
+      </div>
+    </div>
+    <p>For monthly payments this reduces to APR = 12 × x. The equation has no closed-form solution, so the calculator solves it by repeated narrowing until the result is accurate to far better than 0.0001 percentage points.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Borrow $20,000 at 7% for 5 years with monthly compounding and monthly payments. $400 of fees are added to the loan and you pay $200 of fees out of pocket:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Amount financed (loan + financed fees)</td><td>$20,400.00</td></tr>
+        <tr><td>Upfront out-of-pocket fees</td><td>$200.00</td></tr>
+        <tr><td>Monthly payment (60 payments)</td><td>$403.94</td></tr>
+        <tr><td>Total of payments</td><td>$24,236.67</td></tr>
+        <tr><td>Total interest</td><td>$3,836.67</td></tr>
+        <tr><td class="highlight">Real APR</td><td class="highlight">8.2604%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>The interest rate is 7%, but the fees push the real cost of borrowing to about 8.26%. With no fees at all, the same loan has an APR of exactly 7.00%.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use this to compare loan offers that quote different rates and fees, to see how much an origination fee or closing cost really adds to the yearly cost, and to check an advertised "low rate" against its true cost. It works for personal loans, car loans, mortgages and other fixed-rate instalment loans.</p>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>APR rules are set by law in many countries and differ in which fees must be included and how the rate is calculated. This calculator uses a general, widely used actuarial method; your lender's disclosed APR is the figure that counts.</li>
+      <li>APR assumes the loan runs its full term. If you repay early, the upfront fees are spread over fewer months and the true cost is higher.</li>
+      <li>It is designed for fixed-rate loans with equal payments, not for variable-rate, interest-only or balloon loans.</li>
+      <li>Results are estimates for comparison, not a loan offer.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is APR?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>APR (annual percentage rate) is the yearly cost of a loan including certain fees, shown as a percentage. It lets you compare loans that have different interest rates and fees on a common basis.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the difference between interest rate and APR?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The interest rate is the price of borrowing the money. APR also folds in fees, so it is equal to or higher than the interest rate. The larger the fees relative to the loan, the bigger the gap.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What are financed fees and upfront out-of-pocket fees?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Financed fees are added to the loan balance, so you pay interest on them. Upfront out-of-pocket fees are paid in cash at the start, so you receive less than the loan amount. Both raise the APR.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is APR calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The calculator finds the rate that makes all your payments worth the net amount you received, meaning the loan amount minus upfront fees, and expresses it as an annual rate. There is no closed-form formula, so it is solved numerically.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why is my lender's APR different from this result?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Legal APR definitions differ by country and by loan type, including which fees count and how the rate is annualized. Lenders must disclose their own APR; use this calculator for comparison and estimates.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a loan with no fees have an APR equal to its rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, when interest compounds monthly and you pay monthly, the APR equals the stated interest rate. With other compounding or payment schedules it can differ slightly because of how the rate is annualized.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What does compounding frequency change?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>More frequent compounding means interest is added to the balance more often, which raises the cost slightly. The calculator converts the rate to match your payment schedule.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does early repayment affect APR?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>APR assumes you keep the loan for its full term. If you repay early, the upfront fees are spread over fewer months, so the real cost for you is higher than the APR shows.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can APR be lower than the interest rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Not for a normal loan with fees. A lower APR than the rate would imply a negative fee. In the zero-rate case the APR comes entirely from the fees.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Which fees should I include?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Include fees your lender requires to get the loan, such as origination, arrangement or application fees. Do not include optional extras or costs that are not tied to the loan, and follow your local rules on what counts.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/total-cost-of-loan-calculator.html" class="related-card">
+        <div class="related-icon">🧾</div>
+        <div><div class="related-title">Total Cost of Loan</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/effective-interest-rate-calculator.html" class="related-card">
+        <div class="related-icon">📐</div>
+        <div><div class="related-title">Effective Interest Rate</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/interest-rate-calculator.html" class="related-card">
+        <div class="related-icon">🔎</div>
+        <div><div class="related-title">Interest Rate Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-comparison-calculator.html" class="related-card">
+        <div class="related-icon">⚖️</div>
+        <div><div class="related-title">Loan Comparison</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>📑 APR Calculator</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="loanAmount">Loan Amount</label></span>
+        <span class="field-val" id="loanDisplay">$20,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="20000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calc()">
+      <input type="range" id="loanSlider" min="1000" max="1000000" value="20000" step="500" aria-label="Loan Amount slider" oninput="syncInput('loanSlider','loanAmount'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termYears">Loan Term (Years)</label></span>
+      </div>
+      <input type="number" id="termYears" value="5" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termExtra">Loan Term (Extra Months)</label></span>
+      </div>
+      <input type="number" id="termExtra" value="0" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">7.00%</span>
+      </div>
+      <input type="number" id="interestRate" value="7" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="7" step="0.1" aria-label="Interest Rate (%) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="compound">Compound</label></span></div>
+      <select id="compound" onchange="calc()"><option value="12" selected>Monthly</option><option value="1">Annually</option><option value="2">Semi-annually</option><option value="4">Quarterly</option><option value="24">Semi-monthly</option><option value="26">Biweekly</option><option value="52">Weekly</option><option value="365">Daily</option><option value="cont">Continuously</option></select>
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="payback">Pay Back</label></span></div>
+      <select id="payback" onchange="calc()"><option value="12" selected>Every Month</option><option value="365">Every Day</option><option value="52">Every Week</option><option value="26">Every 2 Weeks</option><option value="24">Every Half Month</option><option value="4">Every Quarter</option><option value="2">Every 6 Months</option><option value="1">Every Year</option></select>
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="feeUnit">Enter Fees As</label></span></div>
+      <select id="feeUnit" onchange="calc()"><option value="amt" selected>Currency amount</option><option value="pct">Percent of loan</option></select>
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="finFees">Fees Added to the Loan (financed)</label></span>
+      </div>
+      <input type="number" id="finFees" value="400" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="upFees">Upfront Out-of-Pocket Fees</label></span>
+      </div>
+      <input type="number" id="upFees" value="200" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate APR</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Real APR</div>
+      <div class="result-main-value" id="mainValue">0%</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Amount Financed</div><div class="result-item-val" id="financedVal">$0</div></div>
+        <div><div class="result-item-label">Upfront Fees</div><div class="result-item-val" id="upfrontVal">$0</div></div>
+        <div><div class="result-item-label" id="payLabel">Payment Every Month</div><div class="result-item-val" id="payVal">$0</div></div>
+        <div><div class="result-item-label" id="totLabel">Total of Payments</div><div class="result-item-val" id="totalVal">$0</div></div>
+        <div><div class="result-item-label">Total Interest</div><div class="result-item-val negative" id="interestVal">$0</div></div>
+        <div><div class="result-item-label">All Payments + Fees</div><div class="result-item-val" id="allVal">$0</div></div>
+      </div>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>Principal <strong id="legendPrincipal">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest <strong id="legendInterest">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#F59E0B"></div>Fees <strong id="legendFees">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== APR Calculator — inline, standalone =====
+  // Periodic rate: i = (1 + r/c)^(c/f) - 1 (continuous: e^(r/f) - 1).
+  // Payment on (loan + financed fees). Net received = loan - upfront fees.
+  // Solve x: PV(payments at x) = net received (bisection); APR is the
+  // monthly-equivalent annual rate: 12 * ((1 + x)^f)^(1/12) - 12.
+
+  const DEFAULTS = { loanAmount: 20000, termYears: 5, termExtra: 0, interestRate: 7, compound: '12', payback: '12', feeUnit: 'amt', finFees: 400, upFees: 200 };
+  const PAY_NAMES = { 365: 'Day', 52: 'Week', 26: '2 Weeks', 24: 'Half Month', 12: 'Month', 4: 'Quarter', 2: '6 Months', 1: 'Year' };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const loan = num('loanAmount'), rate = num('interestRate');
+    document.getElementById('loanDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+  }
+  function periodicRate(ratePct, c, f) {
+    const r = ratePct / 100;
+    if (c === 'cont') return Math.exp(r / f) - 1;
+    const cc = parseFloat(c);
+    return Math.pow(1 + r / cc, cc / f) - 1;
+  }
+  function pvFactor(x, n) { return x === 0 ? n : (1 - Math.pow(1 + x, -n)) / x; }
+
+  function calc() {
+    updateDisplays();
+    const P = num('loanAmount'), y = num('termYears'), mo = num('termExtra'), rate = num('interestRate');
+    const c = document.getElementById('compound').value, f = parseFloat(document.getElementById('payback').value);
+    const unit = document.getElementById('feeUnit').value;
+    if (blank('loanAmount')) return showError('Please enter a loan amount.');
+    if (isNaN(P) || !isFinite(P)) return showError('Loan amount must be a valid number.');
+    if (P <= 0) return showError('Please enter a loan amount greater than 0.');
+    if (blank('termYears') || blank('termExtra')) return showError('Please enter the loan term in years and months (use 0 where needed).');
+    if (isNaN(y) || isNaN(mo) || !isFinite(y) || !isFinite(mo)) return showError('Loan term must be valid numbers.');
+    if (y < 0 || mo < 0 || Math.floor(y) !== y || Math.floor(mo) !== mo) return showError('Years and months must be whole numbers, 0 or more.');
+    if (mo > 11) return showError('Extra months must be between 0 and 11.');
+    const tm = y * 12 + mo;
+    if (tm <= 0) return showError('Please enter a loan term greater than 0.');
+    if (tm > 1200) return showError('Loan term must be 100 years or fewer.');
+    if (blank('interestRate')) return showError('Please enter an interest rate.');
+    if (isNaN(rate) || !isFinite(rate)) return showError('Interest rate must be a valid number.');
+    if (rate < 0) return showError('Interest rate cannot be negative.');
+    if (rate > 100) return showError('Interest rate must be 100% or less.');
+    if (blank('finFees') || blank('upFees')) return showError('Please enter both fee amounts (0 if none).');
+    let Fl = num('finFees'), Fu = num('upFees');
+    if (isNaN(Fl) || isNaN(Fu) || !isFinite(Fl) || !isFinite(Fu)) return showError('Fees must be valid numbers.');
+    if (Fl < 0 || Fu < 0) return showError('Fees cannot be negative.');
+    if (unit === 'pct') {
+      if (Fl > 100 || Fu > 100) return showError('Fee percentages must be 100% or less.');
+      Fl = P * Fl / 100; Fu = P * Fu / 100;
+    }
+    if (Fu >= P) return showError('Upfront out-of-pocket fees must be less than the loan amount.');
+    const n = Math.round(tm / 12 * f);
+    if (n < 1) return showError('That term is shorter than one payment period. Choose a more frequent payback or a longer term.');
+
+    const i = periodicRate(rate, c, f);
+    const financed = P + Fl;
+    const A = pmtRate(financed, i, n);
+    if (!isFinite(A) || isNaN(A)) return showError('Unable to calculate with these values. Please check your inputs.');
+    const net = P - Fu;
+
+    // Solve A * pvFactor(x, n) = net. pvFactor is decreasing in x.
+    let lo = 0, hi = 1;
+    if (A * pvFactor(hi, n) > net) return showError('The implied APR is too extreme to calculate. Please check your fees and term.');
+    if (A * n < net) return showError('The payments total less than the amount received, which implies a negative APR. Please check your inputs.');
+    for (let k = 0; k < 300; k++) {
+      const mid = (lo + hi) / 2;
+      if (A * pvFactor(mid, n) > net) lo = mid; else hi = mid;
+    }
+    const x = (lo + hi) / 2;
+    const ear = Math.pow(1 + x, f) - 1;
+    const apr = 12 * (Math.pow(1 + ear, 1 / 12) - 1) * 100;
+    if (!isFinite(apr)) return showError('Unable to calculate with these values. Please check your inputs.');
+    clearError();
+
+    const total = A * n;
+    const interest = Math.max(total - financed, 0);
+    document.getElementById('mainValue').textContent = apr.toFixed(4) + '%';
+    document.getElementById('financedVal').textContent = fmtD(financed);
+    document.getElementById('upfrontVal').textContent = fmtD(Fu);
+    document.getElementById('payLabel').textContent = 'Payment Every ' + PAY_NAMES[f];
+    document.getElementById('payVal').textContent = fmtD(A);
+    document.getElementById('totLabel').textContent = 'Total of ' + n + ' Payments';
+    document.getElementById('totalVal').textContent = fmtD(total);
+    document.getElementById('interestVal').textContent = fmtD(interest);
+    document.getElementById('allVal').textContent = fmtD(total + Fu);
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(interest);
+    document.getElementById('legendFees').textContent = fmt(Fl + Fu);
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: P, color: '#3B82F6' }, { v: interest, color: '#EF4444' }, { v: Fl + Fu, color: '#F59E0B' }]);
+  }
+
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

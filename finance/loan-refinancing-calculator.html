@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Refinancing Calculator – Break-Even, Savings & Should I Refinance | CalcyKit</title>
+<meta name="description" content="Free loan refinancing calculator. Compare your current loan with a new one: monthly savings, break-even point, closing costs and total interest saved — no signup required.">
+<meta name="keywords" content="loan refinancing calculator, refinance calculator, refinance savings calculator, should I refinance, refinance break-even calculator, mortgage refinance calculator">
+<link rel="canonical" href="https://calcykit.com/finance/loan-refinancing-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Refinancing Calculator – CalcyKit">
+<meta property="og:description" content="Should you refinance? See your savings, break-even and total cost. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-refinancing-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Refinancing Calculator",
+  "url": "https://calcykit.com/finance/loan-refinancing-calculator.html",
+  "description": "Free loan refinancing calculator. Compare your current loan with a new one: monthly savings, break-even point, closing costs and total interest saved — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is loan refinancing?", "acceptedAnswer": { "@type": "Answer", "text": "Refinancing replaces your current loan with a new one, often to get a lower interest rate, a lower payment or a different term. The new loan pays off the old one." } },
+    { "@type": "Question", "name": "How do I calculate if refinancing is worth it?", "acceptedAnswer": { "@type": "Answer", "text": "Compare the savings with the cost. Work out the monthly saving, divide the closing costs by it to get the break-even month, and compare the total interest left on your current loan with the new loan's interest plus costs. This calculator does all three." } },
+    { "@type": "Question", "name": "What is the break-even point on a refinance?", "acceptedAnswer": { "@type": "Answer", "text": "It is the number of months it takes for your monthly savings to repay the closing costs. After that point, the savings are yours. If you will keep the loan longer than that, refinancing is more likely to pay off." } },
+    { "@type": "Question", "name": "How much will I save by refinancing?", "acceptedAnswer": { "@type": "Answer", "text": "The calculator shows monthly savings and net lifetime savings, which is the interest you would still owe on the current loan minus the new loan's interest and closing costs." } },
+    { "@type": "Question", "name": "Should I pay closing costs upfront or add them to the loan?", "acceptedAnswer": { "@type": "Answer", "text": "Paying upfront costs cash now but avoids interest on the costs. Adding them to the loan avoids the cash outlay, but you pay interest on them, so the total cost is higher." } },
+    { "@type": "Question", "name": "What closing costs should I include?", "acceptedAnswer": { "@type": "Answer", "text": "Include fees the lender charges, plus appraisal, legal and registration costs and any prepayment penalty on your current loan. Use the figures from your loan estimate." } },
+    { "@type": "Question", "name": "Does a longer new term save money?", "acceptedAnswer": { "@type": "Answer", "text": "It lowers the monthly payment, but you pay interest for more months, so total interest can rise. Compare using the same term as your remaining term to see the true effect of the rate." } },
+    { "@type": "Question", "name": "Can refinancing cost me more?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. If the rate drop is small, the costs are high, or the term is extended a lot, the net saving can be negative. The calculator shows this." } },
+    { "@type": "Question", "name": "Is this the same as the refinance savings calculator?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It shows the savings, the monthly saving, the break-even point and the lifetime saving in one place." } },
+    { "@type": "Question", "name": "Does the calculator work for mortgages, car loans and personal loans?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for any fixed-rate loan with equal monthly payments. Some loans have special rules, such as penalties, that you must enter as costs." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Refinancing Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Refinancing Calculator</h1>
+  <p class="page-intro">Compare your current loan with a new one to see monthly savings, the break-even point and your total saving after closing costs, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Refinancing Calculator?</h2>
+    <p>Refinancing means replacing your current loan with a new one, usually to get a lower interest rate, a lower monthly payment or a different term. It is worth doing only if the savings are larger than the cost of refinancing. This calculator compares your current loan with the new offer: the monthly payment, the monthly savings, the <strong>break-even point</strong> (how many months it takes for the savings to cover the closing costs) and the <strong>total interest and cost over the rest of the loan</strong>. It answers both "should I refinance?" and "how much will I save by refinancing?".</p>
+
+    <h2>How Does the Loan Refinancing Calculator Work?</h2>
+    <p>You enter what you owe now, your current rate and the months left, then the new rate, new term and the costs of refinancing. The calculator works out your current payment and the interest you would still pay, then does the same for the new loan. If you choose to <strong>add the closing costs to the new loan</strong>, the new loan is larger and you pay interest on the costs. If you <strong>pay them at closing</strong>, the costs are an upfront cash cost. It then compares the remaining interest on the current loan with the interest on the new loan plus the closing costs, to show your net saving over the life of the loan.</p>
+
+    <h2>How to Use the Loan Refinancing Calculator</h2>
+    <ol>
+      <li>Enter your <strong>current loan balance</strong>, <strong>current interest rate</strong> and <strong>remaining months</strong>.</li>
+      <li>Enter the <strong>new interest rate</strong> and the <strong>new loan term in months</strong>.</li>
+      <li>Enter the <strong>closing costs</strong> of refinancing: fees, appraisal, legal and similar costs. Use 0 if none.</li>
+      <li>Choose whether the costs are <strong>paid at closing</strong> or <strong>added to the new loan</strong>.</li>
+      <li>Click <strong>Calculate Refinance Savings</strong>.</li>
+    </ol>
+
+    <h2>Loan Refinancing Formulas</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Break-even months = Closing costs ÷ Monthly payment savings</code>
+      <div class="formula-vars">
+        <p><span>Payment</span> = B × i × (1 + i)ⁿ ÷ ((1 + i)ⁿ − 1), for the current loan and for the new loan</p>
+        <p><span>New loan amount</span> = Current balance (+ closing costs, if added to the loan)</p>
+        <p><span>Monthly savings</span> = Current payment − New payment</p>
+        <p><span>Net lifetime saving</span> = Remaining interest on current loan − (Interest on new loan + Closing costs)</p>
+      </div>
+    </div>
+    <p>The break-even point is shown when you pay the costs at closing. If the costs are added to the loan, the calculator shows the net lifetime saving instead, because the costs are already inside the new payment.</p>
+
+    <h2>Example Calculation</h2>
+    <p>You owe 200,000 at 7.5% with 300 months left. A new loan offers 6% for 300 months, with 4,000 in closing costs:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>Costs paid at closing</th><th>Costs added to loan</th></tr></thead>
+      <tbody>
+        <tr><td>Current payment</td><td>1,477.98</td><td>1,477.98</td></tr>
+        <tr><td>New payment</td><td>1,288.60</td><td>1,314.37</td></tr>
+        <tr><td>Monthly savings</td><td>189.38</td><td>163.61</td></tr>
+        <tr><td>Break-even</td><td>22 months</td><td>n/a (costs financed)</td></tr>
+        <tr><td>Interest on current loan</td><td>243,396.34</td><td>243,396.34</td></tr>
+        <tr><td>Interest on new loan</td><td>186,582.07</td><td>190,314.34</td></tr>
+        <tr><td class="highlight">Net lifetime saving</td><td class="highlight">52,814.27</td><td class="highlight">49,082.00</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>With the costs paid at closing the savings cover them in about 22 months. If you plan to keep the loan longer than that, refinancing pays off.</p>
+
+    <h2>When Does Refinancing Make Sense?</h2>
+    <ul>
+      <li><strong>You will keep the loan beyond the break-even point.</strong> If you may sell or repay before then, refinancing may lose money.</li>
+      <li><strong>The new rate is clearly lower</strong> and the closing costs are modest.</li>
+      <li><strong>Watch the term.</strong> A longer new term lowers the payment but can raise total interest. Try the same term as your current loan to compare fairly.</li>
+      <li><strong>Check for fees on your current loan</strong>, such as a prepayment penalty, and add them to the closing costs.</li>
+    </ul>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>It assumes fixed rates and equal monthly payments on both loans. Check offers with local lenders.</li>
+      <li>Closing costs, penalties and rules differ by lender and country. Enter the real figures from your offer.</li>
+      <li>It ignores tax effects and the value of money over time. Results are estimates, not advice.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is loan refinancing?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Refinancing replaces your current loan with a new one, often to get a lower interest rate, a lower payment or a different term. The new loan pays off the old one.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I calculate if refinancing is worth it?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Compare the savings with the cost. Work out the monthly saving, divide the closing costs by it to get the break-even month, and compare the total interest left on your current loan with the new loan's interest plus costs. This calculator does all three.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the break-even point on a refinance?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It is the number of months it takes for your monthly savings to repay the closing costs. After that point, the savings are yours. If you will keep the loan longer than that, refinancing is more likely to pay off.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much will I save by refinancing?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The calculator shows monthly savings and net lifetime savings, which is the interest you would still owe on the current loan minus the new loan's interest and closing costs.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I pay closing costs upfront or add them to the loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Paying upfront costs cash now but avoids interest on the costs. Adding them to the loan avoids the cash outlay, but you pay interest on them, so the total cost is higher.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What closing costs should I include?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Include fees the lender charges, plus appraisal, legal and registration costs and any prepayment penalty on your current loan. Use the figures from your loan estimate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a longer new term save money?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It lowers the monthly payment, but you pay interest for more months, so total interest can rise. Compare using the same term as your remaining term to see the true effect of the rate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can refinancing cost me more?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. If the rate drop is small, the costs are high, or the term is extended a lot, the net saving can be negative. The calculator shows this.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this the same as the refinance savings calculator?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It shows the savings, the monthly saving, the break-even point and the lifetime saving in one place.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the calculator work for mortgages, car loans and personal loans?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, for any fixed-rate loan with equal monthly payments. Some loans have special rules, such as penalties, that you must enter as costs.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-comparison-calculator.html" class="related-card">
+        <div class="related-icon">⚖️</div>
+        <div><div class="related-title">Loan Comparison</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/total-cost-of-loan-calculator.html" class="related-card">
+        <div class="related-icon">🧾</div>
+        <div><div class="related-title">Total Cost of Loan</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/apr-calculator.html" class="related-card">
+        <div class="related-icon">📑</div>
+        <div><div class="related-title">APR Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated November 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>🔄 Loan Refinancing Calculator</h2>
+    <div class="field-label" style="margin:0.25rem 0 0.75rem; font-weight:700;">Your current loan</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="balance">Current Loan Balance</label></span>
+        <span class="field-val" id="balDisplay">$200,000</span>
+      </div>
+      <input type="number" id="balance" value="200000" min="1" step="any" inputmode="decimal" oninput="syncSlider('balance','balSlider'); calc()">
+      <input type="range" id="balSlider" min="1000" max="2000000" value="200000" step="1000" aria-label="Current Loan Balance slider" oninput="syncInput('balSlider','balance'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="oldRate">Current Interest Rate (%)</label></span>
+      </div>
+      <input type="number" id="oldRate" value="7.5" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="oldMonths">Remaining Months</label></span>
+      </div>
+      <input type="number" id="oldMonths" value="300" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="field-label" style="margin:0.5rem 0 0.75rem; font-weight:700;">The new loan</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="newRate">New Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">6.00%</span>
+      </div>
+      <input type="number" id="newRate" value="6" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('newRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="6" step="0.1" aria-label="New Interest Rate (%) slider" oninput="syncInput('rateSlider','newRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="newMonths">New Loan Term (Months)</label></span>
+      </div>
+      <input type="number" id="newMonths" value="300" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="costs">Closing Costs of Refinancing</label></span>
+      </div>
+      <input type="number" id="costs" value="4000" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="costMode">Closing Costs Are</label></span></div>
+      <select id="costMode" onchange="calc()"><option value="closing" selected>Paid at closing</option><option value="financed">Added to the new loan</option></select>
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate Refinance Savings</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Net Lifetime Saving</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Current Payment</div><div class="result-item-val" id="oldPay">$0</div></div>
+        <div><div class="result-item-label">New Payment</div><div class="result-item-val" id="newPay">$0</div></div>
+        <div><div class="result-item-label">Monthly Savings</div><div class="result-item-val" id="monthlySave">$0</div></div>
+        <div><div class="result-item-label">Break-Even</div><div class="result-item-val" id="breakEven">—</div></div>
+        <div><div class="result-item-label">Interest: Current Loan</div><div class="result-item-val negative" id="oldInt">$0</div></div>
+        <div><div class="result-item-label">Interest: New Loan</div><div class="result-item-val negative" id="newInt">$0</div></div>
+        <div><div class="result-item-label">New Loan Amount</div><div class="result-item-val" id="newAmt">$0</div></div>
+        <div><div class="result-item-label">Verdict</div><div class="result-item-val" id="verdict">—</div></div>
+      </div>
+      <p id="advice" style="margin-top:1rem; font-size:0.88rem; line-height:1.5;"></p>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest, new loan <strong id="legendInt">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#F59E0B"></div>Closing costs <strong id="legendCost">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#10B981"></div>Net saving <strong id="legendSave">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Refinancing Calculator — inline, standalone =====
+  // Cent-level schedule walks for both loans. Net saving = old interest - (new interest + costs).
+  // Break-even = costs / monthly saving, shown when costs are paid at closing.
+
+  const DEFAULTS = { balance: 200000, oldRate: 7.5, oldMonths: 300, newRate: 6, newMonths: 300, costs: 4000, costMode: 'closing' };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const b = num('balance'), r = num('newRate');
+    document.getElementById('balDisplay').textContent = isFinite(b) ? fmt(b) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(r) ? r.toFixed(2) + '%' : '—';
+  }
+  function walk(Pc, i, payC, nS) {
+    let bal = Pc, m = 0, it = 0;
+    while (bal > 0) {
+      m++;
+      const intr = Math.round(bal * i);
+      const pay = (m === nS) ? bal + intr : Math.min(payC, bal + intr);
+      bal = bal + intr - pay; it += intr;
+      if (m > 6000) return null;
+    }
+    return { months: m, interest: it };
+  }
+  function calc() {
+    updateDisplays();
+    const ids = ['balance', 'oldRate', 'oldMonths', 'newRate', 'newMonths', 'costs'];
+    for (const id of ids) {
+      if (blank(id)) return showError('Please fill in every field (use 0 for no closing costs).');
+      if (isNaN(num(id)) || !isFinite(num(id))) return showError('All fields must be valid numbers.');
+    }
+    const B = num('balance'), ro = num('oldRate'), no = num('oldMonths'), rn = num('newRate'), nn = num('newMonths'), cost = num('costs');
+    const fin = document.getElementById('costMode').value === 'financed';
+    if (B <= 0) return showError('Please enter a loan balance greater than 0.');
+    if (ro < 0 || ro > 100 || rn < 0 || rn > 100) return showError('Interest rates must be between 0% and 100%.');
+    if (Math.floor(no) !== no || no < 1 || no > 1200) return showError('Remaining months must be a whole number from 1 to 1200.');
+    if (Math.floor(nn) !== nn || nn < 1 || nn > 1200) return showError('New loan term must be a whole number of months from 1 to 1200.');
+    if (cost < 0) return showError('Closing costs cannot be negative.');
+    const io = ro / 1200, inn = rn / 1200;
+    if ((io > 0 && !isFinite(Math.pow(1 + io, no))) || (inn > 0 && !isFinite(Math.pow(1 + inn, nn)))) return showError('This combination of rate and term is too extreme to calculate reliably.');
+    const Bc = Math.round(B * 100), Cc = Math.round(cost * 100);
+    const newPrinC = Bc + (fin ? Cc : 0);
+    const oldPayC = Math.round(pmtRate(B, io, no) * 100);
+    const newPayC = Math.round(pmtRate(newPrinC / 100, inn, nn) * 100);
+    if (!(oldPayC > 0) || !(newPayC > 0)) return showError('Unable to calculate with these values. Please check your inputs.');
+    const wo = walk(Bc, io, oldPayC, no), wn = walk(newPrinC, inn, newPayC, nn);
+    if (!wo || !wn) return showError('Unable to calculate with these values. Please check your inputs.');
+    clearError();
+    const monthly = (oldPayC - newPayC) / 100;
+    const net = (wo.interest - (wn.interest + Cc)) / 100;
+    let be = '—';
+    if (fin) be = 'n/a (costs financed)';
+    else if (Cc === 0) be = monthly > 0 ? 'Immediate' : 'n/a';
+    else if (monthly > 0) be = Math.ceil(cost / monthly - 1e-9) + ' months';
+    else be = 'Never (no monthly saving)';
+    let verdict, msg;
+    if (net > 0 && monthly > 0) { verdict = 'Saves money'; msg = 'Refinancing lowers your payment by ' + fmtD(monthly) + ' and saves ' + fmtD(net) + ' over the life of the loan, after costs.' + (!fin && Cc > 0 ? ' It pays back its costs in ' + be + ', so it makes sense if you keep the loan at least that long.' : ''); }
+    else if (net > 0) { verdict = 'Higher payment, saves interest'; msg = 'The new payment is higher by ' + fmtD(-monthly) + ', but you save ' + fmtD(net) + ' in interest over the loan, usually because the term is shorter.'; }
+    else if (monthly > 0) { verdict = 'Lower payment, costs more'; msg = 'The payment falls by ' + fmtD(monthly) + ', but total cost over the loan rises by ' + fmtD(-net) + ', usually because the term is longer or the costs are high. It helps cash flow, not total cost.'; }
+    else { verdict = 'Not worth it'; msg = 'The new loan does not lower your payment or your total cost. Look for a lower rate or lower costs.'; }
+    document.getElementById('mainValue').textContent = (net < 0 ? '-' : '') + fmtD(Math.abs(net));
+    document.getElementById('oldPay').textContent = fmtD(oldPayC / 100);
+    document.getElementById('newPay').textContent = fmtD(newPayC / 100);
+    document.getElementById('monthlySave').textContent = (monthly < 0 ? '-' : '') + fmtD(Math.abs(monthly));
+    document.getElementById('breakEven').textContent = be;
+    document.getElementById('oldInt').textContent = fmtD(wo.interest / 100);
+    document.getElementById('newInt').textContent = fmtD(wn.interest / 100);
+    document.getElementById('newAmt').textContent = fmtD(newPrinC / 100);
+    document.getElementById('verdict').textContent = verdict;
+    document.getElementById('advice').textContent = msg;
+    document.getElementById('legendInt').textContent = fmt(wn.interest / 100);
+    document.getElementById('legendCost').textContent = fmt(cost);
+    document.getElementById('legendSave').textContent = fmt(Math.max(net, 0));
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: wn.interest / 100, color: '#EF4444' }, { v: cost, color: '#F59E0B' }, { v: Math.max(net, 0), color: '#10B981' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('balSlider').value = DEFAULTS.balance;
+    document.getElementById('rateSlider').value = DEFAULTS.newRate;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

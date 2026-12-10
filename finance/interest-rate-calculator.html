@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Interest Rate Calculator – Find the Rate on Your Loan | CalcyKit</title>
+<meta name="description" content="Free interest rate calculator. Find the annual interest rate on a loan from the loan amount, monthly payment and term — no signup required.">
+<meta name="keywords" content="interest rate calculator, loan interest rate calculator, find interest rate from payment, implied loan rate">
+<link rel="canonical" href="https://calcykit.com/finance/interest-rate-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Interest Rate Calculator – CalcyKit">
+<meta property="og:description" content="Find the interest rate on any fixed-rate loan from the amount, payment and term. Free, no signup.">
+<meta property="og:url" content="https://calcykit.com/finance/interest-rate-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Interest Rate Calculator",
+  "url": "https://calcykit.com/finance/interest-rate-calculator.html",
+  "description": "Free interest rate calculator. Find the annual interest rate on a loan from the loan amount, monthly payment and term.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do you calculate the interest rate on a loan?", "acceptedAnswer": { "@type": "Answer", "text": "When you know the loan amount, monthly payment, and term, the rate is found by solving the standard payment formula for r. There is no closed-form solution, so calculators find it numerically by testing rates until the formula's payment matches yours." } },
+    { "@type": "Question", "name": "Is the result the same as APR?", "acceptedAnswer": { "@type": "Answer", "text": "No. This calculator finds the nominal annual rate implied by principal, payment, and term \u2014 it assumes payment equals principal and interest only. APR can also include fees, and its methodology varies by country." } },
+    { "@type": "Question", "name": "Why does the calculator reject some inputs?", "acceptedAnswer": { "@type": "Answer", "text": "If your monthly payment multiplied by the number of months is less than the loan amount, the loan would repay less than was borrowed, which implies a negative rate. The calculator flags this as an input error." } },
+    { "@type": "Question", "name": "What if the payments add up to exactly the loan amount?", "acceptedAnswer": { "@type": "Answer", "text": "Then the implied interest rate is 0%. Every payment is pure principal." } },
+    { "@type": "Question", "name": "Can I use this to check a lender's quoted rate?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Enter the loan amount, the monthly payment from your offer, and the term. If the result is noticeably higher than the quoted rate, the payment likely includes fees or insurance." } },
+    { "@type": "Question", "name": "Why might my result differ slightly from my lender's rate?", "acceptedAnswer": { "@type": "Answer", "text": "Lenders round payments to the cent, so the implied rate from a rounded payment can differ by a few thousandths of a percent from the stated rate. Fees or add-on products in the payment cause larger gaps." } },
+    { "@type": "Question", "name": "Does this work for car loans, personal loans and mortgages?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for any fixed-rate loan with equal monthly installments. It is not designed for interest-only, balloon, or variable-rate loans." } },
+    { "@type": "Question", "name": "What is the monthly rate shown in the results?", "acceptedAnswer": { "@type": "Answer", "text": "It is the annual rate divided by 12 \u2014 the rate actually applied to your balance each month under the standard convention used throughout CalcyKit." } },
+    { "@type": "Question", "name": "How accurate is the solved rate?", "acceptedAnswer": { "@type": "Answer", "text": "The solver converges to far better than 0.0001 percentage points, so any displayed difference comes from rounding in your inputs, not from the method." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Interest Rate Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Interest Rate Calculator</h1>
+  <p class="page-intro">Work out the interest rate hidden in a loan offer. Enter the loan amount, the monthly payment, and the term to find the annual rate — free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is an Interest Rate Calculator?</h2>
+    <p>An interest rate calculator reverses the usual loan calculation. Instead of starting with a rate and finding the payment, it starts with the loan amount, the monthly payment, and the term, and works out the annual interest rate those numbers imply. It is useful when a lender quotes you a payment but not a rate, or when you want to confirm that an advertised rate matches the payment you were offered.</p>
+
+    <h2>How Does the Interest Rate Calculator Work?</h2>
+    <p>The standard loan payment formula links five quantities: principal, rate, term, and payment. When the rate is the unknown, the formula cannot be rearranged into a simple expression, so the calculator solves it numerically. It repeatedly tries monthly rates, compares the payment each one would produce to the payment you entered, and narrows the range until the two match. Because a higher rate always produces a higher payment, this search always converges to a single answer.</p>
+
+    <h2>How to Use the Interest Rate Calculator</h2>
+    <ol>
+      <li>Enter the <strong>loan amount</strong> — the principal you borrowed or plan to borrow.</li>
+      <li>Enter the <strong>monthly payment</strong> from the loan offer or statement.</li>
+      <li>Enter the <strong>loan term in months</strong> — for example, 3 years = 36 months.</li>
+      <li>Click <strong>Calculate Rate</strong> to see the implied annual interest rate, total interest, and total repayment.</li>
+    </ol>
+
+    <h2>Interest Rate Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Solve for r</div>
+      <code>Payment = P × r × (1 + r)ⁿ / ((1 + r)ⁿ − 1)</code>
+      <div class="formula-vars">
+        <p><span>P</span> = Loan amount (principal)</p>
+        <p><span>r</span> = Monthly interest rate — the unknown, found numerically</p>
+        <p><span>n</span> = Number of monthly payments</p>
+        <p><span>Annual rate</span> = r × 12 × 100 (shown as a percentage)</p>
+      </div>
+    </div>
+    <p>If Payment × n equals P exactly, the rate is 0%. If Payment × n is less than P, no non-negative rate can produce that payment, and the calculator reports an input error instead of a result.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose you borrow $20,000 and your lender quotes a payment of $645.34 a month for 36 months:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Loan Amount (P)</td><td>$20,000</td></tr>
+        <tr><td>Monthly Payment</td><td>$645.34</td></tr>
+        <tr><td>Loan Term (n)</td><td>36 months</td></tr>
+        <tr><td class="highlight">Implied Annual Rate</td><td class="highlight">9.9996% (≈ 10%)</td></tr>
+        <tr><td>Total Payment</td><td>$23,232.24</td></tr>
+        <tr><td>Total Interest Paid</td><td>$3,232.24</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>The result is a hair under 10% because the quoted payment is rounded to the nearest cent.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use this calculator to check a dealership's financing offer when only a monthly payment is advertised, to compare lenders who quote payments rather than rates, or to find the rate on an existing loan when you know your payment but not the paperwork. If the implied rate is well above the quoted rate, the payment probably includes fees, insurance, or add-ons.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">How do you calculate the interest rate on a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>When you know the loan amount, monthly payment, and term, the rate is found by solving the standard payment formula for r. There is no closed-form solution, so calculators find it numerically by testing rates until the formula's payment matches yours.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is the result the same as APR?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. This calculator finds the nominal annual rate implied by principal, payment, and term — it assumes payment equals principal and interest only. APR can also include fees, and its methodology varies by country.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does the calculator reject some inputs?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>If your monthly payment multiplied by the number of months is less than the loan amount, the loan would repay less than was borrowed, which implies a negative rate. The calculator flags this as an input error.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if the payments add up to exactly the loan amount?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Then the implied interest rate is 0%. Every payment is pure principal.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use this to check a lender's quoted rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Enter the loan amount, the monthly payment from your offer, and the term. If the result is noticeably higher than the quoted rate, the payment likely includes fees or insurance.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why might my result differ slightly from my lender's rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Lenders round payments to the cent, so the implied rate from a rounded payment can differ by a few thousandths of a percent from the stated rate. Fees or add-on products in the payment cause larger gaps.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does this work for car loans, personal loans and mortgages?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, for any fixed-rate loan with equal monthly installments. It is not designed for interest-only, balloon, or variable-rate loans.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the monthly rate shown in the results?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It is the annual rate divided by 12 — the rate actually applied to your balance each month under the standard convention used throughout CalcyKit.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How accurate is the solved rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The solver converges to far better than 0.0001 percentage points, so any displayed difference comes from rounding in your inputs, not from the method.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/effective-interest-rate-calculator.html" class="related-card">
+        <div class="related-icon">📐</div>
+        <div><div class="related-title">Effective Interest Rate</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-interest-calculator.html" class="related-card">
+        <div class="related-icon">📊</div>
+        <div><div class="related-title">Loan Interest Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/car-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🚗</div>
+        <div><div class="related-title">Car Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box">
+    <h2>🔎 Interest Rate Calculator</h2>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Amount</span>
+        <span class="field-val" id="loanAmtDisplay">$25,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="25000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calcRate()">
+      <input type="range" id="loanSlider" min="1000" max="500000" value="25000" step="500" oninput="syncInput('loanSlider','loanAmount'); calcRate()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Monthly Payment</span>
+        <span class="field-val" id="paymentDisplay">$500.00</span>
+      </div>
+      <input type="number" id="payment" value="500" min="0.01" step="any" inputmode="decimal" oninput="syncSlider('payment','paymentSlider'); calcRate()">
+      <input type="range" id="paymentSlider" min="10" max="10000" value="500" step="5" oninput="syncInput('paymentSlider','payment'); calcRate()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Term (Months)</span>
+        <span class="field-val" id="termDisplay">60 months</span>
+      </div>
+      <input type="number" id="loanTerm" value="60" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calcRate()">
+      <input type="range" id="termSlider" min="1" max="360" value="60" step="1" oninput="syncInput('termSlider','loanTerm'); calcRate()">
+    </div>
+
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+
+    <button class="calc-btn" onclick="calcRate()">Calculate Rate</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Annual Interest Rate</div>
+      <div class="result-main-value" id="rateValue">0%</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Monthly Rate</div><div class="result-item-val" id="monthlyRateVal">0%</div></div>
+        <div><div class="result-item-label">Total Interest</div><div class="result-item-val negative" id="interestVal">$0</div></div>
+        <div><div class="result-item-label">Total Payment</div><div class="result-item-val" id="totalVal">$0</div></div>
+        <div><div class="result-item-label">Interest %</div><div class="result-item-val" id="interestPct">0%</div></div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>Principal <strong id="legendPrincipal">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest <strong id="legendInterest">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Interest Rate Calculator — inline, standalone =====
+  // C — ENGINE EXTENSION: solve the amortizing payment formula for the rate.
+  // Payment is strictly increasing in the monthly rate, so bisection on
+  // r in [0, 1] converges to a unique root.
+
+  const DEFAULTS = { loanAmount: 25000, payment: 500, loanTerm: 60 };
+
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function updateDisplays() {
+    const loan = parseFloat(document.getElementById('loanAmount').value);
+    const pay = parseFloat(document.getElementById('payment').value);
+    const term = parseFloat(document.getElementById('loanTerm').value);
+    document.getElementById('loanAmtDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('paymentDisplay').textContent = isFinite(pay) ? fmtD(pay) : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+
+  function validateInputs(P, pay, n) {
+    if (document.getElementById('loanAmount').value.trim() === '') return 'Please enter a loan amount.';
+    if (isNaN(P) || !isFinite(P)) return 'Loan amount must be a valid number.';
+    if (P <= 0) return 'Please enter a loan amount greater than 0.';
+    if (document.getElementById('payment').value.trim() === '') return 'Please enter a monthly payment.';
+    if (isNaN(pay) || !isFinite(pay)) return 'Monthly payment must be a valid number.';
+    if (pay <= 0) return 'Please enter a monthly payment greater than 0.';
+    if (document.getElementById('loanTerm').value.trim() === '') return 'Please enter a loan term in months.';
+    if (isNaN(n) || !isFinite(n)) return 'Loan term must be a valid number.';
+    if (n <= 0 || Math.floor(n) !== n) return 'Loan term must be a whole number of months greater than 0.';
+    if (n > 600) return 'Loan term must be 600 months or fewer.';
+    if (pay * n < P - 1e-9) return 'Your payments would total less than the loan amount, which implies a negative interest rate. Please check the payment and term.';
+    return null;
+  }
+
+  function paymentFor(P, r, n) {
+    if (r === 0) return P / n;
+    const g = Math.pow(1 + r, n);
+    return P * r * g / (g - 1);
+  }
+
+  function solveMonthlyRate(P, pay, n) {
+    if (Math.abs(pay * n - P) <= 1e-9) return 0;
+    let lo = 0, hi = 1;                       // monthly rate up to 100%
+    if (paymentFor(P, hi, n) < pay) return null;   // implied rate above 1200% a year
+    for (let i = 0; i < 200; i++) {
+      const mid = (lo + hi) / 2;
+      if (paymentFor(P, mid, n) < pay) lo = mid; else hi = mid;
+    }
+    return (lo + hi) / 2;
+  }
+
+  function calcRate() {
+    updateDisplays();
+    const P = parseFloat(document.getElementById('loanAmount').value);
+    const pay = parseFloat(document.getElementById('payment').value);
+    const n = parseFloat(document.getElementById('loanTerm').value);
+
+    const errorMsg = validateInputs(P, pay, n);
+    if (errorMsg) { showError(errorMsg); return; }
+    clearError();
+
+    const r = solveMonthlyRate(P, pay, n);
+    if (r === null || !isFinite(r)) {
+      showError('The implied interest rate is too extreme to calculate. Please check the payment and term.');
+      return;
+    }
+
+    const annual = r * 12 * 100;
+    const total = pay * n;
+    const interest = Math.max(total - P, 0);
+    const pct = total > 0 ? interest / total * 100 : 0;
+
+    document.getElementById('rateValue').textContent = annual.toFixed(4) + '%';
+    document.getElementById('monthlyRateVal').textContent = (r * 100).toFixed(4) + '%';
+    document.getElementById('interestVal').textContent = fmt(interest);
+    document.getElementById('totalVal').textContent = fmt(total);
+    document.getElementById('interestPct').textContent = pct.toFixed(1) + '%';
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(interest);
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut(P, interest);
+  }
+
+  function drawDonut(principal, interest) {
+    const canvas = document.getElementById('donut');
+    const ctx = canvas.getContext('2d');
+    const total = principal + interest;
+    const cx = 45, cy = 45, r = 38, lineW = 10;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    const a = (principal / total) * 2 * Math.PI;
+    ctx.beginPath(); ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + a); ctx.strokeStyle = '#3B82F6'; ctx.lineWidth = lineW; ctx.stroke();
+    ctx.beginPath(); ctx.arc(cx, cy, r, -Math.PI / 2 + a, -Math.PI / 2 + 2 * Math.PI); ctx.strokeStyle = '#EF4444'; ctx.lineWidth = lineW; ctx.stroke();
+  }
+
+  function resetCalc() {
+    document.getElementById('loanAmount').value = DEFAULTS.loanAmount;
+    document.getElementById('payment').value = DEFAULTS.payment;
+    document.getElementById('loanTerm').value = DEFAULTS.loanTerm;
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('paymentSlider').value = DEFAULTS.payment;
+    document.getElementById('termSlider').value = DEFAULTS.loanTerm;
+    clearError();
+    calcRate();
+  }
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+
+  window.addEventListener('load', calcRate);
+</script>
+
+</body>
+</html>

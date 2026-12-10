@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Restructuring Calculator – Lower Payments, Grace Period & Total Cost | CalcyKit</title>
+<meta name="description" content="Free loan restructuring calculator. Model a lower rate, longer term, grace period and arrears to see your new payment, monthly relief and the extra cost — no signup required.">
+<meta name="keywords" content="loan restructuring calculator, loan restructure calculator, payment holiday calculator, loan modification calculator, restructure debt calculator, forbearance calculator">
+<link rel="canonical" href="https://calcykit.com/finance/loan-restructuring-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Restructuring Calculator – CalcyKit">
+<meta property="og:description" content="See what a loan restructure does to your payment and total cost. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-restructuring-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Restructuring Calculator",
+  "url": "https://calcykit.com/finance/loan-restructuring-calculator.html",
+  "description": "Free loan restructuring calculator. Model a lower rate, longer term, grace period and arrears to see your new payment, monthly relief and the extra cost — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is loan restructuring?", "acceptedAnswer": { "@type": "Answer", "text": "Loan restructuring means changing the terms of an existing loan, such as the rate, term or payment schedule, usually to make repayment easier when a borrower is in financial difficulty." } },
+    { "@type": "Question", "name": "What is the difference between loan restructuring and refinancing?", "acceptedAnswer": { "@type": "Answer", "text": "Restructuring changes the terms of your existing loan with the same lender, often because of hardship. Refinancing replaces the loan with a new one, often from a different lender, usually to get a better rate." } },
+    { "@type": "Question", "name": "Will restructuring lower my monthly payment?", "acceptedAnswer": { "@type": "Answer", "text": "Usually yes, through a longer term, a lower rate or a grace period. The calculator shows the monthly relief for the terms you enter." } },
+    { "@type": "Question", "name": "Does restructuring cost more in total?", "acceptedAnswer": { "@type": "Answer", "text": "Often yes. A longer term and interest added during a grace period raise total interest. The calculator shows the extra cost, including any fee." } },
+    { "@type": "Question", "name": "What is a grace period or payment holiday?", "acceptedAnswer": { "@type": "Answer", "text": "It is a period during which you pay nothing or only interest. Depending on the lender, the interest is either added to the balance or paid monthly." } },
+    { "@type": "Question", "name": "What does it mean to capitalize interest?", "acceptedAnswer": { "@type": "Answer", "text": "Capitalizing interest means adding unpaid interest to the loan balance, so interest is charged on it afterward. It makes the loan more expensive than paying the interest monthly." } },
+    { "@type": "Question", "name": "What are arrears?", "acceptedAnswer": { "@type": "Answer", "text": "Arrears are missed or overdue payments. In some restructurings they are added to the balance and repaid over the new term." } },
+    { "@type": "Question", "name": "Does restructuring affect my credit?", "acceptedAnswer": { "@type": "Answer", "text": "It can. How a restructuring is reported depends on the lender and local rules. Ask your lender before you agree." } },
+    { "@type": "Question", "name": "Does this calculator know my lender's restructuring rules?", "acceptedAnswer": { "@type": "Answer", "text": "No. Rules, eligibility and fees vary by lender, loan type and country. The calculator models only the terms you enter." } },
+    { "@type": "Question", "name": "What if I just need a lower payment for a few months?", "acceptedAnswer": { "@type": "Answer", "text": "Ask about a temporary reduction or a grace period. You can model it here by setting the grace period and the term you were offered." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Restructuring Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Restructuring Calculator</h1>
+  <p class="page-intro">Model a lower rate, longer term or payment holiday on your loan to see the new payment, the monthly relief and the extra cost, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Restructuring Calculator?</h2>
+    <p>Loan restructuring means changing the terms of an existing loan, usually because the borrower is struggling to keep up with the payments. Common changes are a <strong>lower interest rate</strong>, a <strong>longer term</strong>, a <strong>payment holiday</strong> (also called a grace period, moratorium or forbearance) and adding missed payments, or <strong>arrears</strong>, to the balance. Each change lowers the payment now but usually raises the total interest over the life of the loan. This calculator shows both sides of that trade-off for the terms you enter.</p>
+
+    <h2>How Does the Loan Restructuring Calculator Work?</h2>
+    <p>You enter your current loan (balance, rate and remaining months) and any arrears. Then you enter the restructured terms you have been offered or want to ask for: a new rate, a new total term, a grace period and the restructuring fee. The calculator works out your current payment and the restructured payment, then compares the total interest. During a grace period you can choose whether interest <strong>is added to the balance</strong> (capitalized) or <strong>paid monthly</strong> as interest-only payments. After the grace period the balance is repaid in equal payments over the rest of the new term.</p>
+    <p><strong>Important:</strong> restructuring rules, eligibility and fees are set by your lender and by local law, and they differ widely. This calculator does not know them. It only models the numbers you type in, so use it to understand an offer or prepare for a conversation with your lender.</p>
+
+    <h2>How to Use the Loan Restructuring Calculator</h2>
+    <ol>
+      <li>Enter your <strong>current loan balance</strong>, <strong>interest rate</strong> and <strong>remaining months</strong>.</li>
+      <li>Enter any <strong>arrears</strong> (missed payments) that would be added to the balance. Use 0 if none.</li>
+      <li>Enter the <strong>new rate</strong> and the <strong>new total term in months</strong>, including any grace period.</li>
+      <li>Enter the <strong>grace period</strong> in months (0 for none) and choose how interest is handled during it.</li>
+      <li>Enter any <strong>restructuring fee</strong> and click <strong>Calculate Restructuring</strong>.</li>
+    </ol>
+
+    <h2>Loan Restructuring Formulas</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>New payment = B' × i × (1 + i)ᵐ ÷ ((1 + i)ᵐ − 1)</code>
+      <div class="formula-vars">
+        <p><span>B'</span> = Balance + arrears (+ interest added during the grace period, if capitalized)</p>
+        <p><span>i</span> = new monthly rate (annual rate ÷ 12)</p>
+        <p><span>m</span> = new total term − grace period months</p>
+        <p><span>Extra cost</span> = (Interest on restructured loan − Interest on current loan) + Fee</p>
+      </div>
+    </div>
+    <p>At a 0% rate the payment is simply the balance divided by the months.</p>
+
+    <h2>Example Calculation</h2>
+    <p>A loan balance of 100,000 at 9% with 120 months left, plus 3,000 of arrears. The restructured terms are 7% over 180 months in total, a 6-month grace period and a 500 fee. The current payment is 1,266.76 and the remaining interest is 52,010.76:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>Interest added to balance</th><th>Interest paid during grace</th></tr></thead>
+      <tbody>
+        <tr><td>Interest during grace period</td><td>3,657.98</td><td>3,604.98</td></tr>
+        <tr><td>Balance after grace period</td><td>106,657.98</td><td>103,000.00</td></tr>
+        <tr><td>New payment (174 months)</td><td>977.45</td><td>943.92</td></tr>
+        <tr><td>Monthly relief</td><td>289.31</td><td>322.84</td></tr>
+        <tr><td>Total interest, restructured</td><td>67,075.35</td><td>64,848.26</td></tr>
+        <tr><td class="highlight">Extra cost incl. fee</td><td class="highlight">15,564.59</td><td class="highlight">13,337.50</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>The restructure frees up about 290 to 320 a month, and costs about 13,000 to 16,000 more over the life of the loan. Whether that is worth it depends on how much you need the relief right now.</p>
+
+    <h2>Questions to Ask Your Lender</h2>
+    <ul>
+      <li>Is the interest during the grace period added to the balance or paid monthly?</li>
+      <li>Are there restructuring fees, and are they added to the loan?</li>
+      <li>How will the restructuring be reported to credit bureaus?</li>
+      <li>Is the new rate fixed, and for how long?</li>
+      <li>Are there other options, such as a temporary payment reduction or a refinance?</li>
+    </ul>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>Contact your lender early. Options and rules vary by lender, loan type and country, and this calculator cannot tell you what you qualify for.</li>
+      <li>It models fixed rates and equal payments after the grace period. Late fees, penalty interest and tax effects are not included.</li>
+      <li>Results are estimates for comparison, not financial or legal advice. A free debt counselling service in your area may also help.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is loan restructuring?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Loan restructuring means changing the terms of an existing loan, such as the rate, term or payment schedule, usually to make repayment easier when a borrower is in financial difficulty.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the difference between loan restructuring and refinancing?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Restructuring changes the terms of your existing loan with the same lender, often because of hardship. Refinancing replaces the loan with a new one, often from a different lender, usually to get a better rate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Will restructuring lower my monthly payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Usually yes, through a longer term, a lower rate or a grace period. The calculator shows the monthly relief for the terms you enter.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does restructuring cost more in total?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Often yes. A longer term and interest added during a grace period raise total interest. The calculator shows the extra cost, including any fee.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is a grace period or payment holiday?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It is a period during which you pay nothing or only interest. Depending on the lender, the interest is either added to the balance or paid monthly.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What does it mean to capitalize interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Capitalizing interest means adding unpaid interest to the loan balance, so interest is charged on it afterward. It makes the loan more expensive than paying the interest monthly.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What are arrears?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Arrears are missed or overdue payments. In some restructurings they are added to the balance and repaid over the new term.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does restructuring affect my credit?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It can. How a restructuring is reported depends on the lender and local rules. Ask your lender before you agree.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does this calculator know my lender's restructuring rules?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. Rules, eligibility and fees vary by lender, loan type and country. The calculator models only the terms you enter.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if I just need a lower payment for a few months?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Ask about a temporary reduction or a grace period. You can model it here by setting the grace period and the term you were offered.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-refinancing-calculator.html" class="related-card">
+        <div class="related-icon">🔄</div>
+        <div><div class="related-title">Loan Refinancing</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-term-calculator.html" class="related-card">
+        <div class="related-icon">⏳</div>
+        <div><div class="related-title">Loan Term Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-eligibility-calculator.html" class="related-card">
+        <div class="related-icon">✅</div>
+        <div><div class="related-title">Loan Eligibility</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/total-cost-of-loan-calculator.html" class="related-card">
+        <div class="related-icon">🧾</div>
+        <div><div class="related-title">Total Cost of Loan</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated November 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>🧩 Loan Restructuring Calculator</h2>
+    <div class="field-label" style="margin:0.25rem 0 0.75rem; font-weight:700;">Your current loan</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="balance">Current Loan Balance</label></span>
+        <span class="field-val" id="balDisplay">$100,000</span>
+      </div>
+      <input type="number" id="balance" value="100000" min="1" step="any" inputmode="decimal" oninput="syncSlider('balance','balSlider'); calc()">
+      <input type="range" id="balSlider" min="1000" max="2000000" value="100000" step="1000" aria-label="Current Loan Balance slider" oninput="syncInput('balSlider','balance'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="arrears">Arrears to Add to the Balance</label></span>
+      </div>
+      <input type="number" id="arrears" value="3000" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="oldRate">Current Interest Rate (%)</label></span>
+      </div>
+      <input type="number" id="oldRate" value="9" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="oldMonths">Remaining Months</label></span>
+      </div>
+      <input type="number" id="oldMonths" value="120" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="field-label" style="margin:0.5rem 0 0.75rem; font-weight:700;">Restructured terms</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="newRate">New Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">7.00%</span>
+      </div>
+      <input type="number" id="newRate" value="7" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('newRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="7" step="0.1" aria-label="New Interest Rate (%) slider" oninput="syncInput('rateSlider','newRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="newMonths">New Total Term (Months, including grace)</label></span>
+      </div>
+      <input type="number" id="newMonths" value="180" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="grace">Grace Period (Months)</label></span>
+      </div>
+      <input type="number" id="grace" value="6" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="graceMode">During the Grace Period</label></span></div>
+      <select id="graceMode" onchange="calc()"><option value="capitalize" selected>Interest is added to the balance</option><option value="interest">Interest is paid monthly</option></select>
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="fee">Restructuring Fee</label></span>
+      </div>
+      <input type="number" id="fee" value="500" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate Restructuring</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Monthly Relief</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Current Payment</div><div class="result-item-val" id="oldPay">$0</div></div>
+        <div><div class="result-item-label">New Payment</div><div class="result-item-val" id="newPay">$0</div></div>
+        <div><div class="result-item-label" id="graceLabel">Grace Period Payment</div><div class="result-item-val" id="gracePay">$0</div></div>
+        <div><div class="result-item-label">Balance After Grace</div><div class="result-item-val" id="balAfter">$0</div></div>
+        <div><div class="result-item-label">Interest: Current Loan</div><div class="result-item-val negative" id="oldInt">$0</div></div>
+        <div><div class="result-item-label">Interest: Restructured</div><div class="result-item-val negative" id="newInt">$0</div></div>
+        <div><div class="result-item-label">Extra Interest</div><div class="result-item-val" id="extraInt">$0</div></div>
+        <div><div class="result-item-label">Total Extra Cost + Fee</div><div class="result-item-val" id="extraCost">$0</div></div>
+      </div>
+      <p id="advice" style="margin-top:1rem; font-size:0.88rem; line-height:1.5;"></p>
+      <p style="margin-top:0.6rem; font-size:0.8rem; opacity:0.8;">Estimate only. Rules and fees vary by lender. Check with your lender.</p>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Restructuring Calculator — inline, standalone =====
+  // Models only user-entered terms. Grace months: interest capitalized or paid monthly.
+  // After grace: level payment on the balance over (new term - grace) months. Cent-level walks.
+
+  const DEFAULTS = { balance: 100000, arrears: 3000, oldRate: 9, oldMonths: 120, newRate: 7, newMonths: 180, grace: 6, graceMode: 'capitalize', fee: 500 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const b = num('balance'), r = num('newRate');
+    document.getElementById('balDisplay').textContent = isFinite(b) ? fmt(b) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(r) ? r.toFixed(2) + '%' : '—';
+  }
+  function walk(Pc, i, payC, nS) {
+    let bal = Pc, m = 0, it = 0;
+    while (bal > 0) {
+      m++;
+      const intr = Math.round(bal * i);
+      const pay = (m === nS) ? bal + intr : Math.min(payC, bal + intr);
+      bal = bal + intr - pay; it += intr;
+      if (m > 6000) return null;
+    }
+    return { months: m, interest: it };
+  }
+  function calc() {
+    updateDisplays();
+    const ids = ['balance', 'arrears', 'oldRate', 'oldMonths', 'newRate', 'newMonths', 'grace', 'fee'];
+    for (const id of ids) {
+      if (blank(id)) return showError('Please fill in every field (use 0 where it does not apply).');
+      if (isNaN(num(id)) || !isFinite(num(id))) return showError('All fields must be valid numbers.');
+    }
+    const B = num('balance'), arr = num('arrears'), ro = num('oldRate'), no = num('oldMonths'), rn = num('newRate'), nn = num('newMonths'), g = num('grace'), fee = num('fee');
+    const cap = document.getElementById('graceMode').value === 'capitalize';
+    if (B <= 0) return showError('Please enter a loan balance greater than 0.');
+    if (arr < 0 || fee < 0) return showError('Arrears and fee cannot be negative.');
+    if (ro < 0 || ro > 100 || rn < 0 || rn > 100) return showError('Interest rates must be between 0% and 100%.');
+    if (Math.floor(no) !== no || no < 1 || no > 1200) return showError('Remaining months must be a whole number from 1 to 1200.');
+    if (Math.floor(nn) !== nn || nn < 1 || nn > 1200) return showError('New total term must be a whole number of months from 1 to 1200.');
+    if (Math.floor(g) !== g || g < 0 || g > 120) return showError('Grace period must be a whole number of months from 0 to 120.');
+    if (g >= nn) return showError('The grace period must be shorter than the new total term.');
+    const io = ro / 1200, inn = rn / 1200, amort = nn - g;
+    if ((io > 0 && !isFinite(Math.pow(1 + io, no))) || (inn > 0 && !isFinite(Math.pow(1 + inn, amort)))) return showError('This combination of rate and term is too extreme to calculate reliably.');
+    const Bc = Math.round(B * 100), Ac = Math.round(arr * 100);
+    const oldPayC = Math.round(pmtRate(B, io, no) * 100);
+    const wo = walk(Bc, io, oldPayC, no);
+    let bal = Bc + Ac, graceInt = 0, graceOnlyC = 0;
+    for (let k = 0; k < g; k++) {
+      const intr = Math.round(bal * inn);
+      graceInt += intr;
+      if (cap) bal += intr; else if (k === 0) graceOnlyC = intr;
+    }
+    const newPayC = Math.round(pmtRate(bal / 100, inn, amort) * 100);
+    if (!(oldPayC > 0) || !(newPayC > 0) || !wo) return showError('Unable to calculate with these values. Please check your inputs.');
+    const wn = walk(bal, inn, newPayC, amort);
+    if (!wn) return showError('Unable to calculate with these values. Please check your inputs.');
+    clearError();
+    const relief = (oldPayC - newPayC) / 100;
+    const totalNew = (graceInt + wn.interest) / 100, totalOld = wo.interest / 100;
+    document.getElementById('mainValue').textContent = (relief < 0 ? '-' : '') + fmtD(Math.abs(relief));
+    document.getElementById('oldPay').textContent = fmtD(oldPayC / 100);
+    document.getElementById('newPay').textContent = fmtD(newPayC / 100);
+    document.getElementById('graceLabel').textContent = g === 0 ? 'Grace Period Payment' : (cap ? 'Payment During Grace' : 'Interest-Only Payment');
+    document.getElementById('gracePay').textContent = g === 0 ? 'n/a' : (cap ? '$0.00' : fmtD(graceOnlyC / 100));
+    document.getElementById('balAfter').textContent = fmtD(bal / 100);
+    document.getElementById('oldInt').textContent = fmtD(totalOld);
+    document.getElementById('newInt').textContent = fmtD(totalNew);
+    document.getElementById('extraInt').textContent = (totalNew - totalOld < 0 ? '-' : '') + fmtD(Math.abs(totalNew - totalOld));
+    const extra = totalNew - totalOld + fee;
+    document.getElementById('extraCost').textContent = (extra < 0 ? '-' : '') + fmtD(Math.abs(extra));
+    let msg;
+    if (relief > 0 && extra > 0) msg = 'The restructure lowers your monthly payment by ' + fmtD(relief) + ' but costs ' + fmtD(extra) + ' more over the life of the loan, including the fee. It helps cash flow now, so use it if you need the relief, and consider overpaying later when you can.';
+    else if (relief > 0) msg = 'The restructure lowers your payment by ' + fmtD(relief) + ' and also costs less in total (' + fmtD(-extra) + ' saved). Check that the terms are realistic with your lender.';
+    else if (extra < 0) msg = 'The payment would be higher by ' + fmtD(-relief) + ', but the total cost is lower by ' + fmtD(-extra) + '.';
+    else msg = 'These terms do not lower your payment and cost more overall. Try a longer term, a lower rate or a grace period.';
+    document.getElementById('advice').textContent = msg;
+    document.getElementById('resultBox').style.display = 'block';
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('balSlider').value = DEFAULTS.balance;
+    document.getElementById('rateSlider').value = DEFAULTS.newRate;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

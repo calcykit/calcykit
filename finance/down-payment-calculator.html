@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Down Payment Calculator – Down Payment & Loan Deposit | CalcyKit</title>
+<meta name="description" content="Free down payment and loan deposit calculator. Enter a percentage or an amount, add a trade-in, and see your cash up front, loan amount and loan-to-value — no signup required.">
+<meta name="keywords" content="down payment calculator, loan deposit calculator, deposit calculator, home down payment, car down payment">
+<link rel="canonical" href="https://calcykit.com/finance/down-payment-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Down Payment Calculator – CalcyKit">
+<meta property="og:description" content="Calculate your down payment or loan deposit and the loan you will need. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/down-payment-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Down Payment Calculator",
+  "url": "https://calcykit.com/finance/down-payment-calculator.html",
+  "description": "Free down payment and loan deposit calculator. Enter a percentage or an amount, add a trade-in, and see your cash up front, loan amount and loan-to-value — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is the difference between a down payment and a deposit?", "acceptedAnswer": { "@type": "Answer", "text": "They mean the same thing: the cash you pay up front toward a purchase, which reduces the amount you borrow. 'Down payment' is the common US term; 'deposit' or 'loan deposit' is common in the UK, Australia and elsewhere." } },
+    { "@type": "Question", "name": "How is a down payment amount calculated?", "acceptedAnswer": { "@type": "Answer", "text": "Multiply the purchase price by the down payment percentage: Down Payment = Price \u00d7 Percentage. In reverse, divide your down payment by the price to find the percentage." } },
+    { "@type": "Question", "name": "How much should I put down on a home?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the loan program, your savings and your goals. Conventional loans commonly allow from about 3% to 20% or more, and 20% often avoids private mortgage insurance." } },
+    { "@type": "Question", "name": "Does a trade-in reduce my down payment?", "acceptedAnswer": { "@type": "Answer", "text": "It reduces the amount you need to finance alongside your down payment. In this calculator both the down payment and the trade-in are subtracted from the price to find your loan amount." } },
+    { "@type": "Question", "name": "What is the minimum down payment?", "acceptedAnswer": { "@type": "Answer", "text": "It varies by lender and program. Some loans allow very low or even no down payment for qualified borrowers, while others require 10% or more. Check with your lender for current requirements." } },
+    { "@type": "Question", "name": "Does a larger down payment lower my interest rate?", "acceptedAnswer": { "@type": "Answer", "text": "A larger down payment lowers your loan-to-value ratio, which can qualify you for better terms and may reduce or remove mortgage insurance. Rates still depend on the lender and your credit." } },
+    { "@type": "Question", "name": "What is loan-to-value (LTV)?", "acceptedAnswer": { "@type": "Answer", "text": "LTV is the loan amount divided by the purchase price or value, shown as a percentage. A lower LTV means more equity from day one and generally less risk for the lender." } },
+    { "@type": "Question", "name": "Can my down payment come from a gift?", "acceptedAnswer": { "@type": "Answer", "text": "Many lenders allow gifted funds with documentation, but rules differ by lender and program, so confirm with yours." } },
+    { "@type": "Question", "name": "Can I use this calculator for a car purchase?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The same down-payment and trade-in arithmetic applies to vehicles and other financed purchases." } },
+    { "@type": "Question", "name": "Why does the calculator reject some combinations?", "acceptedAnswer": { "@type": "Answer", "text": "The down payment plus trade-in cannot exceed the purchase price, because there would be nothing left to borrow. Percentages must be between 0 and 100." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Down Payment Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Down Payment Calculator (Loan Deposit)</h1>
+  <p class="page-intro">Work out your down payment — or loan deposit — as a percentage or an amount, and see the loan you will need after any trade-in. Free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Down Payment (or Loan Deposit) Calculator?</h2>
+    <p>A down payment calculator works out how much cash you need to put toward a purchase up front, and how much you will have to borrow for the rest. In the US it is called a <strong>down payment</strong>; in the UK, Australia and many other countries the same thing is called a <strong>deposit</strong> or <strong>loan deposit</strong>. This calculator handles both: enter the down payment as a percentage of the price, or as a fixed amount, and add any trade-in or other contribution you have.</p>
+
+    <h2>How Does the Down Payment Calculator Work?</h2>
+    <p>In percentage mode the calculator multiplies the purchase price by your down payment percentage to get the cash amount. In amount mode it divides your down payment by the price to show what percentage it represents. Either way, it then subtracts the down payment and any trade-in value from the price to arrive at the loan amount you would need to finance, and shows the loan-to-value ratio that results.</p>
+
+    <h2>How to Use the Down Payment Calculator</h2>
+    <ol>
+      <li>Enter the <strong>purchase price</strong> of the home, car or other asset.</li>
+      <li>Choose whether to enter your down payment (deposit) as a <strong>percentage</strong> or as an <strong>amount</strong>, and enter it.</li>
+      <li>Enter a <strong>trade-in or other contribution</strong> if you have one (0 if not).</li>
+      <li>Click <strong>Calculate</strong> to see the down payment, total cash up front, loan amount and loan-to-value ratio.</li>
+    </ol>
+
+    <h2>Down Payment Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Down Payment = Price × % &nbsp;|&nbsp; Loan = Price − Down Payment − Trade-In &nbsp;|&nbsp; LTV = Loan ÷ Price</code>
+      <div class="formula-vars">
+        <p><span>Price</span> = The full purchase price of the asset</p>
+        <p><span>%</span> = Down payment as a share of price (or Down Payment ÷ Price, in amount mode)</p>
+        <p><span>Trade-In</span> = Trade-in value or other cash contribution applied to the purchase</p>
+        <p><span>LTV</span> = Loan-to-value ratio</p>
+      </div>
+    </div>
+    <p>Typical conventional mortgage down payments run from 5% to 20%, and 20% often avoids private mortgage insurance. Requirements vary by lender and loan program, so check with yours.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose you buy a $400,000 home with a 20% down payment and a $10,000 trade-in or other contribution:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Parameter</th><th>Value</th></tr></thead>
+      <tbody>
+        <tr><td>Purchase Price</td><td>$400,000</td></tr>
+        <tr><td>Down Payment (20%)</td><td>$80,000.00</td></tr>
+        <tr><td>Trade-In / Other Contribution</td><td>$10,000</td></tr>
+        <tr><td>Total Cash and Trade-In Up Front</td><td>$90,000</td></tr>
+        <tr><td class="highlight">Loan Amount</td><td class="highlight">$310,000.00</td></tr>
+        <tr><td>Loan-to-Value</td><td>77.50%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>In amount mode, putting $52,500 down on a $350,000 purchase shows a 15.00% down payment and a $297,500 loan.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use it at the start of any major purchase. Homebuyers see how much savings they need at 5%, 10% or 20% down, and how each choice changes the loan. Car buyers see how a trade-in reduces the amount financed. Anyone told to "put down a deposit of X" can switch to amount mode to find out what percentage that is and what it leaves to borrow.</p>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is the difference between a down payment and a deposit?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>They mean the same thing: the cash you pay up front toward a purchase, which reduces the amount you borrow. 'Down payment' is the common US term; 'deposit' or 'loan deposit' is common in the UK, Australia and elsewhere.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is a down payment amount calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Multiply the purchase price by the down payment percentage: Down Payment = Price × Percentage. In reverse, divide your down payment by the price to find the percentage.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much should I put down on a home?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It depends on the loan program, your savings and your goals. Conventional loans commonly allow from about 3% to 20% or more, and 20% often avoids private mortgage insurance.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a trade-in reduce my down payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It reduces the amount you need to finance alongside your down payment. In this calculator both the down payment and the trade-in are subtracted from the price to find your loan amount.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the minimum down payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It varies by lender and program. Some loans allow very low or even no down payment for qualified borrowers, while others require 10% or more. Check with your lender for current requirements.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a larger down payment lower my interest rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A larger down payment lowers your loan-to-value ratio, which can qualify you for better terms and may reduce or remove mortgage insurance. Rates still depend on the lender and your credit.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is loan-to-value (LTV)?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>LTV is the loan amount divided by the purchase price or value, shown as a percentage. A lower LTV means more equity from day one and generally less risk for the lender.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can my down payment come from a gift?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Many lenders allow gifted funds with documentation, but rules differ by lender and program, so confirm with yours.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use this calculator for a car purchase?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. The same down-payment and trade-in arithmetic applies to vehicles and other financed purchases.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does the calculator reject some combinations?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The down payment plus trade-in cannot exceed the purchase price, because there would be nothing left to borrow. Percentages must be between 0 and 100.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-to-value-calculator.html" class="related-card">
+        <div class="related-icon">🏠</div>
+        <div><div class="related-title">LTV Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/car-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🚗</div>
+        <div><div class="related-title">Car Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-affordability-calculator.html" class="related-card">
+        <div class="related-icon">🧮</div>
+        <div><div class="related-title">Loan Affordability</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>💰 Down Payment / Deposit Calculator</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="price">Purchase Price</label></span>
+        <span class="field-val" id="priceDisplay">$400,000</span>
+      </div>
+      <input type="number" id="price" value="400000" min="1" step="any" inputmode="decimal" oninput="syncSlider('price','priceSlider'); calc()">
+      <input type="range" id="priceSlider" min="1000" max="2000000" value="400000" step="1000" aria-label="Purchase Price slider" oninput="syncInput('priceSlider','price'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="method">Enter Down Payment (Deposit) As</label></span></div>
+      <select id="method" onchange="setMethod()"><option value="pct" selected>Percentage of price</option><option value="amt">Amount</option></select>
+    </div>
+    <div id="pctWrap">
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="downPct">Down Payment (%)</label></span>
+        <span class="field-val" id="pctDisplay">20.0%</span>
+      </div>
+      <input type="number" id="downPct" value="20" min="0" step="0.5" inputmode="decimal" oninput="syncSlider('downPct','pctSlider'); calc()">
+      <input type="range" id="pctSlider" min="0" max="100" value="20" step="1" aria-label="Down Payment (%) slider" oninput="syncInput('pctSlider','downPct'); calc()">
+    </div>
+    </div>
+    <div id="amtWrap" hidden>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="downAmt">Down Payment Amount</label></span>
+        <span class="field-val" id="amtDisplay">$80,000</span>
+      </div>
+      <input type="number" id="downAmt" value="80000" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="tradeIn">Trade-In / Other Contribution</label></span>
+        <span class="field-val" id="tradeDisplay">$10,000</span>
+      </div>
+      <input type="number" id="tradeIn" value="10000" min="0" step="any" inputmode="decimal" oninput="syncSlider('tradeIn','tradeSlider'); calc()">
+      <input type="range" id="tradeSlider" min="0" max="200000" value="10000" step="500" aria-label="Trade-In / Other Contribution slider" oninput="syncInput('tradeSlider','tradeIn'); calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Down Payment Amount</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Down Payment %</div><div class="result-item-val" id="pctVal">0%</div></div>
+        <div><div class="result-item-label">Loan Amount</div><div class="result-item-val" id="loanVal">$0</div></div>
+        <div><div class="result-item-label">Total Up Front</div><div class="result-item-val positive" id="upfrontVal">$0</div></div>
+        <div><div class="result-item-label">Loan-to-Value</div><div class="result-item-val" id="ltvVal">0%</div></div>
+      </div>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#10B981"></div>Up Front <strong id="legendDown">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>Loan <strong id="legendLoan">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Down Payment / Loan Deposit Calculator — inline, standalone =====
+  // Merged #15 + #16. Down Payment = Price x %; Loan = Price - Down - Trade-In.
+  const DEFAULTS = { price: 400000, downPct: 20, downAmt: 80000, tradeIn: 10000 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const price = num('price'), pct = num('downPct'), amt = num('downAmt'), trade = num('tradeIn');
+    document.getElementById('priceDisplay').textContent = isFinite(price) ? fmt(price) : '—';
+    document.getElementById('pctDisplay').textContent = isFinite(pct) ? pct.toFixed(1) + '%' : '—';
+    document.getElementById('amtDisplay').textContent = isFinite(amt) ? fmt(amt) : '—';
+    document.getElementById('tradeDisplay').textContent = isFinite(trade) ? fmt(trade) : '—';
+  }
+  function setMethod() {
+    const m = document.getElementById('method').value;
+    document.getElementById('pctWrap').hidden = (m !== 'pct');
+    document.getElementById('amtWrap').hidden = (m !== 'amt');
+    calc();
+  }
+  function calc() {
+    updateDisplays();
+    const method = document.getElementById('method').value;
+    const price = num('price'), trade = num('tradeIn');
+    if (blank('price')) return showError('Please enter a purchase price.');
+    if (isNaN(price) || !isFinite(price)) return showError('Purchase price must be a valid number.');
+    if (price <= 0) return showError('Please enter a purchase price greater than 0.');
+    let down;
+    if (method === 'pct') {
+      const pct = num('downPct');
+      if (blank('downPct')) return showError('Please enter a down payment percentage.');
+      if (isNaN(pct) || !isFinite(pct)) return showError('Down payment percentage must be a valid number.');
+      if (pct < 0 || pct > 100) return showError('Down payment percentage must be between 0 and 100.');
+      down = price * pct / 100;
+    } else {
+      const amt = num('downAmt');
+      if (blank('downAmt')) return showError('Please enter a down payment amount.');
+      if (isNaN(amt) || !isFinite(amt)) return showError('Down payment amount must be a valid number.');
+      if (amt < 0) return showError('Down payment amount cannot be negative.');
+      down = amt;
+    }
+    if (blank('tradeIn')) return showError('Please enter a trade-in or other contribution (0 if none).');
+    if (isNaN(trade) || !isFinite(trade)) return showError('Trade-in value must be a valid number.');
+    if (trade < 0) return showError('Trade-in value cannot be negative.');
+    if (down + trade > price + 1e-9) return showError('The down payment plus trade-in cannot exceed the purchase price.');
+    clearError();
+
+    const loan = Math.max(price - down - trade, 0);
+    const upfront = down + trade;
+    document.getElementById('mainValue').textContent = fmtD(down);
+    document.getElementById('pctVal').textContent = (down / price * 100).toFixed(2) + '%';
+    document.getElementById('loanVal').textContent = fmt(loan);
+    document.getElementById('upfrontVal').textContent = fmt(upfront);
+    document.getElementById('ltvVal').textContent = (loan / price * 100).toFixed(2) + '%';
+    document.getElementById('legendDown').textContent = fmt(upfront);
+    document.getElementById('legendLoan').textContent = fmt(loan);
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: upfront, color: '#10B981' }, { v: loan, color: '#3B82F6' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('priceSlider').value = DEFAULTS.price;
+    document.getElementById('pctSlider').value = DEFAULTS.downPct;
+    document.getElementById('tradeSlider').value = DEFAULTS.tradeIn;
+    document.getElementById('method').value = 'pct';
+    document.getElementById('pctWrap').hidden = false;
+    document.getElementById('amtWrap').hidden = true;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Prepayment, Extra Payment, Early Payoff &amp; Overpayment Calculator | CalcyKit</title>
+<meta name="description" content="Free loan prepayment, extra payment, early payoff and overpayment calculator in one. See how a lump sum, extra monthly payments or overpayments cut your loan term and interest — no signup required.">
+<meta name="keywords" content="loan prepayment calculator, extra payment loan calculator, early loan payoff calculator, loan overpayment calculator, lump sum prepayment calculator, pay off loan early, extra principal payment, mortgage overpayment calculator">
+<link rel="canonical" href="https://calcykit.com/finance/loan-prepayment-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Prepayment Calculator – CalcyKit">
+<meta property="og:description" content="Prepayment, extra payment, early payoff and overpayment calculator in one. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-prepayment-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Prepayment Calculator",
+  "url": "https://calcykit.com/finance/loan-prepayment-calculator.html",
+  "description": "Free loan prepayment, extra payment, early payoff and overpayment calculator in one. See how a lump sum, extra monthly payments or overpayments cut your loan term and interest — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is loan prepayment?", "acceptedAnswer": { "@type": "Answer", "text": "Loan prepayment means paying part or all of a loan ahead of schedule, usually as a lump sum. The money reduces the balance, so less interest is charged in later months." } },
+    { "@type": "Question", "name": "How do I calculate loan prepayment savings?", "acceptedAnswer": { "@type": "Answer", "text": "Enter the loan amount, rate and term, choose the Prepayment tab, and enter the lump sum and the payment number it is paid with. The calculator shows the interest saved and the new payoff time." } },
+    { "@type": "Question", "name": "How much interest will I save by paying extra on a loan?", "acceptedAnswer": { "@type": "Answer", "text": "It depends on the loan size, rate, remaining term and when you pay. Early extra payments save the most because interest is calculated on a larger balance. Enter your numbers on the Extra Payment tab to see the saving." } },
+    { "@type": "Question", "name": "What is an extra payment on a loan?", "acceptedAnswer": { "@type": "Answer", "text": "An extra payment is any amount you pay on top of the required installment, either every month or once a year. It goes to the principal balance and shortens the loan." } },
+    { "@type": "Question", "name": "How do I pay off my loan early?", "acceptedAnswer": { "@type": "Answer", "text": "Pay more than the required payment, make lump-sum payments when you can, or use the Early Payoff tab to find the monthly extra that clears the loan by your target date." } },
+    { "@type": "Question", "name": "How much extra do I need to pay each month to pay off a loan early?", "acceptedAnswer": { "@type": "Answer", "text": "Use the Early Payoff tab. Enter the number of months you want the loan to last and the calculator finds the smallest extra monthly amount that achieves it." } },
+    { "@type": "Question", "name": "What is a loan overpayment?", "acceptedAnswer": { "@type": "Answer", "text": "An overpayment is any amount you pay above your contractual monthly payment. The term is common in the UK and Ireland for mortgages and loans." } },
+    { "@type": "Question", "name": "What is the difference between prepayment, extra payment and overpayment?", "acceptedAnswer": { "@type": "Answer", "text": "They all mean paying more than required. Prepayment usually means a one-time lump sum, extra payment usually means a regular additional amount, and overpayment is the term many lenders use for either. The Overpayment tab combines a monthly and a one-off amount." } },
+    { "@type": "Question", "name": "Does the extra payment reduce the principal or the next payment?", "acceptedAnswer": { "@type": "Answer", "text": "This calculator assumes it reduces the principal right away and your regular payment stays the same, so the loan ends sooner. Some lenders apply extra money differently, so confirm with yours." } },
+    { "@type": "Question", "name": "Is there a penalty for paying a loan off early?", "acceptedAnswer": { "@type": "Answer", "text": "Some loans have prepayment penalties or early repayment charges, especially in the first years, and some lenders cap how much you can overpay each year without a fee. Check your loan agreement before paying extra." } },
+    { "@type": "Question", "name": "When should I make a lump-sum prepayment?", "acceptedAnswer": { "@type": "Answer", "text": "As early as possible. The sooner the balance falls, the more interest you avoid. Enter different payment numbers on the Prepayment tab to compare." } },
+    { "@type": "Question", "name": "Is it better to pay extra monthly or yearly?", "acceptedAnswer": { "@type": "Answer", "text": "Monthly extra payments usually save slightly more than the same total paid once a year, because the balance falls sooner." } },
+    { "@type": "Question", "name": "Should I pay off my loan early or invest the money?", "acceptedAnswer": { "@type": "Answer", "text": "Compare the loan's interest rate with the return you could reasonably expect elsewhere, and keep an emergency fund first. A high loan rate makes extra payments more attractive." } },
+    { "@type": "Question", "name": "Does paying extra shorten the term or lower the payment?", "acceptedAnswer": { "@type": "Answer", "text": "In this calculator the payment stays the same and the term gets shorter, which saves the most interest. Some lenders let you choose to lower the payment instead." } },
+    { "@type": "Question", "name": "Is this the same as the Loan Payoff Calculator?", "acceptedAnswer": { "@type": "Answer", "text": "The Loan Payoff Calculator starts from your current balance. This one starts from the original loan terms and compares prepayment, extra payments, a target payoff date and overpayments." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+<style>
+  .mode-tabs { display:flex; gap:0.4rem; margin-bottom:1.25rem; flex-wrap:wrap; }
+  .mode-tab { flex:1 1 auto; padding:0.55rem 0.6rem; border-radius:8px; border:1px solid var(--border); background:transparent; color:var(--gray); font-family:var(--font-b); font-size:0.8rem; cursor:pointer; }
+  .mode-tab[aria-selected="true"] { background:var(--accent); border-color:var(--accent); color:var(--white); }
+  .mode-panel[hidden] { display:none; }
+</style>
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Prepayment Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Prepayment, Extra Payment, Early Payoff &amp; Overpayment Calculator</h1>
+  <p class="page-intro">Calculate loan prepayment, extra payments, early payoff and overpayments in one calculator to see how much interest and time you save, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>Loan Prepayment, Extra Payment, Early Payoff &amp; Overpayment Calculator</h2>
+    <p>Paying more than your required payment is the fastest way to cut the cost of a loan. Extra money goes straight to the loan balance, so less interest is charged every month after that. The result is a <strong>shorter loan and less total interest</strong>. People call this by different names depending on the country and the situation, so this one calculator has four tabs: <strong>Prepayment</strong> (a one-time lump sum), <strong>Extra Payment</strong> (a steady amount each month or year), <strong>Early Payoff</strong> (be debt-free by a target date) and <strong>Overpayment</strong> (monthly and one-off overpayments together). They all use the same accurate month-by-month calculation.</p>
+
+    <h2>Which Tab Should I Use?</h2>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Tab</th><th>Use it when</th><th>You enter</th></tr></thead>
+      <tbody>
+        <tr><td>Prepayment</td><td>You have a bonus, a sale or savings to put on the loan once</td><td>Lump sum and the payment number it is paid with</td></tr>
+        <tr><td>Extra Payment</td><td>You can add a steady amount every month or every year</td><td>Monthly extra, yearly extra</td></tr>
+        <tr><td>Early Payoff</td><td>You want to finish the loan by a certain time</td><td>Target payoff time in months</td></tr>
+        <tr><td>Overpayment</td><td>You overpay a little every month and may add a one-off overpayment</td><td>Monthly overpayment, one-off overpayment and its payment number</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Loan Prepayment Calculator: One-Time Lump-Sum Prepayment</h2>
+    <p>A <strong>loan prepayment</strong> is a payment made ahead of schedule, usually a single lump sum such as a bonus, tax refund, inheritance or the proceeds of a sale. The Prepayment tab shows how much interest and how many months a lump sum saves depending on when you pay it. The earlier the lump sum is paid, the more interest it removes, because it reduces the balance for more months. Use it to compare "pay 10,000 now" with "pay 10,000 in two years", or to decide whether a prepayment is worth any fee your lender charges.</p>
+
+    <h2>Extra Payment Loan Calculator: Monthly and Yearly Extra Payments</h2>
+    <p>An <strong>extra payment</strong> is an additional amount added to your regular installment, either every month or once a year. The Extra Payment tab adds both. Even a small monthly extra makes a large difference over a long loan, because every extra amount goes to principal and stops interest from being charged on it for the rest of the term. Use it to see the effect of rounding your payment up, adding 50 or 100 a month, or paying an extra installment each year.</p>
+
+    <h2>Early Loan Payoff Calculator: How Much Extra to Pay Off a Loan Early</h2>
+    <p>The <strong>early loan payoff</strong> tab works backward from your goal. Enter how many months you want the loan to last, and it finds the smallest extra monthly payment that pays the loan off within that time, along with the interest saved. Use it to answer questions such as "how much extra a month to pay off my loan in 5 years instead of 7" or "what do I need to pay to clear my mortgage in 20 years instead of 30".</p>
+
+    <h2>Loan Overpayment Calculator: Monthly and One-Off Overpayments</h2>
+    <p>An <strong>overpayment</strong> is any amount you pay above your contractual monthly payment. The term is widely used in the UK, Ireland and other countries for mortgages and personal loans. The Overpayment tab lets you combine a regular monthly overpayment with a one-off overpayment in the same calculation, and shows the interest you save and the time you take off the loan. Many lenders limit how much you can overpay each year without a charge, so check your own agreement before you rely on the result.</p>
+
+    <h2>How Does the Prepayment Calculator Work?</h2>
+    <p>First it calculates your regular monthly payment from the original loan amount, rate and term. Then it walks the loan month by month twice: once paying only the regular payment, and once with your extra payments. Each month, interest is charged on the balance (rounded to the cent) and everything else you pay reduces the balance. The two runs are compared for payoff time and total interest. In Early Payoff mode, the calculator searches for the smallest monthly extra that finishes the loan within your target.</p>
+
+    <h2>How to Use the Calculator</h2>
+    <ol>
+      <li>Enter the <strong>original loan amount</strong>, <strong>interest rate</strong> and <strong>term in months</strong>.</li>
+      <li>Pick a tab: <strong>Prepayment</strong>, <strong>Extra Payment</strong>, <strong>Early Payoff</strong> or <strong>Overpayment</strong>.</li>
+      <li>Enter the extra amounts for that tab.</li>
+      <li>Click <strong>Calculate</strong> to see the new payoff time, interest saved and time saved.</li>
+    </ol>
+
+    <h2>Prepayment Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Balance(t) = Balance(t−1) + Interest(t) − Payment − Extra(t)</code>
+      <div class="formula-vars">
+        <p><span>Payment</span> = P × i × (1 + i)ⁿ ÷ ((1 + i)ⁿ − 1), the regular payment</p>
+        <p><span>Interest(t)</span> = Balance(t−1) × i, with i the annual rate ÷ 12</p>
+        <p><span>Extra(t)</span> = monthly extra + yearly extra (every 12th payment) + lump sum (in its payment month)</p>
+        <p><span>Interest saved</span> = Total interest with no extras − total interest with extras</p>
+      </div>
+    </div>
+    <p>There is no single closed formula once extra payments vary, so the schedule is calculated step by step until the balance reaches zero. The last payment is smaller because it only clears what is left.</p>
+
+    <h2>Example Calculation</h2>
+    <p>A 200,000 loan at 6.5% for 360 months has a regular payment of 1,264.14 and costs 255,085.82 in interest if paid as scheduled:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Tab and scenario</th><th>Payoff time</th><th>Total interest</th><th>Interest saved</th></tr></thead>
+      <tbody>
+        <tr><td>Prepayment: 10,000 lump sum with payment 12</td><td>315 months</td><td>207,176.19</td><td>47,909.63</td></tr>
+        <tr><td>Extra Payment: 200 extra every month</td><td>250 months</td><td>165,011.16</td><td class="highlight">90,074.66</td></tr>
+        <tr><td>Extra Payment: 2,000 extra every year</td><td>264 months</td><td>177,720.31</td><td>77,365.51</td></tr>
+        <tr><td>Early Payoff: be done in 240 months</td><td>240 months</td><td>157,874.29</td><td>97,211.53</td></tr>
+        <tr><td>Overpayment: 100 a month + 5,000 at payment 6</td><td>277 months</td><td>181,598.93</td><td>73,486.89</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>The Early Payoff row needs an extra 227.01 a month. Paying an extra 200 a month cuts 110 months, more than nine years, from the loan.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use it to decide whether to put spare money on a mortgage, car loan, personal loan or student loan; to see how much a bonus or tax refund would save as a lump sum; to set a monthly extra amount that clears a loan by a chosen date; and to compare overpaying with saving or investing the same money. It works for any fixed-rate loan with equal monthly payments.</p>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>Check with your lender before prepaying or overpaying. Some loans charge a <strong>prepayment penalty</strong> or an early repayment charge, limit yearly overpayments, or apply extra money to future payments instead of principal. This calculator assumes extra money reduces principal immediately and no penalty applies.</li>
+      <li>It assumes a fixed rate and equal monthly payments. Lender schedules can differ by a few cents because of rounding and dates.</li>
+      <li>Compare the interest you would save with what the same money could earn elsewhere, and keep an emergency fund.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is loan prepayment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Loan prepayment means paying part or all of a loan ahead of schedule, usually as a lump sum. The money reduces the balance, so less interest is charged in later months.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I calculate loan prepayment savings?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Enter the loan amount, rate and term, choose the Prepayment tab, and enter the lump sum and the payment number it is paid with. The calculator shows the interest saved and the new payoff time.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much interest will I save by paying extra on a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It depends on the loan size, rate, remaining term and when you pay. Early extra payments save the most because interest is calculated on a larger balance. Enter your numbers on the Extra Payment tab to see the saving.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is an extra payment on a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>An extra payment is any amount you pay on top of the required installment, either every month or once a year. It goes to the principal balance and shortens the loan.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I pay off my loan early?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Pay more than the required payment, make lump-sum payments when you can, or use the Early Payoff tab to find the monthly extra that clears the loan by your target date.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much extra do I need to pay each month to pay off a loan early?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Use the Early Payoff tab. Enter the number of months you want the loan to last and the calculator finds the smallest extra monthly amount that achieves it.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is a loan overpayment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>An overpayment is any amount you pay above your contractual monthly payment. The term is common in the UK and Ireland for mortgages and loans.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the difference between prepayment, extra payment and overpayment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>They all mean paying more than required. Prepayment usually means a one-time lump sum, extra payment usually means a regular additional amount, and overpayment is the term many lenders use for either. The Overpayment tab combines a monthly and a one-off amount.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the extra payment reduce the principal or the next payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>This calculator assumes it reduces the principal right away and your regular payment stays the same, so the loan ends sooner. Some lenders apply extra money differently, so confirm with yours.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is there a penalty for paying a loan off early?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Some loans have prepayment penalties or early repayment charges, especially in the first years, and some lenders cap how much you can overpay each year without a fee. Check your loan agreement before paying extra.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">When should I make a lump-sum prepayment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>As early as possible. The sooner the balance falls, the more interest you avoid. Enter different payment numbers on the Prepayment tab to compare.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is it better to pay extra monthly or yearly?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Monthly extra payments usually save slightly more than the same total paid once a year, because the balance falls sooner.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I pay off my loan early or invest the money?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Compare the loan's interest rate with the return you could reasonably expect elsewhere, and keep an emergency fund first. A high loan rate makes extra payments more attractive.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does paying extra shorten the term or lower the payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>In this calculator the payment stays the same and the term gets shorter, which saves the most interest. Some lenders let you choose to lower the payment instead.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this the same as the Loan Payoff Calculator?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The Loan Payoff Calculator starts from your current balance. This one starts from the original loan terms and compares prepayment, extra payments, a target payoff date and overpayments.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-payoff-calculator.html" class="related-card">
+        <div class="related-icon">🏁</div>
+        <div><div class="related-title">Loan Payoff Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-amortization-calculator.html" class="related-card">
+        <div class="related-icon">📅</div>
+        <div><div class="related-title">Loan Amortization</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-term-calculator.html" class="related-card">
+        <div class="related-icon">⏳</div>
+        <div><div class="related-title">Loan Term Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>⚡ Loan Prepayment Calculator</h2>
+    <div class="mode-tabs" role="tablist" aria-label="Calculator mode">
+      <button type="button" class="mode-tab" role="tab" id="tab-lump" aria-selected="true" aria-controls="panel-lump" onclick="setMode('lump')">Prepayment</button>
+      <button type="button" class="mode-tab" role="tab" id="tab-extra" aria-selected="false" aria-controls="panel-extra" onclick="setMode('extra')">Extra Payment</button>
+      <button type="button" class="mode-tab" role="tab" id="tab-early" aria-selected="false" aria-controls="panel-early" onclick="setMode('early')">Early Payoff</button>
+      <button type="button" class="mode-tab" role="tab" id="tab-over" aria-selected="false" aria-controls="panel-over" onclick="setMode('over')">Overpayment</button>
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="loanAmount">Original Loan Amount</label></span>
+        <span class="field-val" id="loanDisplay">$200,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="200000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calc()">
+      <input type="range" id="loanSlider" min="1000" max="2000000" value="200000" step="1000" aria-label="Original Loan Amount slider" oninput="syncInput('loanSlider','loanAmount'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Annual Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">6.50%</span>
+      </div>
+      <input type="number" id="interestRate" value="6.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="6.5" step="0.1" aria-label="Annual Interest Rate (%) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termMonths">Loan Term (Months)</label></span>
+        <span class="field-val" id="termDisplay">360 months</span>
+      </div>
+      <input type="number" id="termMonths" value="360" min="1" step="1" inputmode="numeric" oninput="syncSlider('termMonths','termSlider'); calc()">
+      <input type="range" id="termSlider" min="1" max="480" value="360" step="1" aria-label="Loan Term (Months) slider" oninput="syncInput('termSlider','termMonths'); calc()">
+    </div>
+    <div class="mode-panel" id="panel-lump" role="tabpanel" aria-labelledby="tab-lump">
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="lumpAmt">One-Time Lump-Sum Prepayment</label></span>
+      </div>
+      <input type="number" id="lumpAmt" value="10000" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="lumpMonth">Paid With Payment Number</label></span>
+      </div>
+      <input type="number" id="lumpMonth" value="12" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    </div>
+    <div class="mode-panel" id="panel-extra" role="tabpanel" aria-labelledby="tab-extra" hidden>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="extraMonthly">Extra Payment Every Month</label></span>
+      </div>
+      <input type="number" id="extraMonthly" value="200" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="extraYearly">Extra Payment Every Year (with every 12th payment)</label></span>
+      </div>
+      <input type="number" id="extraYearly" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    </div>
+    <div class="mode-panel" id="panel-early" role="tabpanel" aria-labelledby="tab-early" hidden>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="targetMonths">Target Payoff Time (Months)</label></span>
+      </div>
+      <input type="number" id="targetMonths" value="240" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    </div>
+    <div class="mode-panel" id="panel-over" role="tabpanel" aria-labelledby="tab-over" hidden>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="overMonthly">Monthly Overpayment</label></span>
+      </div>
+      <input type="number" id="overMonthly" value="100" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="overLump">One-Off Overpayment</label></span>
+      </div>
+      <input type="number" id="overLump" value="5000" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="overLumpMonth">One-Off Paid With Payment Number</label></span>
+      </div>
+      <input type="number" id="overLumpMonth" value="6" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label" id="mainLabel">Interest Saved</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Regular Payment</div><div class="result-item-val" id="regVal">$0</div></div>
+        <div><div class="result-item-label" id="reqLabel">Extra Paid In Total</div><div class="result-item-val" id="reqVal">$0</div></div>
+        <div><div class="result-item-label">New Payoff Time</div><div class="result-item-val" id="newTimeVal">—</div></div>
+        <div><div class="result-item-label">Time Saved</div><div class="result-item-val" id="savedTimeVal">—</div></div>
+        <div><div class="result-item-label">Interest Without Extras</div><div class="result-item-val negative" id="baseIntVal">$0</div></div>
+        <div><div class="result-item-label">Interest With Extras</div><div class="result-item-val negative" id="newIntVal">$0</div></div>
+      </div>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest paid <strong id="legendInterest">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#10B981"></div>Interest saved <strong id="legendSaved">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Prepayment Calculator (#26 + #27 + #28) — inline, standalone =====
+  // Whole-cent schedule walk. Regular payment = round(P*i*g/(g-1)) to cents.
+  // Extras: monthly + yearly (every 12th payment) + one-time lump at payment k.
+  // Early payoff: smallest cent-level monthly extra with payoff <= target (bisection).
+
+  const DEFAULTS = { loanAmount: 200000, interestRate: 6.5, termMonths: 360, extraMonthly: 200, extraYearly: 0, lumpAmt: 10000, lumpMonth: 12, targetMonths: 240, overMonthly: 100, overLump: 5000, overLumpMonth: 6 };
+  const MODES = ['lump', 'extra', 'early', 'over'];
+  const HASHES = { lump: '', extra: 'extra-payment', early: 'early-payoff', over: 'overpayment' };
+  let mode = 'lump';
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const loan = num('loanAmount'), rate = num('interestRate'), term = num('termMonths');
+    document.getElementById('loanDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('termDisplay').textContent = isFinite(term) ? Math.round(term) + ' months' : '—';
+  }
+  function setMode(m, fromHash) {
+    if (MODES.indexOf(m) === -1) m = 'lump';
+    mode = m;
+    MODES.forEach((k) => {
+      document.getElementById('panel-' + k).hidden = (k !== m);
+      document.getElementById('tab-' + k).setAttribute('aria-selected', k === m ? 'true' : 'false');
+    });
+    if (!fromHash) {
+      try { history.replaceState(null, '', HASHES[m] ? '#' + HASHES[m] : location.pathname); } catch (e) {}
+    }
+    calc();
+  }
+  function modeFromHash() {
+    const h = (location.hash || '').toLowerCase();
+    if (h === '#extra-payment') return 'extra';
+    if (h === '#early-payoff') return 'early';
+    if (h === '#overpayment') return 'over';
+    return 'lump';
+  }
+  function isWhole(x) { return Math.floor(x) === x; }
+
+  // All amounts in integer cents. Returns { months, interest, extraPaid }
+  function walk(Pc, i, regC, monthlyC, yearlyC, lumpC, lumpM, nS) {
+    let bal = Pc, m = 0, intTot = 0, extraPaid = 0;
+    while (bal > 0) {
+      m++;
+      const intr = Math.round(bal * i);
+      let ex = monthlyC + (m % 12 === 0 ? yearlyC : 0) + (m === lumpM ? lumpC : 0);
+      const want = regC + ex;
+      const pay = (m === nS) ? bal + intr : Math.min(want, bal + intr);   // last scheduled payment clears any rounding residue
+      const exUsed = Math.max(0, Math.min(ex, pay - Math.min(regC, pay)));
+      bal = bal + intr - pay; intTot += intr; extraPaid += exUsed;
+      if (m > 6000) return null;
+    }
+    return { months: m, interest: intTot, extraPaid: extraPaid };
+  }
+  function span(n) {
+    const y = Math.floor(n / 12), mo = n % 12, p = [];
+    if (y) p.push(y + (y === 1 ? ' year' : ' years'));
+    if (mo) p.push(mo + (mo === 1 ? ' month' : ' months'));
+    return p.length ? p.join(' ') : '0 months';
+  }
+
+  function calc() {
+    updateDisplays();
+    const P = num('loanAmount'), rate = num('interestRate'), n = num('termMonths');
+    if (blank('loanAmount')) return showError('Please enter the loan amount.');
+    if (isNaN(P) || !isFinite(P)) return showError('Loan amount must be a valid number.');
+    if (P <= 0) return showError('Please enter a loan amount greater than 0.');
+    if (blank('interestRate')) return showError('Please enter an annual interest rate.');
+    if (isNaN(rate) || !isFinite(rate)) return showError('Interest rate must be a valid number.');
+    if (rate < 0) return showError('Interest rate cannot be negative.');
+    if (rate > 100) return showError('Interest rate must be 100% or less.');
+    if (blank('termMonths')) return showError('Please enter the loan term in months.');
+    if (isNaN(n) || !isFinite(n) || !isWhole(n) || n < 1) return showError('Loan term must be a whole number of months, at least 1.');
+    if (n > 1200) return showError('Loan term must be 1200 months (100 years) or fewer.');
+    const i = rate / 1200;
+    if (i > 0 && !isFinite(Math.pow(1 + i, n))) return showError('This combination of rate and term is too extreme to calculate reliably.');
+    let monthlyC = 0, yearlyC = 0, lumpC = 0, lumpM = 0, target = 0;
+    if (mode === 'extra') {
+      if (blank('extraMonthly') || blank('extraYearly')) return showError('Please fill in both extra payment fields (0 if none).');
+      const a = num('extraMonthly'), b = num('extraYearly');
+      if (isNaN(a) || isNaN(b) || !isFinite(a) || !isFinite(b)) return showError('Extra payments must be valid numbers.');
+      if (a < 0 || b < 0) return showError('Extra payments cannot be negative.');
+      monthlyC = Math.round(a * 100); yearlyC = Math.round(b * 100);
+    } else if (mode === 'over') {
+      if (blank('overMonthly') || blank('overLump') || blank('overLumpMonth')) return showError('Please fill in the monthly overpayment, one-off overpayment and its payment number (0 if none).');
+      const a = num('overMonthly'), l = num('overLump'), k = num('overLumpMonth');
+      if (isNaN(a) || isNaN(l) || isNaN(k) || !isFinite(a) || !isFinite(l) || !isFinite(k)) return showError('Overpayments and the payment number must be valid numbers.');
+      if (a < 0 || l < 0) return showError('Overpayments cannot be negative.');
+      if (!isWhole(k) || k < 1) return showError('Payment number must be a whole number, at least 1.');
+      if (k > n) return showError('The one-off overpayment number cannot be after the last payment (' + n + ').');
+      monthlyC = Math.round(a * 100); lumpC = Math.round(l * 100); lumpM = k;
+    } else if (mode === 'lump') {
+      if (blank('lumpAmt') || blank('lumpMonth')) return showError('Please enter the lump sum and the payment number.');
+      const a = num('lumpAmt'), k = num('lumpMonth');
+      if (isNaN(a) || isNaN(k) || !isFinite(a) || !isFinite(k)) return showError('Lump sum and payment number must be valid numbers.');
+      if (a < 0) return showError('The lump sum cannot be negative.');
+      if (!isWhole(k) || k < 1) return showError('Payment number must be a whole number, at least 1.');
+      if (k > n) return showError('The lump sum payment number cannot be after the last payment (' + n + ').');
+      lumpC = Math.round(a * 100); lumpM = k;
+    } else {
+      if (blank('targetMonths')) return showError('Please enter a target payoff time in months.');
+      target = num('targetMonths');
+      if (isNaN(target) || !isFinite(target) || !isWhole(target) || target < 1) return showError('Target payoff time must be a whole number of months, at least 1.');
+      if (target >= n) return showError('The target must be shorter than the loan term (' + n + ' months) to need any extra payment.');
+    }
+    const Pc = Math.round(P * 100);
+    const regC = Math.round(pmtRate(P, i, n) * 100);
+    if (!isFinite(regC) || isNaN(regC) || regC <= 0) return showError('Unable to calculate with these values. Please check your inputs.');
+    const base = walk(Pc, i, regC, 0, 0, 0, 0, n);
+    if (!base) return showError('Unable to calculate with these values. Please check your inputs.');
+    let res, reqExtraC = null;
+    if (mode === 'early') {
+      let lo = 0, hi = Pc;
+      while (lo < hi) {
+        const mid = Math.floor((lo + hi) / 2);
+        const w = walk(Pc, i, regC, mid, 0, 0, 0, n);
+        if (w && w.months <= target) hi = mid; else lo = mid + 1;
+      }
+      reqExtraC = lo;
+      res = walk(Pc, i, regC, reqExtraC, 0, 0, 0, n);
+    } else {
+      res = walk(Pc, i, regC, monthlyC, yearlyC, lumpC, lumpM, n);
+    }
+    if (!res) return showError('Unable to calculate with these values. Please check your inputs.');
+    clearError();
+    const saved = (base.interest - res.interest) / 100;
+    document.getElementById('mainLabel').textContent = mode === 'early' ? 'Extra Needed Per Month' : 'Interest Saved';
+    document.getElementById('mainValue').textContent = mode === 'early' ? fmtD(reqExtraC / 100) : fmtD(saved);
+    document.getElementById('regVal').textContent = fmtD(regC / 100);
+    document.getElementById('reqLabel').textContent = mode === 'early' ? 'Interest Saved' : (mode === 'over' ? 'Total Overpaid' : (mode === 'lump' ? 'Prepaid In Total' : 'Extra Paid In Total'));
+    document.getElementById('reqVal').textContent = mode === 'early' ? fmtD(saved) : fmtD(res.extraPaid / 100);
+    document.getElementById('newTimeVal').textContent = res.months + ' mo (' + span(res.months) + ')';
+    document.getElementById('savedTimeVal').textContent = (base.months - res.months) + ' mo (' + span(base.months - res.months) + ')';
+    document.getElementById('baseIntVal').textContent = fmtD(base.interest / 100);
+    document.getElementById('newIntVal').textContent = fmtD(res.interest / 100);
+    document.getElementById('legendInterest').textContent = fmt(res.interest / 100);
+    document.getElementById('legendSaved').textContent = fmt(Math.max(saved, 0));
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: res.interest / 100, color: '#EF4444' }, { v: Math.max(saved, 0), color: '#10B981' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('termSlider').value = DEFAULTS.termMonths;
+    clearError();
+    calc();
+  }
+  window.addEventListener('hashchange', () => setMode(modeFromHash(), true));
+  window.addEventListener('load', () => setMode(modeFromHash(), true));
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

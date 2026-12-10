@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Balance Transfer Calculator – Is a 0% Credit Card Transfer Worth It? | CalcyKit</title>
+<meta name="description" content="Free balance transfer calculator. Compare staying on your credit card with transferring to a 0% promotional card, including the transfer fee, payoff time and interest saved — no signup required.">
+<meta name="keywords" content="balance transfer calculator, credit card balance transfer calculator, 0% balance transfer, balance transfer fee calculator, is a balance transfer worth it, credit card payoff">
+<link rel="canonical" href="https://calcykit.com/finance/balance-transfer-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Balance Transfer Calculator – CalcyKit">
+<meta property="og:description" content="Is a credit card balance transfer worth it? See your net saving. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/balance-transfer-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Balance Transfer Calculator",
+  "url": "https://calcykit.com/finance/balance-transfer-calculator.html",
+  "description": "Free balance transfer calculator. Compare staying on your credit card with transferring to a 0% promotional card, including the transfer fee, payoff time and interest saved — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is a balance transfer?", "acceptedAnswer": { "@type": "Answer", "text": "A balance transfer moves debt from one credit card to another, usually to get a lower or 0% promotional interest rate for a limited time." } },
+    { "@type": "Question", "name": "How do I know if a balance transfer is worth it?", "acceptedAnswer": { "@type": "Answer", "text": "Compare the interest you would pay on your current card with the interest on the new card plus the transfer fee. If the net saving is positive and you can pay the balance down during the promotion, it is likely worth it." } },
+    { "@type": "Question", "name": "What is a balance transfer fee?", "acceptedAnswer": { "@type": "Answer", "text": "It is a fee charged by the new card, usually a percentage of the amount transferred, often with a minimum amount. It is normally added to the balance." } },
+    { "@type": "Question", "name": "What happens when the 0% period ends?", "acceptedAnswer": { "@type": "Answer", "text": "Any balance left is charged the card's regular APR, which can be high. The calculator uses the post-promotion APR you enter, so you can see the effect." } },
+    { "@type": "Question", "name": "How much should I pay each month on a balance transfer?", "acceptedAnswer": { "@type": "Answer", "text": "As much as you can. Dividing the balance plus fee by the number of promotion months shows the payment that clears the debt by the end of the promotion." } },
+    { "@type": "Question", "name": "Can I add purchases to the new card?", "acceptedAnswer": { "@type": "Answer", "text": "You can, but they may be charged at a different rate and payments may be applied to the lower-rate balance first. This calculator models only the transferred balance." } },
+    { "@type": "Question", "name": "Does the calculator include daily interest?", "acceptedAnswer": { "@type": "Answer", "text": "No. It charges interest monthly at APR divided by 12, which is a close estimate. Your issuer's method may differ slightly." } },
+    { "@type": "Question", "name": "What if my monthly payment is too low?", "acceptedAnswer": { "@type": "Answer", "text": "If the payment does not cover the interest, the balance never falls. The calculator tells you when this happens, in either scenario." } },
+    { "@type": "Question", "name": "Does a balance transfer affect my credit?", "acceptedAnswer": { "@type": "Answer", "text": "Opening a card or moving a balance can affect your credit record. Check the effect with your lender or credit bureau." } },
+    { "@type": "Question", "name": "Is the minimum fee important?", "acceptedAnswer": { "@type": "Answer", "text": "Yes for small balances. If the percentage fee is lower than the minimum, the minimum is charged. Enter it so the calculator uses the larger of the two." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Balance Transfer Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Balance Transfer Calculator</h1>
+  <p class="page-intro">Compare staying on your credit card with a promotional balance transfer, including the fee, to see the interest and months you save, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Balance Transfer Calculator?</h2>
+    <p>A balance transfer moves what you owe on a credit card to a new card, usually one that charges a low or 0% promotional interest rate for a set number of months. The new card normally charges a <strong>balance transfer fee</strong>, a percentage of the amount moved. This calculator shows whether the transfer is worth it: how long it takes to pay off the debt, how much interest you pay, and your <strong>net saving after the transfer fee</strong>, compared with staying on your current card and paying the same monthly amount.</p>
+
+    <h2>How Does the Balance Transfer Calculator Work?</h2>
+    <p>You enter the balance, your current card's APR and the fixed amount you plan to pay each month. For the new card you enter the transfer fee, the promotional APR and how many months it lasts, and the APR that applies after the promotion. The calculator then runs two month-by-month schedules with the same payment:</p>
+    <ul>
+      <li><strong>Stay on the current card:</strong> interest is charged each month at the current APR until the balance is paid.</li>
+      <li><strong>Transfer:</strong> the fee is added to the balance, the promotional APR applies for the promotion months, and the post-promotion APR applies after that.</li>
+    </ul>
+    <p>Interest is charged monthly at APR ÷ 12 and rounded to the cent. The comparison shows the interest for each path, the fee, the time to pay off, and the net saving.</p>
+
+    <h2>How to Use the Balance Transfer Calculator</h2>
+    <ol>
+      <li>Enter the <strong>balance</strong> you want to transfer, your <strong>current card APR</strong> and your <strong>monthly payment</strong>.</li>
+      <li>Enter the <strong>transfer fee %</strong> and, if the card has one, a <strong>minimum fee</strong>.</li>
+      <li>Enter the <strong>promotional APR</strong> (often 0%) and the <strong>promotion length in months</strong>.</li>
+      <li>Enter the <strong>APR after the promotion ends</strong>.</li>
+      <li>Click <strong>Calculate Balance Transfer</strong>.</li>
+    </ol>
+
+    <h2>Balance Transfer Formulas</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Net saving = Interest if you stay − (Interest after transfer + Transfer fee)</code>
+      <div class="formula-vars">
+        <p><span>Transfer fee</span> = the larger of (Balance × fee %) and the minimum fee</p>
+        <p><span>Monthly interest</span> = Balance × APR ÷ 12, using the promotional APR during the promotion and the later APR after it</p>
+        <p><span>Each month</span> = Balance + Interest − Payment</p>
+      </div>
+    </div>
+    <p>There is no single closed formula because the rate changes after the promotion, so the schedule is calculated month by month.</p>
+
+    <h2>Example Calculation</h2>
+    <p>A 5,000 balance on a card charging 22% APR. You pay 200 a month. A new card offers 0% for 15 months, a 3% transfer fee, and 24.99% after the promotion:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>Stay on current card</th><th>Transfer</th></tr></thead>
+      <tbody>
+        <tr><td>Transfer fee</td><td>0.00</td><td>150.00</td></tr>
+        <tr><td>Balance at end of promotion</td><td>n/a</td><td>2,150.00</td></tr>
+        <tr><td>Time to pay off</td><td>34 months</td><td>28 months</td></tr>
+        <tr><td>Interest paid</td><td>1,749.90</td><td>309.61</td></tr>
+        <tr><td>Interest + fee</td><td>1,749.90</td><td>459.61</td></tr>
+        <tr><td class="highlight">Net saving</td><td class="highlight" colspan="2">1,290.29 and 6 months sooner</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>The saving depends on paying enough to clear the balance before the promotion ends. Any balance left when it ends is charged the higher rate.</p>
+
+    <h2>Is a Balance Transfer Worth It?</h2>
+    <ul>
+      <li><strong>Pay as much as you can during the promotion.</strong> The best results come from clearing most or all of the balance while the rate is low.</li>
+      <li><strong>Compare the fee with the interest you would save.</strong> A 3% to 5% fee is worth it only if the saved interest is clearly larger.</li>
+      <li><strong>Do not add new purchases</strong> to the new card without checking how they are charged. This calculator models only the transferred balance.</li>
+      <li><strong>Watch the end date</strong> and the rate after the promotion.</li>
+    </ul>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>Card issuers usually calculate interest on a daily balance. This calculator uses APR ÷ 12 each month, so real results can differ slightly.</li>
+      <li>It assumes a fixed monthly payment and no new purchases, late fees or changes to your credit limit. Offers, eligibility and fees vary, so check the card's terms.</li>
+      <li>Results are estimates for comparison, not financial advice.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is a balance transfer?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A balance transfer moves debt from one credit card to another, usually to get a lower or 0% promotional interest rate for a limited time.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I know if a balance transfer is worth it?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Compare the interest you would pay on your current card with the interest on the new card plus the transfer fee. If the net saving is positive and you can pay the balance down during the promotion, it is likely worth it.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is a balance transfer fee?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It is a fee charged by the new card, usually a percentage of the amount transferred, often with a minimum amount. It is normally added to the balance.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What happens when the 0% period ends?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Any balance left is charged the card's regular APR, which can be high. The calculator uses the post-promotion APR you enter, so you can see the effect.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How much should I pay each month on a balance transfer?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>As much as you can. Dividing the balance plus fee by the number of promotion months shows the payment that clears the debt by the end of the promotion.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I add purchases to the new card?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>You can, but they may be charged at a different rate and payments may be applied to the lower-rate balance first. This calculator models only the transferred balance.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the calculator include daily interest?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. It charges interest monthly at APR divided by 12, which is a close estimate. Your issuer's method may differ slightly.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if my monthly payment is too low?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>If the payment does not cover the interest, the balance never falls. The calculator tells you when this happens, in either scenario.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a balance transfer affect my credit?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Opening a card or moving a balance can affect your credit record. Check the effect with your lender or credit bureau.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is the minimum fee important?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes for small balances. If the percentage fee is lower than the minimum, the minimum is charged. Enter it so the calculator uses the larger of the two.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-refinancing-calculator.html" class="related-card">
+        <div class="related-icon">🔄</div>
+        <div><div class="related-title">Loan Refinancing</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-term-calculator.html" class="related-card">
+        <div class="related-icon">⏳</div>
+        <div><div class="related-title">Loan Term Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/apr-calculator.html" class="related-card">
+        <div class="related-icon">📑</div>
+        <div><div class="related-title">APR Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-payoff-calculator.html" class="related-card">
+        <div class="related-icon">🏁</div>
+        <div><div class="related-title">Loan Payoff Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated November 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>💳 Balance Transfer Calculator</h2>
+    <div class="field-label" style="margin:0.25rem 0 0.75rem; font-weight:700;">Your current card</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="balance">Balance to Transfer</label></span>
+        <span class="field-val" id="balDisplay">$5,000</span>
+      </div>
+      <input type="number" id="balance" value="5000" min="1" step="any" inputmode="decimal" oninput="syncSlider('balance','balSlider'); calc()">
+      <input type="range" id="balSlider" min="100" max="100000" value="5000" step="100" aria-label="Balance to Transfer slider" oninput="syncInput('balSlider','balance'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="curApr">Current Card APR (%)</label></span>
+      </div>
+      <input type="number" id="curApr" value="22" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="payment">Your Monthly Payment</label></span>
+      </div>
+      <input type="number" id="payment" value="200" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="field-label" style="margin:0.5rem 0 0.75rem; font-weight:700;">The new card</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="feePct">Transfer Fee (%)</label></span>
+      </div>
+      <input type="number" id="feePct" value="3" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="minFee">Minimum Transfer Fee</label></span>
+      </div>
+      <input type="number" id="minFee" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="promoApr">Promotional APR (%)</label></span>
+        <span class="field-val" id="promoDisplay">0.00%</span>
+      </div>
+      <input type="number" id="promoApr" value="0" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('promoApr','promoSlider'); calc()">
+      <input type="range" id="promoSlider" min="0" max="30" value="0" step="0.1" aria-label="Promotional APR (%) slider" oninput="syncInput('promoSlider','promoApr'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="promoMonths">Promotion Length (Months)</label></span>
+      </div>
+      <input type="number" id="promoMonths" value="15" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="afterApr">APR After Promotion (%)</label></span>
+      </div>
+      <input type="number" id="afterApr" value="24.99" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate Balance Transfer</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Net Saving After Fee</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Transfer Fee</div><div class="result-item-val" id="feeVal">$0</div></div>
+        <div><div class="result-item-label">Balance After Promotion</div><div class="result-item-val" id="promoEnd">—</div></div>
+        <div><div class="result-item-label">Stay: Time to Pay Off</div><div class="result-item-val" id="stayTime">—</div></div>
+        <div><div class="result-item-label">Transfer: Time to Pay Off</div><div class="result-item-val" id="trTime">—</div></div>
+        <div><div class="result-item-label">Stay: Interest</div><div class="result-item-val negative" id="stayInt">$0</div></div>
+        <div><div class="result-item-label">Transfer: Interest</div><div class="result-item-val negative" id="trInt">$0</div></div>
+        <div><div class="result-item-label">Transfer: Interest + Fee</div><div class="result-item-val" id="trCost">$0</div></div>
+        <div><div class="result-item-label">Months Saved</div><div class="result-item-val" id="monthsSaved">—</div></div>
+      </div>
+      <p id="advice" style="margin-top:1rem; font-size:0.88rem; line-height:1.5;"></p>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest if you stay <strong id="legendStay">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#F59E0B"></div>Interest + fee after transfer <strong id="legendTr">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Balance Transfer Calculator — inline, standalone =====
+  // Month-by-month cent walk, interest = balance * APR/12 (rounded). Same fixed payment in both paths.
+  // Transfer: fee = max(balance*pct, min fee) added to the balance; promo APR for N months, then later APR.
+
+  const DEFAULTS = { balance: 5000, curApr: 22, payment: 200, feePct: 3, minFee: 0, promoApr: 0, promoMonths: 15, afterApr: 24.99 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const b = num('balance'), p = num('promoApr');
+    document.getElementById('balDisplay').textContent = isFinite(b) ? fmt(b) : '—';
+    document.getElementById('promoDisplay').textContent = isFinite(p) ? p.toFixed(2) + '%' : '—';
+  }
+  function span(n) {
+    const y = Math.floor(n / 12), m = n % 12, p = [];
+    if (y) p.push(y + (y === 1 ? ' year' : ' years'));
+    if (m) p.push(m + (m === 1 ? ' month' : ' months'));
+    return p.length ? p.join(' ') : '0 months';
+  }
+  // aprFor(m) gives APR (%) for month m. Returns null if the payment never clears the balance.
+  function walk(Bc, aprFor, payC, promoM) {
+    let bal = Bc, m = 0, it = 0, atPromoEnd = null;
+    while (bal > 0) {
+      m++;
+      const intr = Math.round(bal * aprFor(m) / 1200);
+      const pay = Math.min(payC, bal + intr);
+      if (payC <= intr && payC < bal + intr) return null;
+      bal = bal + intr - pay; it += intr;
+      if (m === promoM) atPromoEnd = bal;
+      if (m > 1200) return null;
+    }
+    return { months: m, interest: it, atPromoEnd: atPromoEnd, promoCleared: promoM > 0 && m <= promoM };
+  }
+  function calc() {
+    updateDisplays();
+    const ids = ['balance', 'curApr', 'payment', 'feePct', 'minFee', 'promoApr', 'promoMonths', 'afterApr'];
+    for (const id of ids) {
+      if (blank(id)) return showError('Please fill in every field (use 0 where it does not apply).');
+      if (isNaN(num(id)) || !isFinite(num(id))) return showError('All fields must be valid numbers.');
+    }
+    const B = num('balance'), ca = num('curApr'), pay = num('payment'), fp = num('feePct'), mf = num('minFee'), pa = num('promoApr'), pm = num('promoMonths'), aa = num('afterApr');
+    if (B <= 0) return showError('Please enter a balance greater than 0.');
+    if (pay <= 0) return showError('Please enter a monthly payment greater than 0.');
+    if (ca < 0 || ca > 100 || pa < 0 || pa > 100 || aa < 0 || aa > 100) return showError('APRs must be between 0% and 100%.');
+    if (fp < 0 || fp > 100) return showError('Transfer fee must be between 0% and 100%.');
+    if (mf < 0) return showError('Minimum fee cannot be negative.');
+    if (Math.floor(pm) !== pm || pm < 0 || pm > 120) return showError('Promotion length must be a whole number of months from 0 to 120.');
+    const Bc = Math.round(B * 100), payC = Math.round(pay * 100);
+    const feeC = Math.max(Math.round(B * fp), Math.round(mf * 100));
+    const stay = walk(Bc, () => ca, payC, 0);
+    const tr = walk(Bc + feeC, (m) => (m <= pm ? pa : aa), payC, pm);
+    if (!stay && !tr) return showError('Your monthly payment is too low to pay off the balance on either card. Increase the payment above the monthly interest.');
+    clearError();
+    const fee = feeC / 100;
+    document.getElementById('feeVal').textContent = fmtD(fee);
+    document.getElementById('stayTime').textContent = stay ? stay.months + ' mo (' + span(stay.months) + ')' : 'Never at this payment';
+    document.getElementById('stayInt').textContent = stay ? fmtD(stay.interest / 100) : '—';
+    document.getElementById('trTime').textContent = tr ? tr.months + ' mo (' + span(tr.months) + ')' : 'Never at this payment';
+    document.getElementById('trInt').textContent = tr ? fmtD(tr.interest / 100) : '—';
+    document.getElementById('trCost').textContent = tr ? fmtD(tr.interest / 100 + fee) : '—';
+    document.getElementById('promoEnd').textContent = (tr && pm > 0) ? (tr.promoCleared ? 'Paid off in promotion' : fmtD(tr.atPromoEnd / 100)) : 'n/a';
+    let net = null, msg;
+    if (stay && tr) {
+      net = (stay.interest - tr.interest) / 100 - fee;
+      document.getElementById('monthsSaved').textContent = (stay.months - tr.months) + ' months';
+      if (net > 0) msg = 'Transferring saves ' + fmtD(net) + ' after the ' + fmtD(fee) + ' fee' + (stay.months > tr.months ? ' and clears the debt ' + (stay.months - tr.months) + ' months sooner' : '') + '.' + (tr.promoCleared ? ' You pay it off within the promotion.' : ' ' + fmtD(tr.atPromoEnd / 100) + ' is still owed when the promotion ends, so paying more during it saves more.');
+      else msg = 'At this payment the transfer does not save money after the fee. A longer promotion, a lower fee or a higher monthly payment could change that.';
+      document.getElementById('mainValue').textContent = (net < 0 ? '-' : '') + fmtD(Math.abs(net));
+    } else if (tr) {
+      document.getElementById('monthsSaved').textContent = '—';
+      document.getElementById('mainValue').textContent = 'Transfer only';
+      msg = 'Your payment is too low to pay off the current card, but the transfer clears it in ' + tr.months + ' months.';
+    } else {
+      document.getElementById('monthsSaved').textContent = '—';
+      document.getElementById('mainValue').textContent = 'Not worth it';
+      msg = 'Your payment is too low to pay off the balance after the promotion ends. Increase the payment before transferring.';
+    }
+    document.getElementById('advice').textContent = msg;
+    document.getElementById('legendStay').textContent = stay ? fmt(stay.interest / 100) : '—';
+    document.getElementById('legendTr').textContent = tr ? fmt(tr.interest / 100 + fee) : '—';
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: stay ? stay.interest / 100 : 0, color: '#EF4444' }, { v: tr ? tr.interest / 100 + fee : 0, color: '#F59E0B' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('balSlider').value = DEFAULTS.balance;
+    document.getElementById('promoSlider').value = DEFAULTS.promoApr;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

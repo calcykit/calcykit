@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Comparison Calculator – Compare Two Loans Side by Side | CalcyKit</title>
+<meta name="description" content="Free loan comparison calculator. Compare two loans on monthly payment, total interest and total cost, including upfront fees — no signup required.">
+<meta name="keywords" content="loan comparison calculator, compare two loans, loan offer comparison, compare loan costs">
+<link rel="canonical" href="https://calcykit.com/finance/loan-comparison-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Comparison Calculator – CalcyKit">
+<meta property="og:description" content="Compare two loans on monthly payment, total interest and total cost. Free, no signup.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-comparison-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Comparison Calculator",
+  "url": "https://calcykit.com/finance/loan-comparison-calculator.html",
+  "description": "Free loan comparison calculator. Compare two loans on monthly payment, total interest and total cost, including upfront fees — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I compare two loans?", "acceptedAnswer": { "@type": "Answer", "text": "Compare them on total cost, not just the rate or the payment: monthly payment, total interest, and any fees. This calculator shows all three for both loans side by side." } },
+    { "@type": "Question", "name": "Why can a lower rate cost more overall?", "acceptedAnswer": { "@type": "Answer", "text": "A lower rate on a longer term gives you more months of interest, and a fee adds to the cost. Either can outweigh the saving from the lower rate." } },
+    { "@type": "Question", "name": "Should I choose the loan with the lowest monthly payment?", "acceptedAnswer": { "@type": "Answer", "text": "Only if cash flow is your priority. The lowest payment usually comes from a longer term, which typically raises total interest. Check the total-cost line before deciding." } },
+    { "@type": "Question", "name": "How are fees handled in this comparison?", "acceptedAnswer": { "@type": "Answer", "text": "Fees are kept separate from the loan amount. They are added to total cost but not to total interest, and they do not change the monthly payment." } },
+    { "@type": "Question", "name": "Can I compare loans of different amounts?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Each loan has its own amount, rate, term and fee. For a fair comparison the amounts should normally match, since you are choosing between ways of borrowing the same money." } },
+    { "@type": "Question", "name": "Does this show APR?", "acceptedAnswer": { "@type": "Answer", "text": "No. APR methodology varies by country and can include fees differently. This calculator reports payment, interest, and total cost, which are directly comparable across loans." } },
+    { "@type": "Question", "name": "What if one loan has a 0% rate?", "acceptedAnswer": { "@type": "Answer", "text": "That works. A 0% loan has a payment of amount \u00f7 months and zero interest, so its cost is just the amount plus any fee." } },
+    { "@type": "Question", "name": "Can I compare more than two loans?", "acceptedAnswer": { "@type": "Answer", "text": "This calculator compares two at a time. To compare more, run it for each pair, or keep Loan A fixed as your baseline and change Loan B." } },
+    { "@type": "Question", "name": "Does the comparison work for variable-rate loans?", "acceptedAnswer": { "@type": "Answer", "text": "No. It assumes each loan keeps one fixed rate and equal payments. For a variable-rate scenario use the Fixed vs Variable Rate Loan Calculator." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Comparison Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Comparison Calculator</h1>
+  <p class="page-intro">Put two loan offers side by side and see which costs less overall — monthly payment, total interest, and total cost including fees. Free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Comparison Calculator?</h2>
+    <p>A loan comparison calculator puts two loan offers next to each other and works out the monthly payment, total interest, and total cost of each. A lower rate does not always mean a cheaper loan, because a longer term or an upfront fee can erase the saving. Comparing the full cost shows which offer is actually better and what you give up to get a lower payment.</p>
+
+    <h2>How Does the Loan Comparison Calculator Work?</h2>
+    <p>For each loan, the calculator applies the standard amortizing-loan formula to get the monthly payment, multiplies by the number of payments to get the total repaid, and subtracts the amount borrowed to get total interest. Any upfront fee you enter is kept separate from the loan amount and added only to total cost. The two loans are then compared on monthly payment, total interest, and total cost.</p>
+
+    <h2>How to Use the Loan Comparison Calculator</h2>
+    <ol>
+      <li>Enter the <strong>amount, rate, and term in months</strong> for Loan A.</li>
+      <li>Enter any <strong>upfront fee</strong> for Loan A, or 0 if there is none.</li>
+      <li>Do the same for Loan B.</li>
+      <li>Click <strong>Compare Loans</strong> to see which loan costs less overall and which has the lower monthly payment.</li>
+    </ol>
+
+    <h2>Loan Comparison Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Payment = P × r × (1 + r)ⁿ / ((1 + r)ⁿ − 1) &nbsp;|&nbsp; Total Cost = Payment × n + Fee</code>
+      <div class="formula-vars">
+        <p><span>P</span> = Loan amount</p>
+        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
+        <p><span>n</span> = Number of monthly payments</p>
+        <p><span>Fee</span> = Upfront fee, kept separate from the loan amount</p>
+      </div>
+    </div>
+    <p>At a 0% rate the payment is simply P ÷ n. Total interest is Payment × n − P and does not include the fee.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Loan A is $25,000 at 6% for 48 months with no fee. Loan B is $25,000 at 5.5% for 60 months with a $500 fee:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Result</th><th>Loan A</th><th>Loan B</th></tr></thead>
+      <tbody>
+        <tr><td>Monthly payment</td><td>$587.13</td><td>$477.53</td></tr>
+        <tr><td>Total interest</td><td>$3,182.03</td><td>$3,651.74</td></tr>
+        <tr><td class="highlight">Total cost (incl. fee)</td><td class="highlight">$28,182.03</td><td class="highlight">$29,151.74</td></tr>
+        <tr><td>Difference</td><td colspan="2">Loan A costs $969.71 less overall; Loan B has a payment $109.60 lower</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>Loan B has the lower rate and the lower payment, yet it costs almost $1,000 more once the longer term and the fee are counted.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use this to compare two lenders' offers, to check whether a longer term is worth the lower payment, to see whether paying an upfront fee for a lower rate pays off, or to compare a bank loan against dealer financing. Both loans use the same fixed-rate, equal-payment model, so it is not suitable for variable, interest-only, or balloon loans.</p>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">How do I compare two loans?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Compare them on total cost, not just the rate or the payment: monthly payment, total interest, and any fees. This calculator shows all three for both loans side by side.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why can a lower rate cost more overall?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A lower rate on a longer term gives you more months of interest, and a fee adds to the cost. Either can outweigh the saving from the lower rate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I choose the loan with the lowest monthly payment?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Only if cash flow is your priority. The lowest payment usually comes from a longer term, which typically raises total interest. Check the total-cost line before deciding.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How are fees handled in this comparison?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Fees are kept separate from the loan amount. They are added to total cost but not to total interest, and they do not change the monthly payment.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I compare loans of different amounts?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. Each loan has its own amount, rate, term and fee. For a fair comparison the amounts should normally match, since you are choosing between ways of borrowing the same money.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does this show APR?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. APR methodology varies by country and can include fees differently. This calculator reports payment, interest, and total cost, which are directly comparable across loans.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if one loan has a 0% rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>That works. A 0% loan has a payment of amount ÷ months and zero interest, so its cost is just the amount plus any fee.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I compare more than two loans?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>This calculator compares two at a time. To compare more, run it for each pair, or keep Loan A fixed as your baseline and change Loan B.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the comparison work for variable-rate loans?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. It assumes each loan keeps one fixed rate and equal payments. For a variable-rate scenario use the Fixed vs Variable Rate Loan Calculator.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/fixed-vs-variable-rate-loan-calculator.html" class="related-card">
+        <div class="related-icon">📈</div>
+        <div><div class="related-title">Fixed vs Variable Rate</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-interest-calculator.html" class="related-card">
+        <div class="related-icon">📊</div>
+        <div><div class="related-title">Loan Interest Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/car-loan-emi-calculator.html" class="related-card">
+        <div class="related-icon">🚗</div>
+        <div><div class="related-title">Car Loan EMI</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>⚖️ Loan Comparison Calculator</h2>
+    <div class="field-label" style="margin:0.25rem 0 0.75rem; font-weight:700; color:var(--accent-light);">Loan A</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Amount</span>
+      </div>
+      <input type="number" id="aAmount" value="30000" min="1" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Annual Interest Rate (%)</span>
+      </div>
+      <input type="number" id="aRate" value="7.5" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Term (Months)</span>
+      </div>
+      <input type="number" id="aTerm" value="60" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Upfront Fee (optional)</span>
+      </div>
+      <input type="number" id="aFee" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="field-label" style="margin:0.25rem 0 0.75rem; font-weight:700; color:var(--accent-light);">Loan B</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Amount</span>
+      </div>
+      <input type="number" id="bAmount" value="30000" min="1" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Annual Interest Rate (%)</span>
+      </div>
+      <input type="number" id="bRate" value="6.9" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Term (Months)</span>
+      </div>
+      <input type="number" id="bTerm" value="72" min="1" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Upfront Fee (optional)</span>
+      </div>
+      <input type="number" id="bFee" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Compare Loans</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Lower Total Cost</div>
+      <div class="result-main-value" id="winnerValue">—</div>
+      <div class="result-grid" style="grid-template-columns:1fr;"><div><div class="result-item-label">Total cost difference</div><div class="result-item-val positive" id="costDiffVal">$0</div></div>
+        <div><div class="result-item-label">Monthly payment difference</div><div class="result-item-val" id="pmtDiffVal">—</div></div></div>
+      <div class="example-table-wrap" style="margin-top:1rem;">
+        <table class="example-table" style="font-size:0.8rem;">
+          <thead><tr><th>Result</th><th>Loan A</th><th>Loan B</th></tr></thead>
+          <tbody>
+            <tr><td>Monthly payment</td><td id="aPmt">—</td><td id="bPmt">—</td></tr>
+            <tr><td>Total interest</td><td id="aInt">—</td><td id="bInt">—</td></tr>
+            <tr><td>Upfront fee</td><td id="aFeeOut">—</td><td id="bFeeOut">—</td></tr>
+            <tr><td class="highlight">Total cost</td><td class="highlight" id="aTot">—</td><td class="highlight" id="bTot">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Comparison Calculator — inline, standalone =====
+  // C — ENGINE EXTENSION: calls the amortizing payment formula once per loan
+  // and diffs the outputs. Fees are kept separate from principal and are
+  // added to total cost only.
+
+  const DEFAULTS = { aAmount: 30000, aRate: 7.5, aTerm: 60, aFee: 0, bAmount: 30000, bRate: 6.9, bTerm: 72, bFee: 0 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtFor(P, annualPct, n) {
+    const r = annualPct / 1200;
+    if (r === 0) return P / n;
+    const g = Math.pow(1 + r, n);
+    return P * r * g / (g - 1);
+  }
+
+  function updateDisplays() {}
+
+  function checkLoan(p, name) {
+    const amt = num(p + 'Amount'), rate = num(p + 'Rate'), term = num(p + 'Term'), fee = num(p + 'Fee');
+    if (blank(p + 'Amount')) return name + ': please enter a loan amount.';
+    if (isNaN(amt) || !isFinite(amt)) return name + ': loan amount must be a valid number.';
+    if (amt <= 0) return name + ': please enter a loan amount greater than 0.';
+    if (blank(p + 'Rate')) return name + ': please enter an annual interest rate.';
+    if (isNaN(rate) || !isFinite(rate)) return name + ': interest rate must be a valid number.';
+    if (rate < 0) return name + ': interest rate cannot be negative.';
+    if (rate > 100) return name + ': interest rate must be 100% or less.';
+    if (blank(p + 'Term')) return name + ': please enter a term in months.';
+    if (isNaN(term) || !isFinite(term)) return name + ': term must be a valid number.';
+    if (term <= 0 || Math.floor(term) !== term) return name + ': term must be a whole number of months greater than 0.';
+    if (term > 600) return name + ': term must be 600 months or fewer.';
+    if (blank(p + 'Fee')) return name + ': please enter a fee (0 if none).';
+    if (isNaN(fee) || !isFinite(fee)) return name + ': fee must be a valid number.';
+    if (fee < 0) return name + ': fee cannot be negative.';
+    return null;
+  }
+
+  function loanResult(p) {
+    const amt = num(p + 'Amount'), rate = num(p + 'Rate'), term = num(p + 'Term'), fee = num(p + 'Fee');
+    const pay = pmtFor(amt, rate, term);
+    const interest = pay * term - amt;
+    return { pay: pay, interest: interest, fee: fee, total: pay * term + fee };
+  }
+
+  function calc() {
+    const err = checkLoan('a', 'Loan A') || checkLoan('b', 'Loan B');
+    if (err) { showError(err); return; }
+    clearError();
+    const A = loanResult('a'), B = loanResult('b');
+    if (![A.pay, A.interest, A.total, B.pay, B.interest, B.total].every(isFinite)) {
+      showError('Unable to calculate with these values. Please check your inputs.'); return;
+    }
+    const costDiff = A.total - B.total;
+    let winner;
+    if (Math.abs(costDiff) < 0.005) winner = 'Same total cost';
+    else winner = costDiff < 0 ? 'Loan A' : 'Loan B';
+    const pmtDiff = A.pay - B.pay;
+    let pmtText;
+    if (Math.abs(pmtDiff) < 0.005) pmtText = 'Same payment';
+    else pmtText = (pmtDiff < 0 ? 'Loan A' : 'Loan B') + ' is ' + fmtD(Math.abs(pmtDiff)) + ' lower';
+
+    document.getElementById('winnerValue').textContent = winner;
+    document.getElementById('costDiffVal').textContent = fmtD(Math.abs(costDiff));
+    document.getElementById('pmtDiffVal').textContent = pmtText;
+    document.getElementById('aPmt').textContent = fmtD(A.pay);
+    document.getElementById('bPmt').textContent = fmtD(B.pay);
+    document.getElementById('aInt').textContent = fmtD(A.interest);
+    document.getElementById('bInt').textContent = fmtD(B.interest);
+    document.getElementById('aFeeOut').textContent = fmtD(A.fee);
+    document.getElementById('bFeeOut').textContent = fmtD(B.fee);
+    document.getElementById('aTot').textContent = fmtD(A.total);
+    document.getElementById('bTot').textContent = fmtD(B.total);
+    document.getElementById('resultBox').style.display = 'block';
+  }
+
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

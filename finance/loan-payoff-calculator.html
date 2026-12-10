@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loan Payoff Calculator – See How Extra Payments Save You Money | CalcyKit</title>
+<meta name="description" content="Free loan payoff calculator. See how many months you'll save and how much interest you'll cut by making extra payments on your loan — no signup required.">
+<meta name="keywords" content="loan payoff calculator, extra payment calculator, pay off loan early, debt payoff calculator">
+<link rel="canonical" href="https://calcykit.com/finance/loan-payoff-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Loan Payoff Calculator – CalcyKit">
+<meta property="og:description" content="See how many months and how much interest you'll save by making extra payments on your loan. Free, accurate, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/loan-payoff-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Loan Payoff Calculator",
+  "url": "https://calcykit.com/finance/loan-payoff-calculator.html",
+  "description": "Free loan payoff calculator. See how many months you'll save and how much interest you'll cut by making extra payments on your loan.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How does an extra payment shorten a loan?", "acceptedAnswer": { "@type": "Answer", "text": "An extra payment is applied entirely to principal, which reduces the outstanding balance faster than the regular schedule. Because interest is charged on the outstanding balance, a lower balance means less interest accrues going forward, which shortens the remaining payoff time." } },
+    { "@type": "Question", "name": "How is payoff time calculated?", "acceptedAnswer": { "@type": "Answer", "text": "The calculator walks the loan forward one month at a time: each month's interest is the current balance multiplied by the monthly rate, the remainder of your payment (including any extra) reduces principal, and this repeats until the balance reaches zero. The number of months it takes is the payoff time." } },
+    { "@type": "Question", "name": "Does a small extra payment make a meaningful difference?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, especially early in the loan. Because interest compounds on the outstanding balance, even a modest consistent extra payment can cut months off the loan and save a disproportionate amount of interest over the remaining term." } },
+    { "@type": "Question", "name": "Should I pay extra toward my loan or invest the money instead?", "acceptedAnswer": { "@type": "Answer", "text": "This depends on your loan's interest rate compared to the return you expect from investing, your risk tolerance, and whether you have an emergency fund. This calculator shows the guaranteed interest savings from paying down debt faster; it does not model investment returns." } },
+    { "@type": "Question", "name": "Can I use my current loan balance instead of the original loan amount?", "acceptedAnswer": { "@type": "Answer", "text": "Yes — enter your current outstanding balance rather than the original loan amount, along with your current interest rate and payment, to see an accurate payoff projection from today forward." } },
+    { "@type": "Question", "name": "Does this calculator account for prepayment penalties?", "acceptedAnswer": { "@type": "Answer", "text": "No. Some loans charge a fee for paying off early or paying extra toward principal. Check your loan agreement before making extra payments, since a prepayment penalty could offset some of the interest savings shown here." } },
+    { "@type": "Question", "name": "What happens if my monthly payment is less than the interest charged?", "acceptedAnswer": { "@type": "Answer", "text": "If your payment doesn't cover the monthly interest, the balance will never be paid off and will instead grow over time. This calculator will flag that combination as invalid rather than show a misleading payoff time." } },
+    { "@type": "Question", "name": "Does making one large one-time extra payment help as much as smaller monthly extra payments?", "acceptedAnswer": { "@type": "Answer", "text": "A one-time lump-sum payment reduces the balance immediately and saves interest from that point forward, while recurring extra payments compound their effect every month. Over the life of the loan, consistent monthly extra payments generally save more interest than a single lump sum of the same total size, because the balance stays lower for longer." } },
+    { "@type": "Question", "name": "Why does my total interest here differ slightly from my loan's amortization schedule?", "acceptedAnswer": { "@type": "Answer", "text": "Small differences usually come from rounding to the nearest cent each month, or from this calculator starting at your current balance rather than the original loan amount." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Loan Payoff Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Loan Payoff Calculator</h1>
+  <p class="page-intro">See exactly how many months and how much interest you can save by adding an extra payment to your loan each month — free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Loan Payoff Calculator?</h2>
+    <p>A loan payoff calculator shows you the impact of paying more than your required monthly payment. By adding a fixed extra amount each month, you can see exactly how many months you'll cut off your loan and how much interest you'll avoid paying, compared to sticking with the regular schedule.</p>
+
+    <h2>How Does the Loan Payoff Calculator Work?</h2>
+    <p>The calculator walks your loan forward one month at a time starting from your current balance. Each month, interest is charged on the outstanding balance, and the rest of your payment — including any extra amount — reduces the principal. Because a lower balance accrues less interest, extra payments compound: the loan finishes sooner, and the interest you would have paid in those final months is saved entirely.</p>
+
+    <h2>How to Use the Loan Payoff Calculator</h2>
+    <ol>
+      <li>Enter your <strong>current loan balance</strong> — what you still owe today.</li>
+      <li>Enter your <strong>annual interest rate</strong>.</li>
+      <li>Enter your <strong>current monthly payment</strong> amount.</li>
+      <li>Enter an <strong>extra monthly payment</strong> amount to see the impact of paying more. Click <strong>Calculate Payoff</strong> to see your results compared to the standard schedule.</li>
+    </ol>
+
+    <h2>Payoff Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Interest(m) = Balance(m) × r &nbsp;|&nbsp; Balance(m+1) = Balance(m) − (Payment + Extra − Interest(m))</code>
+      <div class="formula-vars">
+        <p><span>Balance(m)</span> = Outstanding loan balance at the start of month m</p>
+        <p><span>r</span> = Monthly interest rate (annual rate ÷ 12 ÷ 100)</p>
+        <p><span>Payment</span> = Your current required monthly payment</p>
+        <p><span>Extra</span> = Additional amount applied to principal each month</p>
+      </div>
+    </div>
+    <p>The loan is paid off in the month the balance reaches zero. Interest saved is the difference in total interest between the standard schedule and the schedule with extra payments applied.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose your current balance is $15,000 at 7% annual interest, your required payment is $463.16/month, and you add $100/month extra:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Parameter</th><th>Standard Schedule</th><th>With $100/mo Extra</th></tr></thead>
+      <tbody>
+        <tr><td>Months to Payoff</td><td>36</td><td class="highlight">30</td></tr>
+        <tr><td>Total Interest Paid</td><td>$1,673.61</td><td class="highlight">$1,349.61</td></tr>
+        <tr><td>Months Saved</td><td colspan="2" class="highlight">6 months</td></tr>
+        <tr><td>Interest Saved</td><td colspan="2" class="highlight">$324.00</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <h2>Use Cases</h2>
+    <p>This calculator is useful any time you're deciding whether extra payments are worth it. Borrowers use it to see the real payoff from a modest increase in their monthly budget, to decide between paying extra on a mortgage versus a car loan, or simply to stay motivated by seeing exactly how much faster their debt-free date arrives with a small consistent extra payment.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">How does an extra payment shorten a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>An extra payment is applied entirely to principal, which reduces the outstanding balance faster than the regular schedule. Because interest is charged on the outstanding balance, a lower balance means less interest accrues going forward, which shortens the remaining payoff time.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is payoff time calculated?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The calculator walks the loan forward one month at a time: each month's interest is the current balance multiplied by the monthly rate, the remainder of your payment (including any extra) reduces principal, and this repeats until the balance reaches zero. The number of months it takes is the payoff time.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does a small extra payment make a meaningful difference?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, especially early in the loan. Because interest compounds on the outstanding balance, even a modest consistent extra payment can cut months off the loan and save a disproportionate amount of interest over the remaining term.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Should I pay extra toward my loan or invest the money instead?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>This depends on your loan's interest rate compared to the return you expect from investing, your risk tolerance, and whether you have an emergency fund. This calculator shows the guaranteed interest savings from paying down debt faster; it does not model investment returns.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use my current loan balance instead of the original loan amount?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes — enter your current outstanding balance rather than the original loan amount, along with your current interest rate and payment, to see an accurate payoff projection from today forward.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does this calculator account for prepayment penalties?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. Some loans charge a fee for paying off early or paying extra toward principal. Check your loan agreement before making extra payments, since a prepayment penalty could offset some of the interest savings shown here.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What happens if my monthly payment is less than the interest charged?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>If your payment doesn't cover the monthly interest, the balance will never be paid off and will instead grow over time. This calculator will flag that combination as invalid rather than show a misleading payoff time.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does making one large one-time extra payment help as much as smaller monthly extra payments?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A one-time lump-sum payment reduces the balance immediately and saves interest from that point forward, while recurring extra payments compound their effect every month. Over the life of the loan, consistent monthly extra payments generally save more interest than a single lump sum of the same total size, because the balance stays lower for longer.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does my total interest here differ slightly from my loan's amortization schedule?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Small differences usually come from rounding to the nearest cent each month, or from this calculator starting at your current balance rather than the original loan amount.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. The calculator works with plain numbers and is not tied to any specific currency, so you can use it for loans in any currency by entering the amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-amortization-calculator.html" class="related-card">
+        <div class="related-icon">📅</div>
+        <div><div class="related-title">Loan Amortization</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-interest-calculator.html" class="related-card">
+        <div class="related-icon">📊</div>
+        <div><div class="related-title">Loan Interest Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box">
+    <h2>⏱️ Loan Payoff Calculator</h2>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Current Loan Balance</span>
+        <span class="field-val" id="balanceDisplay">$20,000</span>
+      </div>
+      <input type="number" id="balance" value="20000" min="1" step="any" inputmode="decimal" oninput="syncSlider('balance','balanceSlider'); calcPayoff()">
+      <input type="range" id="balanceSlider" min="500" max="500000" value="20000" step="500" oninput="syncInput('balanceSlider','balance'); calcPayoff()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Annual Interest Rate (%)</span>
+        <span class="field-val" id="rateDisplay">6.5%</span>
+      </div>
+      <input type="number" id="interestRate" value="6.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calcPayoff()">
+      <input type="range" id="rateSlider" min="0" max="30" value="6.5" step="0.1" oninput="syncInput('rateSlider','interestRate'); calcPayoff()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Current Monthly Payment</span>
+        <span class="field-val" id="paymentDisplay">$474.30</span>
+      </div>
+      <input type="number" id="payment" value="474.30" min="0.01" step="any" inputmode="decimal" oninput="syncSlider('payment','paymentSlider'); calcPayoff()">
+      <input type="range" id="paymentSlider" min="10" max="10000" value="474.30" step="5" oninput="syncInput('paymentSlider','payment'); calcPayoff()">
+    </div>
+
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Extra Monthly Payment</span>
+        <span class="field-val" id="extraDisplay">$150</span>
+      </div>
+      <input type="number" id="extra" value="150" min="0" step="any" inputmode="decimal" oninput="syncSlider('extra','extraSlider'); calcPayoff()">
+      <input type="range" id="extraSlider" min="0" max="2000" value="150" step="10" oninput="syncInput('extraSlider','extra'); calcPayoff()">
+    </div>
+
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+
+    <button class="calc-btn" onclick="calcPayoff()">Calculate Payoff</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Months to Pay Off (With Extra)</div>
+      <div class="result-main-value" id="monthsValue">0</div>
+      <div class="result-grid">
+        <div>
+          <div class="result-item-label">Standard Payoff</div>
+          <div class="result-item-val" id="standardMonthsVal">0 mo</div>
+        </div>
+        <div>
+          <div class="result-item-label">Months Saved</div>
+          <div class="result-item-val positive" id="monthsSavedVal">0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Interest With Extra</div>
+          <div class="result-item-val" id="interestExtraVal">$0</div>
+        </div>
+        <div>
+          <div class="result-item-label">Interest Saved</div>
+          <div class="result-item-val positive" id="interestSavedVal">$0</div>
+        </div>
+      </div>
+
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#3B82F6"></div>
+            Interest With Extra <strong id="legendWithExtra">$0</strong>
+          </div>
+          <div class="legend-item">
+            <div class="legend-dot" style="background:#10B981"></div>
+            Interest Saved <strong id="legendSaved">$0</strong>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Loan Payoff Calculator — inline, standalone =====
+  // Classification C — ENGINE EXTENSION: iterative schedule walk (subcomponent
+  // of Loan Payment Core), given current balance + a payment, with optional
+  // extra principal payment. Each month is rounded to the cent, with a
+  // half-cent tolerance on the final month to reconcile the balance to
+  // exactly zero without a spurious extra month from floating-point residue.
+
+  const DEFAULTS = { balance: 20000, interestRate: 6.5, payment: 474.30, extra: 150 };
+
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function updateDisplays() {
+    const balance = parseFloat(document.getElementById('balance').value);
+    const rate = parseFloat(document.getElementById('interestRate').value);
+    const payment = parseFloat(document.getElementById('payment').value);
+    const extra = parseFloat(document.getElementById('extra').value);
+    document.getElementById('balanceDisplay').textContent = isFinite(balance) ? fmt(balance) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+    document.getElementById('paymentDisplay').textContent = isFinite(payment) ? fmtD(payment) : '—';
+    document.getElementById('extraDisplay').textContent = isFinite(extra) ? fmt(extra) : '—';
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message;
+    box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+
+  function validateInputs(balance, annualRate, payment, extra) {
+    if (document.getElementById('balance').value.trim() === '') return 'Please enter your current loan balance.';
+    if (isNaN(balance) || !isFinite(balance)) return 'Loan balance must be a valid number.';
+    if (balance <= 0) return 'Please enter a loan balance greater than 0.';
+    if (document.getElementById('interestRate').value.trim() === '') return 'Please enter an annual interest rate.';
+    if (isNaN(annualRate) || !isFinite(annualRate)) return 'Interest rate must be a valid number.';
+    if (annualRate < 0) return 'Interest rate cannot be negative.';
+    if (document.getElementById('payment').value.trim() === '') return 'Please enter your current monthly payment.';
+    if (isNaN(payment) || !isFinite(payment)) return 'Monthly payment must be a valid number.';
+    if (payment <= 0) return 'Please enter a monthly payment greater than 0.';
+    if (document.getElementById('extra').value.trim() === '') return 'Please enter an extra payment amount (0 if none).';
+    if (isNaN(extra) || !isFinite(extra)) return 'Extra payment must be a valid number.';
+    if (extra < 0) return 'Extra payment cannot be negative.';
+    const r = annualRate / 100 / 12;
+    const firstInterest = balance * r;
+    if (payment <= firstInterest) {
+      return 'Your monthly payment does not cover the interest charged, so this loan would never be paid off. Please enter a higher payment.';
+    }
+    return null;
+  }
+
+  // Iterative payoff walk with cent rounding and a half-cent tolerance on
+  // the final month, so floating-point residue doesn't add a spurious
+  // extra month (verified independently against a reference calculation).
+  function walkPayoff(balance, annualRate, payment) {
+    const r = annualRate / 100 / 12;
+    let bal = balance;
+    let months = 0;
+    let totalInterest = 0;
+    while (bal > 0 && months < 1200) {
+      const interest = Math.round(bal * r * 100) / 100;
+      const principalPay = Math.round((payment - interest) * 100) / 100;
+      if (principalPay <= 0) return { months: null, totalInterest: null };
+      months++;
+      if (principalPay >= bal - 0.005) {
+        totalInterest += interest;
+        bal = 0;
+        break;
+      }
+      bal = Math.round((bal - principalPay) * 100) / 100;
+      totalInterest += interest;
+    }
+    return { months, totalInterest: Math.round(totalInterest * 100) / 100 };
+  }
+
+  function calcPayoff() {
+    updateDisplays();
+    const balance = parseFloat(document.getElementById('balance').value);
+    const annualRate = parseFloat(document.getElementById('interestRate').value);
+    const payment = parseFloat(document.getElementById('payment').value);
+    const extra = parseFloat(document.getElementById('extra').value);
+
+    const errorMsg = validateInputs(balance, annualRate, payment, extra);
+    if (errorMsg) { showError(errorMsg); return; }
+    clearError();
+
+    const standard = walkPayoff(balance, annualRate, payment);
+    const withExtra = walkPayoff(balance, annualRate, payment + extra);
+
+    if (standard.months === null || withExtra.months === null) {
+      showError('Unable to calculate a payoff schedule with these values. Please check your inputs.');
+      return;
+    }
+
+    const monthsSaved = standard.months - withExtra.months;
+    const interestSaved = standard.totalInterest - withExtra.totalInterest;
+
+    document.getElementById('monthsValue').textContent = withExtra.months + (withExtra.months === 1 ? ' month' : ' months');
+    document.getElementById('standardMonthsVal').textContent = standard.months + ' mo';
+    document.getElementById('monthsSavedVal').textContent = monthsSaved + ' mo';
+    document.getElementById('interestExtraVal').textContent = fmt(withExtra.totalInterest);
+    document.getElementById('interestSavedVal').textContent = fmt(Math.max(interestSaved, 0));
+    document.getElementById('legendWithExtra').textContent = fmt(withExtra.totalInterest);
+    document.getElementById('legendSaved').textContent = fmt(Math.max(interestSaved, 0));
+    document.getElementById('resultBox').style.display = 'block';
+
+    drawDonut(withExtra.totalInterest, Math.max(interestSaved, 0));
+  }
+
+  function drawDonut(withExtra, saved) {
+    const canvas = document.getElementById('donut');
+    const ctx = canvas.getContext('2d');
+    const total = withExtra + saved;
+    const cx = 45, cy = 45, r = 38, lineW = 10;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    const withExtraAngle = (withExtra / total) * 2 * Math.PI;
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2, -Math.PI / 2 + withExtraAngle);
+    ctx.strokeStyle = '#3B82F6';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+    ctx.beginPath();
+    ctx.arc(cx, cy, r, -Math.PI / 2 + withExtraAngle, -Math.PI / 2 + 2 * Math.PI);
+    ctx.strokeStyle = '#10B981';
+    ctx.lineWidth = lineW;
+    ctx.stroke();
+  }
+
+  function resetCalc() {
+    document.getElementById('balance').value = DEFAULTS.balance;
+    document.getElementById('interestRate').value = DEFAULTS.interestRate;
+    document.getElementById('payment').value = DEFAULTS.payment;
+    document.getElementById('extra').value = DEFAULTS.extra;
+    document.getElementById('balanceSlider').value = DEFAULTS.balance;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    document.getElementById('paymentSlider').value = DEFAULTS.payment;
+    document.getElementById('extraSlider').value = DEFAULTS.extra;
+    clearError();
+    calcPayoff();
+  }
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+
+  window.addEventListener('load', calcPayoff);
+</script>
+
+</body>
+</html>

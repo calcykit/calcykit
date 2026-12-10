@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fixed vs Variable Rate Loan Calculator – Compare Total Interest | CalcyKit</title>
+<meta name="description" content="Free fixed vs variable rate loan calculator. Compare payments and total interest for a fixed rate against a variable rate that changes each year — no signup required.">
+<meta name="keywords" content="fixed vs variable rate loan calculator, fixed or variable loan, variable rate loan calculator, adjustable rate loan comparison">
+<link rel="canonical" href="https://calcykit.com/finance/fixed-vs-variable-rate-loan-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Fixed vs Variable Rate Loan Calculator – CalcyKit">
+<meta property="og:description" content="Compare a fixed-rate loan with a variable-rate loan under a rate path you choose. Free, no signup.">
+<meta property="og:url" content="https://calcykit.com/finance/fixed-vs-variable-rate-loan-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Fixed vs Variable Rate Loan Calculator",
+  "url": "https://calcykit.com/finance/fixed-vs-variable-rate-loan-calculator.html",
+  "description": "Free fixed vs variable rate loan calculator. Compare payments and total interest for a fixed rate against a variable rate that changes each year — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is the difference between a fixed and a variable rate loan?", "acceptedAnswer": { "@type": "Answer", "text": "A fixed-rate loan keeps the same interest rate and payment for the whole term. A variable-rate loan has a rate that changes over time, so the payment can rise or fall." } },
+    { "@type": "Question", "name": "Does this calculator predict future interest rates?", "acceptedAnswer": { "@type": "Answer", "text": "No. The variable path is simply the yearly change you enter. It is a scenario for comparison, not a forecast, and real loans follow lender-specific indexes, margins and caps." } },
+    { "@type": "Question", "name": "Why does the variable payment change every year in this calculator?", "acceptedAnswer": { "@type": "Answer", "text": "To mirror a loan that resets annually, the payment is recalculated at the start of each year from the balance owed and the months remaining at that year's rate." } },
+    { "@type": "Question", "name": "What yearly change should I enter?", "acceptedAnswer": { "@type": "Answer", "text": "Test a few values: 0 to see the loan if the rate never moves, a modest rise such as 0.25 to 0.5 points per year, and a falling path. The spread between results shows how much risk you carry." } },
+    { "@type": "Question", "name": "What happens if the rate would go below zero?", "acceptedAnswer": { "@type": "Answer", "text": "The rate for that year is held at 0%, and the payment becomes the remaining balance divided by the remaining months." } },
+    { "@type": "Question", "name": "Does this include rate caps?", "acceptedAnswer": { "@type": "Answer", "text": "No. Many variable loans cap how far the rate can move per adjustment or over the life of the loan. This calculator applies your change uncapped, so it shows the worst case when the change is positive." } },
+    { "@type": "Question", "name": "When is a variable rate loan the better choice?", "acceptedAnswer": { "@type": "Answer", "text": "It can cost less if rates stay flat or fall, or if you expect to repay or refinance before the rate rises much. Fixed is more predictable if you cannot absorb a higher payment." } },
+    { "@type": "Question", "name": "Does the total interest figure include fees?", "acceptedAnswer": { "@type": "Answer", "text": "No. Fees are kept separate from principal and interest. Add any application or origination fees yourself when comparing offers." } },
+    { "@type": "Question", "name": "Can I use this for a mortgage, car loan, or personal loan?", "acceptedAnswer": { "@type": "Answer", "text": "Yes, for any amortizing loan with monthly payments. The mechanics are the same; only the typical amounts, terms and rates differ." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Fixed vs Variable Rate Loan Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Fixed vs Variable Rate Loan Calculator</h1>
+  <p class="page-intro">Compare a fixed-rate loan with a variable-rate loan under a rate path you choose. See both payments and the difference in total interest — free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Fixed vs Variable Rate Loan Calculator?</h2>
+    <p>This calculator compares two ways of borrowing the same amount over the same term. A <strong>fixed-rate</strong> loan keeps one interest rate, and one payment, for the whole term. A <strong>variable-rate</strong> loan starts at one rate and then moves. This tool runs both scenarios side by side so you can see how much the variable loan costs if rates move the way you assume, and how large the payment could become.</p>
+
+    <h2>How Does the Fixed vs Variable Rate Loan Calculator Work?</h2>
+    <p>The fixed scenario uses the standard amortizing-loan formula once. The variable scenario applies the same formula, but resets it at the start of every year: the rate for that year is your starting rate plus your assumed annual change, and the payment is recalculated from the balance still owed and the months still remaining. Each month's interest is the balance times that year's monthly rate. The two total-interest figures are then compared.</p>
+    <p><strong>Important:</strong> the variable path is an assumption you choose, not a forecast. Real variable-rate loans follow a lender's index, margin, caps, and reset schedule, which differ by product and country. Enter the rate change you want to test, then try several values to see the range of outcomes.</p>
+
+    <h2>How to Use the Fixed vs Variable Rate Loan Calculator</h2>
+    <ol>
+      <li>Enter the <strong>loan amount</strong> and <strong>term in months</strong>.</li>
+      <li>Enter the <strong>fixed rate</strong> you were offered.</li>
+      <li>Enter the variable loan's <strong>starting rate</strong>.</li>
+      <li>Enter the <strong>assumed yearly rate change</strong> in percentage points — positive if you expect the rate to rise each year, negative if it falls, 0 to hold it flat.</li>
+      <li>Click <strong>Compare Loans</strong> to see both payments and the difference in total interest.</li>
+    </ol>
+
+    <h2>Fixed vs Variable Rate Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Payment(k) = B × r(k) × (1 + r(k))ᵐ / ((1 + r(k))ᵐ − 1) &nbsp;|&nbsp; Rate(k) = max(0, start + k × change)</code>
+      <div class="formula-vars">
+        <p><span>B</span> = Balance still owed at the start of year k</p>
+        <p><span>m</span> = Months still remaining at the start of year k</p>
+        <p><span>r(k)</span> = Monthly rate in year k (annual rate ÷ 12 ÷ 100)</p>
+        <p><span>k</span> = Year index, starting at 0</p>
+      </div>
+    </div>
+    <p>The fixed loan is the special case where the rate never changes, so its payment is calculated once. If a year's rate would fall below zero, it is held at 0% and the payment becomes balance ÷ months remaining.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Suppose you borrow $150,000 over 20 years (240 months). The fixed rate is 6.5%. The variable loan starts at 5.5% and you assume it rises 0.25 percentage points every year:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Result</th><th>Fixed</th><th>Variable</th></tr></thead>
+      <tbody>
+        <tr><td>First-year payment</td><td>$1,118.36</td><td>$1,031.83</td></tr>
+        <tr><td>Final-year payment</td><td>$1,118.36</td><td>$1,265.67</td></tr>
+        <tr><td>Final-year rate</td><td>6.50%</td><td>10.25%</td></tr>
+        <tr><td class="highlight">Total interest</td><td class="highlight">$118,406.33</td><td class="highlight">$132,791.76</td></tr>
+        <tr><td>Variable costs more by</td><td colspan="2">$14,385.43</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>The variable loan is cheaper for the first years and more expensive overall under this assumption. Re-run the example with a smaller yearly change and the result flips.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use this when a lender offers a lower introductory variable rate against a higher fixed rate, when you are deciding whether to refinance into a fixed rate, or when you want to stress-test a variable loan before signing. Trying a rising, flat, and falling path shows you the best case, the break-even, and how bad the payment could get.</p>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is the difference between a fixed and a variable rate loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>A fixed-rate loan keeps the same interest rate and payment for the whole term. A variable-rate loan has a rate that changes over time, so the payment can rise or fall.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does this calculator predict future interest rates?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. The variable path is simply the yearly change you enter. It is a scenario for comparison, not a forecast, and real loans follow lender-specific indexes, margins and caps.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why does the variable payment change every year in this calculator?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>To mirror a loan that resets annually, the payment is recalculated at the start of each year from the balance owed and the months remaining at that year's rate.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What yearly change should I enter?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Test a few values: 0 to see the loan if the rate never moves, a modest rise such as 0.25 to 0.5 points per year, and a falling path. The spread between results shows how much risk you carry.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What happens if the rate would go below zero?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>The rate for that year is held at 0%, and the payment becomes the remaining balance divided by the remaining months.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does this include rate caps?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. Many variable loans cap how far the rate can move per adjustment or over the life of the loan. This calculator applies your change uncapped, so it shows the worst case when the change is positive.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">When is a variable rate loan the better choice?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It can cost less if rates stay flat or fall, or if you expect to repay or refinance before the rate rises much. Fixed is more predictable if you cannot absorb a higher payment.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the total interest figure include fees?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. Fees are kept separate from principal and interest. Add any application or origination fees yourself when comparing offers.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Can I use this for a mortgage, car loan, or personal loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes, for any amortizing loan with monthly payments. The mechanics are the same; only the typical amounts, terms and rates differ.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/loan-comparison-calculator.html" class="related-card">
+        <div class="related-icon">⚖️</div>
+        <div><div class="related-title">Loan Comparison</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/mortgage-calculator.html" class="related-card">
+        <div class="related-icon">🏦</div>
+        <div><div class="related-title">Mortgage Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/interest-rate-calculator.html" class="related-card">
+        <div class="related-icon">🔎</div>
+        <div><div class="related-title">Interest Rate Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>⚖️ Fixed vs Variable Rate Loan</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Amount</span>
+        <span class="field-val" id="loanDisplay">$200,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="200000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calc()">
+      <input type="range" id="loanSlider" min="1000" max="2000000" value="200000" step="1000" oninput="syncInput('loanSlider','loanAmount'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Loan Term (Months)</span>
+        <span class="field-val" id="termDisplay">360 months</span>
+      </div>
+      <input type="number" id="loanTerm" value="360" min="1" step="1" inputmode="numeric" oninput="syncSlider('loanTerm','termSlider'); calc()">
+      <input type="range" id="termSlider" min="1" max="480" value="360" step="1" oninput="syncInput('termSlider','loanTerm'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Fixed Rate (%)</span>
+        <span class="field-val" id="fixedDisplay">6.50%</span>
+      </div>
+      <input type="number" id="fixedRate" value="6.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('fixedRate','fixedSlider'); calc()">
+      <input type="range" id="fixedSlider" min="0" max="20" value="6.5" step="0.1" oninput="syncInput('fixedSlider','fixedRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Variable Starting Rate (%)</span>
+        <span class="field-val" id="startDisplay">5.50%</span>
+      </div>
+      <input type="number" id="varStart" value="5.5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('varStart','startSlider'); calc()">
+      <input type="range" id="startSlider" min="0" max="20" value="5.5" step="0.1" oninput="syncInput('startSlider','varStart'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label">Assumed Yearly Rate Change (points)</span>
+        <span class="field-val" id="adjDisplay">+0.25</span>
+      </div>
+      <input type="number" id="varAdj" value="0.25" min="-10" step="0.05" inputmode="decimal" oninput="syncSlider('varAdj','adjSlider'); calc()">
+      <input type="range" id="adjSlider" min="-2" max="2" value="0.25" step="0.05" oninput="syncInput('adjSlider','varAdj'); calc()">
+    </div>
+    <div id="errorBox" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Compare Loans</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label" id="verdictLabel">Variable vs Fixed — Total Interest</div>
+      <div class="result-main-value" id="diffValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Fixed Payment</div><div class="result-item-val" id="fixedPmtVal">$0</div></div>
+        <div><div class="result-item-label">Variable First Payment</div><div class="result-item-val" id="varFirstVal">$0</div></div>
+        <div><div class="result-item-label">Fixed Total Interest</div><div class="result-item-val" id="fixedIntVal">$0</div></div>
+        <div><div class="result-item-label">Variable Total Interest</div><div class="result-item-val" id="varIntVal">$0</div></div>
+        <div><div class="result-item-label">Variable Final-Year Payment</div><div class="result-item-val" id="varLastVal">$0</div></div>
+        <div><div class="result-item-label">Variable Final-Year Rate</div><div class="result-item-val" id="varRateVal">0%</div></div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Fixed vs Variable Rate Loan Calculator — inline, standalone =====
+  // C — ENGINE EXTENSION: calls the amortizing payment formula for the fixed
+  // scenario once, and for the variable scenario at the start of every
+  // 12-month block using the balance and months remaining. The variable rate
+  // path is a user-entered assumption: rate(k) = max(0, start + k * change).
+
+  const DEFAULTS = { loanAmount: 200000, loanTerm: 360, fixedRate: 6.5, varStart: 5.5, varAdj: 0.25 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtFor(P, annualPct, n) {
+    const r = annualPct / 1200;
+    if (r === 0) return P / n;
+    const g = Math.pow(1 + r, n);
+    return P * r * g / (g - 1);
+  }
+
+  function updateDisplays() {
+    const g = (i) => num(i);
+    document.getElementById('loanDisplay').textContent = isFinite(g('loanAmount')) ? fmt(g('loanAmount')) : '—';
+    document.getElementById('termDisplay').textContent = isFinite(g('loanTerm')) ? Math.round(g('loanTerm')) + ' months' : '—';
+    document.getElementById('fixedDisplay').textContent = isFinite(g('fixedRate')) ? g('fixedRate').toFixed(2) + '%' : '—';
+    document.getElementById('startDisplay').textContent = isFinite(g('varStart')) ? g('varStart').toFixed(2) + '%' : '—';
+    const a = g('varAdj');
+    document.getElementById('adjDisplay').textContent = isFinite(a) ? (a > 0 ? '+' : '') + a.toFixed(2) : '—';
+  }
+
+  function validateInputs(P, n, fx, st, adj) {
+    if (blank('loanAmount')) return 'Please enter a loan amount.';
+    if (isNaN(P) || !isFinite(P)) return 'Loan amount must be a valid number.';
+    if (P <= 0) return 'Please enter a loan amount greater than 0.';
+    if (blank('loanTerm')) return 'Please enter a loan term in months.';
+    if (isNaN(n) || !isFinite(n)) return 'Loan term must be a valid number.';
+    if (n <= 0 || Math.floor(n) !== n) return 'Loan term must be a whole number of months greater than 0.';
+    if (n > 600) return 'Loan term must be 600 months or fewer.';
+    if (blank('fixedRate')) return 'Please enter a fixed rate.';
+    if (isNaN(fx) || !isFinite(fx)) return 'Fixed rate must be a valid number.';
+    if (fx < 0 || fx > 50) return 'Fixed rate must be between 0% and 50%.';
+    if (blank('varStart')) return 'Please enter a variable starting rate.';
+    if (isNaN(st) || !isFinite(st)) return 'Variable starting rate must be a valid number.';
+    if (st < 0 || st > 50) return 'Variable starting rate must be between 0% and 50%.';
+    if (blank('varAdj')) return 'Please enter a yearly rate change (0 for none).';
+    if (isNaN(adj) || !isFinite(adj)) return 'Yearly rate change must be a valid number.';
+    if (adj < -10 || adj > 10) return 'Yearly rate change must be between -10 and +10 points.';
+    return null;
+  }
+
+  function variablePath(P, n, start, adj) {
+    let bal = P, total = 0, first = null, last = 0, lastRate = start, p = 0, rate = start;
+    for (let m = 1; m <= n; m++) {
+      if ((m - 1) % 12 === 0) {
+        const k = (m - 1) / 12;
+        rate = Math.max(0, start + k * adj);
+        p = pmtFor(bal, rate, n - (m - 1));
+        if (first === null) first = p;
+        last = p; lastRate = rate;
+      }
+      const interest = bal * rate / 1200;
+      total += interest;
+      bal -= (p - interest);
+    }
+    return { first: first, last: last, lastRate: lastRate, interest: total };
+  }
+
+  function calc() {
+    updateDisplays();
+    const P = num('loanAmount'), n = num('loanTerm'), fx = num('fixedRate'), st = num('varStart'), adj = num('varAdj');
+    const err = validateInputs(P, n, fx, st, adj);
+    if (err) { showError(err); return; }
+    clearError();
+
+    const fixedPmt = pmtFor(P, fx, n);
+    const fixedInt = fixedPmt * n - P;
+    const v = variablePath(P, n, st, adj);
+    if (![fixedPmt, fixedInt, v.first, v.last, v.interest].every(isFinite)) {
+      showError('Unable to calculate with these values. Please check your inputs.'); return;
+    }
+    const diff = v.interest - fixedInt;
+
+    document.getElementById('verdictLabel').textContent = diff > 0.005 ? 'Variable Costs More in Total Interest' : (diff < -0.005 ? 'Variable Costs Less in Total Interest' : 'Variable and Fixed Cost the Same');
+    document.getElementById('diffValue').textContent = fmtD(Math.abs(diff));
+    document.getElementById('fixedPmtVal').textContent = fmtD(fixedPmt);
+    document.getElementById('varFirstVal').textContent = fmtD(v.first);
+    document.getElementById('fixedIntVal').textContent = fmt(fixedInt);
+    document.getElementById('varIntVal').textContent = fmt(v.interest);
+    document.getElementById('varLastVal').textContent = fmtD(v.last);
+    document.getElementById('varRateVal').textContent = v.lastRate.toFixed(2) + '%';
+    document.getElementById('resultBox').style.display = 'block';
+  }
+
+  function resetCalc() {
+    const map = { loanAmount: 'loanSlider', loanTerm: 'termSlider', fixedRate: 'fixedSlider', varStart: 'startSlider', varAdj: 'adjSlider' };
+    Object.keys(map).forEach((k) => {
+      document.getElementById(k).value = DEFAULTS[k];
+      document.getElementById(map[k]).value = DEFAULTS[k];
+    });
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>

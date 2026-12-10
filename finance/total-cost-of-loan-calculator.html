@@ -1,0 +1,433 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Total Cost of Loan Calculator – Interest, Fees & Total Paid | CalcyKit</title>
+<meta name="description" content="Free total cost of loan calculator. Enter your own fees and see total interest, total fees and the full cost of borrowing — no signup required.">
+<meta name="keywords" content="total cost of loan calculator, loan cost calculator, cost of borrowing, loan fees calculator, total repayment calculator">
+<link rel="canonical" href="https://calcykit.com/finance/total-cost-of-loan-calculator.html">
+
+<link rel="icon" href="/assets/img/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/img/favicon-16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/assets/img/apple-touch-icon.png">
+<meta name="theme-color" content="#050D1F">
+
+<meta property="og:title" content="Total Cost of Loan Calculator – CalcyKit">
+<meta property="og:description" content="See the full cost of a loan including your own fees. Free, no signup required.">
+<meta property="og:url" content="https://calcykit.com/finance/total-cost-of-loan-calculator.html">
+<meta property="og:type" content="website">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebApplication",
+  "name": "Total Cost of Loan Calculator",
+  "url": "https://calcykit.com/finance/total-cost-of-loan-calculator.html",
+  "description": "Free total cost of loan calculator. Enter your own fees and see total interest, total fees and the full cost of borrowing — no signup required.",
+  "applicationCategory": "FinanceApplication",
+  "offers": { "@type": "Offer", "price": "0" }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "What is the total cost of a loan?", "acceptedAnswer": { "@type": "Answer", "text": "It is everything you pay in addition to the amount borrowed: the interest over the full term plus any fees and recurring charges. Total paid equals the amount borrowed plus the total cost of borrowing." } },
+    { "@type": "Question", "name": "How do I calculate the total cost of a loan?", "acceptedAnswer": { "@type": "Answer", "text": "Work out the monthly payment, multiply by the number of payments, and subtract the amount borrowed to get interest. Then add upfront fees and recurring charges. This calculator does all of that from your inputs." } },
+    { "@type": "Question", "name": "Where do I find the fees for my loan?", "acceptedAnswer": { "@type": "Answer", "text": "Look in the loan offer, key facts sheet or loan agreement. Enter the origination or arrangement fee, any flat fees, other closing costs, and any monthly or annual charges." } },
+    { "@type": "Question", "name": "What is the difference between paying fees at closing and adding them to the loan?", "acceptedAnswer": { "@type": "Answer", "text": "Paying at closing costs you cash now but no interest on the fees. Adding them to the loan avoids the cash outlay but you pay interest on them for the whole term, so the total cost is higher." } },
+    { "@type": "Question", "name": "Is an origination fee a percentage or a flat amount?", "acceptedAnswer": { "@type": "Answer", "text": "Both exist. A percentage fee is a share of the loan amount, and a flat fee is a fixed amount. The calculator has a field for each, so use whichever your lender charges, or both." } },
+    { "@type": "Question", "name": "Does the total cost include insurance?", "acceptedAnswer": { "@type": "Answer", "text": "Only if you enter it. If your lender charges loan insurance monthly or annually, enter it as a recurring fee. Optional insurance you can decline is usually better left out of the comparison." } },
+    { "@type": "Question", "name": "How is this different from the APR?", "acceptedAnswer": { "@type": "Answer", "text": "Total cost is a currency amount over the whole loan. APR is a yearly percentage that lets you compare loans of different sizes and terms. Use both: total cost for the budget, APR for comparisons." } },
+    { "@type": "Question", "name": "What if my loan has a 0% interest rate?", "acceptedAnswer": { "@type": "Answer", "text": "Then the payment is the loan divided by the number of months, interest is zero, and the total cost is just the fees you enter." } },
+    { "@type": "Question", "name": "Why is total cost as a percentage of the loan useful?", "acceptedAnswer": { "@type": "Answer", "text": "It shows how expensive borrowing is relative to the amount, which makes loans of different sizes easier to compare. A lower percentage is cheaper." } },
+    { "@type": "Question", "name": "Does the calculator work for variable-rate loans?", "acceptedAnswer": { "@type": "Answer", "text": "No. It assumes one fixed rate for the whole term. For a rate that changes, use the Fixed vs Variable Rate Loan Calculator." } },
+    { "@type": "Question", "name": "Is this calculator accurate for any currency?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol." } }
+  ]
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/theme.css">
+
+</head>
+<body data-accent="blue">
+
+<div data-include="/partials/header.html"></div>
+
+<div class="breadcrumb">
+  <a href="/">Home</a> › <a href="/#finance">Finance</a> › <span>Total Cost of Loan Calculator</span>
+</div>
+
+<div class="page-header">
+  <div class="page-tag">FINANCE CALCULATOR</div>
+  <h1>Total Cost of Loan Calculator</h1>
+  <p class="page-intro">Add your own fees to see what a loan really costs — total interest, fees and everything you will pay, free and with no signup.</p>
+</div>
+
+<div class="main-layout">
+
+  <div class="content-area">
+
+    <h2>What Is a Total Cost of Loan Calculator?</h2>
+    <p>The monthly payment is only part of what a loan costs. The <strong>total cost of a loan</strong> is everything you pay beyond the money you borrowed: interest, plus every fee and recurring charge attached to the loan. This calculator lets you enter the fees that apply to <em>your</em> loan — origination fee, flat fees, other closing costs, and monthly or annual charges such as insurance or account fees — and shows the full cost and what it adds up to as a share of the amount borrowed.</p>
+
+    <h2>How Does the Total Cost of Loan Calculator Work?</h2>
+    <p>It calculates the regular payment on the loan, then totals the interest. Next it adds your fees. Percentage fees such as an origination fee are taken as a share of the loan amount; flat fees are added as entered. You choose whether the upfront fees are <strong>paid at closing</strong> or <strong>added to the loan</strong>. If they are added to the loan, you borrow more and pay interest on the fees too, which raises the payment. Recurring monthly and annual charges are added up over the full term. No fee is assumed: every fee comes from the numbers you enter.</p>
+
+    <h2>How to Use the Total Cost of Loan Calculator</h2>
+    <ol>
+      <li>Enter the <strong>loan amount</strong>, <strong>interest rate</strong> and <strong>term</strong> in years and months.</li>
+      <li>Enter your upfront fees: the <strong>origination fee as a percentage</strong>, any <strong>flat fees</strong>, and <strong>other upfront costs</strong>. Leave them at 0 if they do not apply.</li>
+      <li>Enter recurring charges: a <strong>monthly fee</strong> and an <strong>annual fee</strong>, if any.</li>
+      <li>Choose whether upfront fees are <strong>paid at closing</strong> or <strong>added to the loan</strong>.</li>
+      <li>Click <strong>Calculate Total Cost</strong>.</li>
+    </ol>
+
+    <h2>Total Cost of Loan Formula</h2>
+    <div class="formula-box">
+      <div class="formula-title">Formula</div>
+      <code>Total Cost of Borrowing = Interest + Upfront Fees + Recurring Fees</code>
+      <div class="formula-vars">
+        <p><span>Payment</span> = B × i × (1 + i)ⁿ / ((1 + i)ⁿ − 1), where B is the loan (plus upfront fees if financed)</p>
+        <p><span>Interest</span> = Payment × n − B</p>
+        <p><span>Upfront Fees</span> = Loan × origination % + flat fees + other upfront costs</p>
+        <p><span>Recurring Fees</span> = Monthly fee × n + Annual fee × (n ÷ 12)</p>
+        <p><span>Total Paid</span> = Principal + Total Cost of Borrowing</p>
+      </div>
+    </div>
+    <p>At a 0% rate the payment is B ÷ n and the interest is zero, so the total cost is made up of fees alone.</p>
+
+    <h2>Example Calculation</h2>
+    <p>Borrow $20,000 at 5% for 5 years (60 months) with a 2% origination fee, $150 of other upfront costs, a $5 monthly fee and a $60 annual fee:</p>
+    <div class="example-table-wrap">
+    <table class="example-table">
+      <thead><tr><th>Item</th><th>Paid at closing</th><th>Added to loan</th></tr></thead>
+      <tbody>
+        <tr><td>Upfront fees (2% + $150)</td><td>$550.00</td><td>$550.00</td></tr>
+        <tr><td>Monthly payment</td><td>$377.42</td><td>$387.80</td></tr>
+        <tr><td>Total interest</td><td>$2,645.48</td><td>$2,718.23</td></tr>
+        <tr><td>Recurring fees over 5 years</td><td>$600.00</td><td>$600.00</td></tr>
+        <tr><td>Total paid</td><td>$23,795.48</td><td>$23,868.23</td></tr>
+        <tr><td class="highlight">Total cost of borrowing</td><td class="highlight">$3,795.48</td><td class="highlight">$3,868.23</td></tr>
+        <tr><td>Cost as % of loan</td><td>18.98%</td><td>19.34%</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p>With no fees the same loan costs $2,645.48 in interest (13.23% of the loan). The fees add over $1,100. Financing them adds about $73 more in interest.</p>
+
+    <h2>Use Cases</h2>
+    <p>Use it to see the real price of a loan before signing, to compare a loan with high fees against one with a higher rate and no fees, and to check whether paying fees at closing or financing them is cheaper for you. It works for personal, car, home and other fixed-rate instalment loans.</p>
+
+    <h2>Notes and Limits</h2>
+    <ul>
+      <li>This calculator contains no built-in fees or lender rules. Every fee is a number you enter, taken from your loan offer or key facts document.</li>
+      <li>It assumes a fixed rate with equal monthly payments and the loan running its full term.</li>
+      <li>For a yearly-rate view that includes fees, use the APR Calculator. Legal APR rules differ by country.</li>
+      <li>Results are estimates for comparison, not a loan offer.</li>
+    </ul>
+
+
+    <h2>Frequently Asked Questions</h2>
+
+    <div class="faq-item">
+      <div class="faq-question">What is the total cost of a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It is everything you pay in addition to the amount borrowed: the interest over the full term plus any fees and recurring charges. Total paid equals the amount borrowed plus the total cost of borrowing.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How do I calculate the total cost of a loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Work out the monthly payment, multiply by the number of payments, and subtract the amount borrowed to get interest. Then add upfront fees and recurring charges. This calculator does all of that from your inputs.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Where do I find the fees for my loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Look in the loan offer, key facts sheet or loan agreement. Enter the origination or arrangement fee, any flat fees, other closing costs, and any monthly or annual charges.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What is the difference between paying fees at closing and adding them to the loan?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Paying at closing costs you cash now but no interest on the fees. Adding them to the loan avoids the cash outlay but you pay interest on them for the whole term, so the total cost is higher.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is an origination fee a percentage or a flat amount?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Both exist. A percentage fee is a share of the loan amount, and a flat fee is a fixed amount. The calculator has a field for each, so use whichever your lender charges, or both.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the total cost include insurance?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Only if you enter it. If your lender charges loan insurance monthly or annually, enter it as a recurring fee. Optional insurance you can decline is usually better left out of the comparison.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">How is this different from the APR?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Total cost is a currency amount over the whole loan. APR is a yearly percentage that lets you compare loans of different sizes and terms. Use both: total cost for the budget, APR for comparisons.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">What if my loan has a 0% interest rate?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Then the payment is the loan divided by the number of months, interest is zero, and the total cost is just the fees you enter.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Why is total cost as a percentage of the loan useful?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>It shows how expensive borrowing is relative to the amount, which makes loans of different sizes easier to compare. A lower percentage is cheaper.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Does the calculator work for variable-rate loans?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>No. It assumes one fixed rate for the whole term. For a rate that changes, use the Fixed vs Variable Rate Loan Calculator.</p></div>
+    </div>
+    <div class="faq-item">
+      <div class="faq-question">Is this calculator accurate for any currency?<span class="faq-icon">+</span></div>
+      <div class="faq-answer"><p>Yes. It works with plain numbers and is not tied to a currency, so enter amounts without a symbol.</p></div>
+    </div>
+
+    <h2>Related Calculators</h2>
+    <div class="related-grid">
+      <a href="/finance/apr-calculator.html" class="related-card">
+        <div class="related-icon">📑</div>
+        <div><div class="related-title">APR Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-comparison-calculator.html" class="related-card">
+        <div class="related-icon">⚖️</div>
+        <div><div class="related-title">Loan Comparison</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/loan-interest-calculator.html" class="related-card">
+        <div class="related-icon">📊</div>
+        <div><div class="related-title">Loan Interest Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+      <a href="/finance/emi-calculator.html" class="related-card">
+        <div class="related-icon">💳</div>
+        <div><div class="related-title">EMI Calculator</div><div class="related-cat">FINANCE</div></div>
+      </a>
+    </div>
+
+    <div class="author-box">
+      <div class="author-avatar">CK</div>
+      <div class="author-meta"><strong>CalcyKit Team</strong>Finance Tools · Last updated October 2026</div>
+    </div>
+
+  </div>
+
+  <div class="calc-box" style="position:static;">
+    <h2>🧾 Total Cost of Loan Calculator</h2>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="loanAmount">Loan Amount</label></span>
+        <span class="field-val" id="loanDisplay">$20,000</span>
+      </div>
+      <input type="number" id="loanAmount" value="20000" min="1" step="any" inputmode="decimal" oninput="syncSlider('loanAmount','loanSlider'); calc()">
+      <input type="range" id="loanSlider" min="1000" max="1000000" value="20000" step="500" aria-label="Loan Amount slider" oninput="syncInput('loanSlider','loanAmount'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="interestRate">Annual Interest Rate (%)</label></span>
+        <span class="field-val" id="rateDisplay">5.00%</span>
+      </div>
+      <input type="number" id="interestRate" value="5" min="0" step="0.01" inputmode="decimal" oninput="syncSlider('interestRate','rateSlider'); calc()">
+      <input type="range" id="rateSlider" min="0" max="30" value="5" step="0.1" aria-label="Annual Interest Rate (%) slider" oninput="syncInput('rateSlider','interestRate'); calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termYears">Loan Term (Years)</label></span>
+      </div>
+      <input type="number" id="termYears" value="5" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="termExtra">Loan Term (Extra Months)</label></span>
+      </div>
+      <input type="number" id="termExtra" value="0" min="0" step="1" inputmode="numeric" oninput="calc()">
+    </div>
+    <div class="field-label" style="margin:0.5rem 0 0.75rem; font-weight:700;">Upfront fees (enter 0 if none)</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="origPct">Origination / Arrangement Fee (% of loan)</label></span>
+      </div>
+      <input type="number" id="origPct" value="2" min="0" step="0.01" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="flatFees">Flat Fees (application, documentation)</label></span>
+      </div>
+      <input type="number" id="flatFees" value="0" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="otherUp">Other Upfront Costs</label></span>
+      </div>
+      <input type="number" id="otherUp" value="150" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top"><span class="field-label"><label for="feeMode">Upfront Fees Are</label></span></div>
+      <select id="feeMode" onchange="calc()"><option value="closing" selected>Paid at closing</option><option value="financed">Added to the loan</option></select>
+    </div>
+    <div class="field-label" style="margin:0.5rem 0 0.75rem; font-weight:700;">Recurring fees (enter 0 if none)</div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="monthlyFee">Monthly Fee (insurance, account)</label></span>
+      </div>
+      <input type="number" id="monthlyFee" value="5" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div class="calc-field">
+      <div class="field-top">
+        <span class="field-label"><label for="annualFee">Annual Fee</label></span>
+      </div>
+      <input type="number" id="annualFee" value="60" min="0" step="any" inputmode="decimal" oninput="calc()">
+    </div>
+    <div id="errorBox" role="alert" style="display:none; background:rgba(239,68,68,0.1); border:1px solid rgba(239,68,68,0.3); color:#fca5a5; border-radius:8px; padding:0.75rem 1rem; font-size:0.85rem; margin-bottom:1rem;"></div>
+    <button class="calc-btn" onclick="calc()">Calculate Total Cost</button>
+    <button class="calc-btn" style="background:var(--navy2); margin-top:0.6rem;" onclick="resetCalc()">Reset</button>
+    <div class="result-box" id="resultBox" style="display:none;">
+      <div class="result-main-label">Total Cost of Borrowing</div>
+      <div class="result-main-value" id="mainValue">$0.00</div>
+      <div class="result-grid">
+        <div><div class="result-item-label">Monthly Payment</div><div class="result-item-val" id="payVal">$0</div></div>
+        <div><div class="result-item-label">Total Paid</div><div class="result-item-val" id="paidVal">$0</div></div>
+        <div><div class="result-item-label">Total Interest</div><div class="result-item-val negative" id="interestVal">$0</div></div>
+        <div><div class="result-item-label">Upfront Fees</div><div class="result-item-val" id="upVal">$0</div></div>
+        <div><div class="result-item-label">Recurring Fees</div><div class="result-item-val" id="recVal">$0</div></div>
+        <div><div class="result-item-label">Cost as % of Loan</div><div class="result-item-val" id="pctVal">0%</div></div>
+      </div>
+      <div class="chart-wrap">
+        <canvas class="donut" id="donut" width="90" height="90" aria-hidden="true"></canvas>
+        <div class="chart-legend">
+          <div class="legend-item"><div class="legend-dot" style="background:#3B82F6"></div>Principal <strong id="legendPrincipal">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#EF4444"></div>Interest <strong id="legendInterest">$0</strong></div>
+          <div class="legend-item"><div class="legend-dot" style="background:#F59E0B"></div>Fees <strong id="legendFees">$0</strong></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+<div data-include="/partials/footer.html"></div>
+
+<script src="/assets/js/include.js"></script>
+
+<script>
+  // ===== Total Cost of Loan Calculator — inline, standalone =====
+  // No built-in fees: every fee is user-entered. Interest = Payment*n - B where
+  // B = loan (+ upfront fees if financed). Fees are kept separate from principal
+  // and interest in the results.
+
+  const DEFAULTS = { loanAmount: 20000, interestRate: 5, termYears: 5, termExtra: 0, origPct: 2, flatFees: 0, otherUp: 150, feeMode: 'closing', monthlyFee: 5, annualFee: 60 };
+
+  function syncSlider(inputId, sliderId) {
+    const val = parseFloat(document.getElementById(inputId).value);
+    const slider = document.getElementById(sliderId);
+    if (!isNaN(val) && val >= parseFloat(slider.min) && val <= parseFloat(slider.max)) slider.value = val;
+    updateDisplays();
+  }
+  function syncInput(sliderId, inputId) {
+    document.getElementById(inputId).value = document.getElementById(sliderId).value;
+    updateDisplays();
+  }
+  function showError(message) {
+    const box = document.getElementById('errorBox');
+    box.textContent = message; box.style.display = 'block';
+    document.getElementById('resultBox').style.display = 'none';
+  }
+  function clearError() { document.getElementById('errorBox').style.display = 'none'; }
+  function num(id) { return parseFloat(document.getElementById(id).value); }
+  function blank(id) { return document.getElementById(id).value.trim() === ''; }
+  function fmt(v) { return '$' + Math.round(v).toLocaleString('en-US'); }
+  function fmtD(v) { return '$' + v.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 }); }
+  function pmtRate(P, i, n) {            // payment for periodic rate i (decimal) over n periods
+    if (i === 0) return P / n;
+    const g = Math.pow(1 + i, n);
+    return P * i * g / (g - 1);
+  }
+  function drawDonut(canvasId, parts) {  // parts: [{v, color}]
+    const canvas = document.getElementById(canvasId);
+    const ctx = canvas.getContext('2d');
+    const total = parts.reduce((s, p) => s + Math.max(p.v, 0), 0);
+    const cx = 45, cy = 45, r = 38;
+    ctx.clearRect(0, 0, 90, 90);
+    if (total <= 0) return;
+    let start = -Math.PI / 2;
+    parts.forEach((p) => {
+      const v = Math.max(p.v, 0);
+      if (v <= 0) return;
+      const ang = (v / total) * 2 * Math.PI;
+      ctx.beginPath(); ctx.arc(cx, cy, r, start, start + ang);
+      ctx.strokeStyle = p.color; ctx.lineWidth = 10; ctx.stroke();
+      start += ang;
+    });
+  }
+
+  function updateDisplays() {
+    const loan = num('loanAmount'), rate = num('interestRate');
+    document.getElementById('loanDisplay').textContent = isFinite(loan) ? fmt(loan) : '—';
+    document.getElementById('rateDisplay').textContent = isFinite(rate) ? rate.toFixed(2) + '%' : '—';
+  }
+  function calc() {
+    updateDisplays();
+    const P = num('loanAmount'), rate = num('interestRate'), y = num('termYears'), mo = num('termExtra');
+    if (blank('loanAmount')) return showError('Please enter a loan amount.');
+    if (isNaN(P) || !isFinite(P)) return showError('Loan amount must be a valid number.');
+    if (P <= 0) return showError('Please enter a loan amount greater than 0.');
+    if (blank('interestRate')) return showError('Please enter an annual interest rate.');
+    if (isNaN(rate) || !isFinite(rate)) return showError('Interest rate must be a valid number.');
+    if (rate < 0) return showError('Interest rate cannot be negative.');
+    if (rate > 100) return showError('Interest rate must be 100% or less.');
+    if (blank('termYears') || blank('termExtra')) return showError('Please enter the loan term in years and months (use 0 where needed).');
+    if (isNaN(y) || isNaN(mo) || !isFinite(y) || !isFinite(mo)) return showError('Loan term must be valid numbers.');
+    if (y < 0 || mo < 0 || Math.floor(y) !== y || Math.floor(mo) !== mo) return showError('Years and months must be whole numbers, 0 or more.');
+    if (mo > 11) return showError('Extra months must be between 0 and 11.');
+    const n = y * 12 + mo;
+    if (n <= 0) return showError('Please enter a loan term greater than 0.');
+    if (n > 1200) return showError('Loan term must be 100 years or fewer.');
+    const ids = ['origPct', 'flatFees', 'otherUp', 'monthlyFee', 'annualFee'];
+    for (const id of ids) {
+      if (blank(id)) return showError('Please fill in every fee field (0 if none).');
+      const v = num(id);
+      if (isNaN(v) || !isFinite(v)) return showError('Fees must be valid numbers.');
+      if (v < 0) return showError('Fees cannot be negative.');
+    }
+    const origPct = num('origPct');
+    if (origPct > 100) return showError('The origination fee percentage must be 100% or less.');
+    const financed = document.getElementById('feeMode').value === 'financed';
+    const upfront = P * origPct / 100 + num('flatFees') + num('otherUp');
+    const recurring = num('monthlyFee') * n + num('annualFee') * n / 12;
+    const B = financed ? P + upfront : P;
+    const i = rate / 1200;
+    if (i > 0) {
+      const growth = Math.pow(1 + i, n);
+      if (!isFinite(growth) || growth <= 1) return showError('This combination of rate and term is too extreme to calculate reliably. Please use more realistic values.');
+    }
+    const pay = pmtRate(B, i, n);
+    if (!isFinite(pay) || isNaN(pay)) return showError('Unable to calculate with these values. Please check your inputs.');
+    clearError();
+
+    const interest = Math.max(pay * n - B, 0);
+    const paid = pay * n + recurring + (financed ? 0 : upfront);
+    const cost = paid - P;
+    document.getElementById('mainValue').textContent = fmtD(cost);
+    document.getElementById('payVal').textContent = fmtD(pay);
+    document.getElementById('paidVal').textContent = fmtD(paid);
+    document.getElementById('interestVal').textContent = fmtD(interest);
+    document.getElementById('upVal').textContent = fmtD(upfront);
+    document.getElementById('recVal').textContent = fmtD(recurring);
+    document.getElementById('pctVal').textContent = (cost / P * 100).toFixed(2) + '%';
+    document.getElementById('legendPrincipal').textContent = fmt(P);
+    document.getElementById('legendInterest').textContent = fmt(interest);
+    document.getElementById('legendFees').textContent = fmt(upfront + recurring);
+    document.getElementById('resultBox').style.display = 'block';
+    drawDonut('donut', [{ v: P, color: '#3B82F6' }, { v: interest, color: '#EF4444' }, { v: upfront + recurring, color: '#F59E0B' }]);
+  }
+  function resetCalc() {
+    Object.keys(DEFAULTS).forEach((k) => { document.getElementById(k).value = DEFAULTS[k]; });
+    document.getElementById('loanSlider').value = DEFAULTS.loanAmount;
+    document.getElementById('rateSlider').value = DEFAULTS.interestRate;
+    clearError();
+    calc();
+  }
+
+
+  document.addEventListener('click', (e) => {
+    const q = e.target.closest('.faq-question');
+    if (q) q.parentElement.classList.toggle('open');
+  });
+  window.addEventListener('load', calc);
+</script>
+
+</body>
+</html>
