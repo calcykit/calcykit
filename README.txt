@@ -32,3 +32,7 @@ Upload the contents of this folder to the site root (keeps /assets, /partials, /
  #33 Refinance Savings (merged into #32)
  #34 Balance Transfer  balance-transfer-calculator.html
  #35 Loan Restructuring  loan-restructuring-calculator.html
+
+SEO / LLM FILES (site root): sitemap.xml (all pages), sitemap_index.xml (index -> sitemap.xml), robots.txt (open to Google, Bing and AI crawlers),
+llms.txt + llms-full.txt (LLM guides). All URLs use https://www.calcykit.com (canonical host).
+After regenerating any page, run postprocess.py (adds www host, robots meta, BreadcrumbList JSON-LD, dateModified).

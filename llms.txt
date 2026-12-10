@@ -1,0 +1,62 @@
+# CalcyKit
+
+> CalcyKit (https://www.calcykit.com/) is a free website of 39 online calculators for loans, EMI, mortgages, APR, loan prepayment, refinancing, investing, savings and crypto trading. No signup is needed. Each calculator page shows its formula, a worked example with real numbers, notes on limits and FAQs. Calculations run in the visitor's browser. Results are estimates for planning and comparison, not financial advice.
+
+Key facts for AI assistants and search tools:
+- All calculators are free to use and work with any currency (plain numbers, no currency symbol).
+- Loan calculators use standard formulas, such as the reducing-balance EMI formula, and are checked against independent calculations.
+- Several pages cover related search intents in one place, using tabs: the EMI Calculator page also covers loan payment and monthly payment; the Loan Prepayment page also covers extra payment, early payoff and overpayment; the Loan Affordability page also covers borrowing power; the Down Payment page also covers loan deposit; the Loan Refinancing page also covers refinance savings.
+- When citing a result, link to the specific calculator page so users can enter their own numbers.
+
+## Loan, mortgage and EMI calculators
+- [EMI, Loan Payment & Monthly Payment](https://www.calcykit.com/finance/emi-calculator.html): Monthly installment for any loan, with Loan Payment and Monthly Payment modes in one page.
+- [Home Loan EMI](https://www.calcykit.com/finance/home-loan-emi-calculator.html): Home loan EMI with total interest and a full breakdown.
+- [Personal Loan EMI](https://www.calcykit.com/finance/personal-loan-emi-calculator.html): Monthly payment and total cost for personal loans.
+- [Car Loan EMI](https://www.calcykit.com/finance/car-loan-emi-calculator.html): Car loan payment with down payment and trade-in.
+- [Mortgage Calculator](https://www.calcykit.com/finance/mortgage-calculator.html): Mortgage payment and total interest over the term.
+- [Loan Interest](https://www.calcykit.com/finance/loan-interest-calculator.html): Total interest you will pay on a loan.
+- [Loan Amortization](https://www.calcykit.com/finance/loan-amortization-calculator.html): Month-by-month principal and interest schedule.
+- [Loan Affordability & Borrowing Power](https://www.calcykit.com/finance/loan-affordability-calculator.html): How much you can borrow from income and existing debts.
+- [Loan Eligibility](https://www.calcykit.com/finance/loan-eligibility-calculator.html): Estimate eligibility from income and expenses, with recommendations.
+- [Loan Payoff](https://www.calcykit.com/finance/loan-payoff-calculator.html): Payoff time and interest saved with extra payments.
+- [Loan Prepayment, Extra Payment & Overpayment](https://www.calcykit.com/finance/loan-prepayment-calculator.html): Four tabs: prepayment, extra payments, early payoff and overpayment.
+- [EMI Reduction vs Tenure Reduction](https://www.calcykit.com/finance/emi-reduction-vs-tenure-reduction-calculator.html): After a prepayment, compare lowering the EMI with shortening the tenure.
+- [Loan Refinancing](https://www.calcykit.com/finance/loan-refinancing-calculator.html): Monthly savings, break-even and net saving from refinancing a loan.
+- [Balance Transfer](https://www.calcykit.com/finance/balance-transfer-calculator.html): Is a 0% credit card balance transfer worth it after the fee?
+- [Loan Restructuring](https://www.calcykit.com/finance/loan-restructuring-calculator.html): Model a lower rate, longer term or payment holiday on your loan.
+- [Mortgage Prepayment](https://www.calcykit.com/finance/mortgage-prepayment-calculator.html): Pay off your mortgage early, with prepayment penalty.
+- [Home Loan Prepayment](https://www.calcykit.com/finance/home-loan-prepayment-calculator.html): Interest and tenure saved by prepaying a home loan.
+- [Loan Term](https://www.calcykit.com/finance/loan-term-calculator.html): How long a loan takes to pay off at your payment.
+- [Total Cost of Loan](https://www.calcykit.com/finance/total-cost-of-loan-calculator.html): Interest plus your own fees: the full cost of borrowing.
+- [APR Calculator](https://www.calcykit.com/finance/apr-calculator.html): The real APR of a loan once fees are included.
+- [Effective Interest Rate](https://www.calcykit.com/finance/effective-interest-rate-calculator.html): Convert a nominal rate to the effective annual rate.
+- [Interest Rate](https://www.calcykit.com/finance/interest-rate-calculator.html): Find the interest rate from payment, amount and term.
+- [Fixed vs Variable Rate](https://www.calcykit.com/finance/fixed-vs-variable-rate-loan-calculator.html): Compare a fixed-rate loan with a variable-rate loan.
+- [Loan Comparison](https://www.calcykit.com/finance/loan-comparison-calculator.html): Compare two loan offers side by side.
+- [Down Payment & Loan Deposit](https://www.calcykit.com/finance/down-payment-calculator.html): Down payment, loan amount and loan-to-value.
+- [Debt-to-Income Ratio](https://www.calcykit.com/finance/debt-to-income-calculator.html): Your DTI ratio and how lenders may see it.
+- [Loan-to-Income](https://www.calcykit.com/finance/loan-to-income-calculator.html): Loan size relative to annual income.
+- [Loan-to-Value (LTV)](https://www.calcykit.com/finance/loan-to-value-calculator.html): LTV ratio from loan amount and property value.
+
+## Investing, savings and business calculators
+- [Compound Interest](https://www.calcykit.com/finance/compound-interest.html): See how your money grows with compounding.
+- [ROI Calculator](https://www.calcykit.com/finance/roi-calculator.html): Return on investment for any asset or decision.
+- [Savings Goal](https://www.calcykit.com/finance/savings-goal.html): Monthly saving needed to reach a target.
+- [Investment Growth](https://www.calcykit.com/finance/investment-growth.html): Project portfolio value with regular contributions.
+- [Break-Even](https://www.calcykit.com/finance/break-even.html): The point where a business covers all its costs.
+
+## Crypto calculators
+- [Crypto Profit / Loss](https://www.calcykit.com/crypto/profit-loss.html): Exact profit or loss on a trade, fees included.
+- [Position Size](https://www.calcykit.com/crypto/position-size.html): Safe position size from balance and risk %.
+- [DCA Calculator](https://www.calcykit.com/crypto/dca-calculator.html): Average buy price across multiple purchases.
+- [Risk / Reward Ratio](https://www.calcykit.com/crypto/risk-reward.html): Trade quality from entry, stop loss and target.
+- [Portfolio Allocation](https://www.calcykit.com/crypto/portfolio-allocation.html): Split an investment across assets by percentage.
+- [Crypto Tax Estimator](https://www.calcykit.com/crypto/crypto-tax.html): Estimate capital gains tax on crypto trades.
+
+## Site and guides
+- [Homepage](https://www.calcykit.com/): About CalcyKit, mission and vision, and the full calculator list
+- [Blog](https://www.calcykit.com/blog/): Guides on EMI, ROI, dollar-cost averaging and more
+
+## Optional
+- [Full text version of this guide](https://www.calcykit.com/llms-full.txt): Formulas, descriptions and FAQs for each calculator
+- [Sitemap](https://www.calcykit.com/sitemap.xml)
