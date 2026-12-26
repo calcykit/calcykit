@@ -33,7 +33,8 @@
 
   --font-h:'Syne',sans-serif;
   --font-b:'DM Sans',sans-serif;
-  --font-m:'JetBrains Mono',monospace;
+  /* --font-m:'JetBrains Mono',monospace; */ 
+   --font-m:'Open Sans',Medium;
 
   /* Default accent = blue (finance). Every accent-colored element in the
      site (badges, focus rings, buttons, formula-box border, FAQ icons,
